@@ -1,0 +1,22 @@
+[[apps]]
+slug = "godot-version-manager"
+name = "Godot Version Manager"
+publisher = "noidexe"
+summary = "Download, install and manage any version of Godot Engine from a simple app."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/noidexe/godot-version-manager"
+repository = "https://github.com/noidexe/godot-version-manager"
+version = "1.18"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/godot-version-manager"
+github_repo = "noidexe/godot-version-manager"
+github_portable_asset = "Godot.Version.Manager.v{version}-win.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "config-file-validator"
+name = "Config File Validator"
+publisher = "Boeing"
+summary = "A tool to validate the syntax of configuration files."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://boeing.github.io/config-file-validator/"
+repository = "https://github.com/Boeing/config-file-validator"
+version = "3.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/config-file-validator"
+github_repo = "Boeing/config-file-validator"
+github_portable_asset = "cfv-{version}-windows-amd64.zip"
+portable_available = true

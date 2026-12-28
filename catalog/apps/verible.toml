@@ -1,0 +1,22 @@
+[[apps]]
+slug = "verible"
+name = "Verible"
+publisher = "chipsalliance"
+summary = "SystemVerilog developer tools, including a parser, linter, formatter, and language server."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://chipsalliance.github.io/verible/"
+repository = "https://github.com/chipsalliance/verible"
+version = "0.0-4318-g18044dc8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/verible"
+github_repo = "chipsalliance/verible"
+github_portable_asset = "verible-v{version}-win64.zip"
+portable_available = true

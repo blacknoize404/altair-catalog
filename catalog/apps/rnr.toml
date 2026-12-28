@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rnr"
+name = "Rnr"
+publisher = "ismaelgv"
+summary = "A command-line tool to batch rename files and directories."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ismaelgv/rnr"
+repository = "https://github.com/ismaelgv/rnr"
+version = "0.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/rnr"
+github_repo = "ismaelgv/rnr"
+github_portable_asset = "rnr-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

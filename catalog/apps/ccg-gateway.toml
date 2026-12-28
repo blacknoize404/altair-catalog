@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ccg-gateway"
+name = "Ccg Gateway"
+publisher = "mos1128"
+summary = "A productivity tool built for Claude Code, Codex, and Gemini CLI, integrating a smart API gateway and configuration management."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/mos1128/ccg-gateway"
+repository = "https://github.com/mos1128/ccg-gateway"
+version = "2.3.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/ccg-gateway"
+github_repo = "mos1128/ccg-gateway"
+github_setup_asset = "ccg-gateway.exe"
+portable_available = false

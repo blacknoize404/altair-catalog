@@ -1,0 +1,23 @@
+[[apps]]
+slug = "acr-cli"
+name = "Acr Cli"
+publisher = "Azure"
+summary = "Command Line Tool for interacting with Azure Container Registry Images."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Azure/acr-cli"
+repository = "https://github.com/Azure/acr-cli"
+version = "0.22"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/acr-cli"
+github_repo = "Azure/acr-cli"
+github_portable_asset = "acr-cli_{version}_Windows_x86_64.zip"
+github_arm64_asset = "acr-cli_{version}_Windows_arm64.zip"
+portable_available = true

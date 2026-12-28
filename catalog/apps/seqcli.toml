@@ -1,0 +1,23 @@
+[[apps]]
+slug = "seqcli"
+name = "Seqcli"
+publisher = "datalust"
+summary = "Seq command-line client."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://datalust.co/seq"
+repository = "https://github.com/datalust/seqcli"
+version = "2026.2.02708"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/seqcli"
+github_repo = "datalust/seqcli"
+github_portable_asset = "seqcli-{version}-win-x64.zip"
+github_arm64_asset = "seqcli-{version}-win-arm64.zip"
+portable_available = true

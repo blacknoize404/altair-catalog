@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tb-vol-scroll"
+name = "Tb Vol Scroll"
+publisher = "dvingerh"
+summary = "Control audio by scrolling in taskbar area."
+categories = ["customization", "media", "foss-gems"]
+tags = ["customization", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/dvingerh/tb-vol-scroll"
+repository = "https://github.com/dvingerh/tb-vol-scroll"
+version = "4.1.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/tb-vol-scroll"
+github_repo = "dvingerh/tb-vol-scroll"
+github_setup_asset = "tb-vol-scroll.exe"
+portable_available = false

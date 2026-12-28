@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vitomu"
+name = "Vitomu"
+publisher = "digimezzo"
+summary = "A converter for online and offline videos to audio files."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/digimezzo/vitomu"
+repository = "https://github.com/digimezzo/vitomu"
+version = "2.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/vitomu"
+github_repo = "digimezzo/vitomu"
+github_setup_asset = "Vitomu-{version}.exe"
+portable_available = false

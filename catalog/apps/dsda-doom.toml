@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dsda-doom"
+name = "Dsda Doom"
+publisher = "dsda-org"
+summary = "Modern Doom source port with a focus on speedrunning features (successor of PrBoom+)."
+categories = ["gaming", "productivity", "foss-gems"]
+tags = ["gaming", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/kraflab/dsda-doom"
+repository = "https://github.com/dsda-org/dsda-doom"
+version = "0.30.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/dsda-doom"
+github_repo = "dsda-org/dsda-doom"
+github_portable_asset = "dsda-doom-{version}-win-x64.zip"
+portable_available = true

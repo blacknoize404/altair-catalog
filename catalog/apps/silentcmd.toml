@@ -1,0 +1,22 @@
+[[apps]]
+slug = "silentcmd"
+name = "SilentCMD"
+publisher = "stbrenner"
+summary = "Executes a batch file without opening the command prompt window."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/stbrenner/SilentCMD"
+repository = "https://github.com/stbrenner/SilentCMD"
+version = "1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/silentcmd"
+github_repo = "stbrenner/SilentCMD"
+github_portable_asset = "SilentCMD-{version}.zip"
+portable_available = true

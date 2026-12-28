@@ -1,0 +1,23 @@
+[[apps]]
+slug = "bazel-buildtools"
+name = "Bazel Buildtools"
+publisher = "bazel-contrib"
+summary = "Developer tools for working with Google's bazel buildtool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/bazel-contrib/buildtools"
+repository = "https://github.com/bazel-contrib/buildtools"
+version = "10.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/bazel-buildtools"
+github_repo = "bazel-contrib/buildtools"
+github_setup_asset = "buildifier-windows-amd64.exe"
+github_arm64_asset = "buildifier-windows-arm64.exe"
+portable_available = false

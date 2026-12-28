@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nvui"
+name = "Nvui"
+publisher = "rohit-px2"
+summary = "Fast and feature-rich front-end for neovim."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rohit-px2/nvui"
+repository = "https://github.com/rohit-px2/nvui"
+version = "0.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/nvui"
+github_repo = "rohit-px2/nvui"
+github_portable_asset = "nvui-win64.zip"
+portable_available = true

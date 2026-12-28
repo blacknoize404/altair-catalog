@@ -1,0 +1,22 @@
+[[apps]]
+slug = "omenmon"
+name = "OmenMon"
+publisher = "OmenMon"
+summary = "Monitor temperature and control fan speeds using WMI BIOS and the Embedded Controller."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/OmenMon/OmenMon"
+repository = "https://github.com/OmenMon/OmenMon"
+version = "0.61.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/omenmon"
+github_repo = "OmenMon/OmenMon"
+github_portable_asset = "OmenMon-{version}-Release.zip"
+portable_available = true

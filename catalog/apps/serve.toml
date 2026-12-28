@@ -1,0 +1,22 @@
+[[apps]]
+slug = "serve"
+name = "Serve"
+publisher = "philippgille"
+summary = "Starts a simple temporary static file server in your current directory and prints your IP address to share with colleagues."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/philippgille/serve"
+repository = "https://github.com/philippgille/serve"
+version = "0.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/serve"
+github_repo = "philippgille/serve"
+github_portable_asset = "serve_v{version}_Windows_x64.zip"
+portable_available = true

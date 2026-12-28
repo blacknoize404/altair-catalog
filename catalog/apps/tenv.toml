@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tenv"
+name = "Tenv"
+publisher = "tofuutils"
+summary = "OpenTofu, Terraform, Terragrunt, and Atmos version manager, written in Go."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://tofuutils.github.io/tenv/"
+repository = "https://github.com/tofuutils/tenv"
+version = "4.17.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tenv"
+github_repo = "tofuutils/tenv"
+github_portable_asset = "tenv_v{version}_Windows_x86_64.zip"
+github_arm64_asset = "tenv_v{version}_Windows_arm64.zip"
+portable_available = true

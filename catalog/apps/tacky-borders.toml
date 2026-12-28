@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tacky-borders"
+name = "Tacky Borders"
+publisher = "luke-you"
+summary = "Customizable borders for Windows 11 and 10."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lukeyou05/tacky-borders"
+repository = "https://github.com/luke-you/tacky-borders"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/tacky-borders"
+github_repo = "luke-you/tacky-borders"
+github_portable_asset = "tacky-borders-v{version}.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kalk"
+name = "Kalk"
+publisher = "xoofx"
+summary = "Command line calculator app."
+categories = ["education", "utilities", "foss-gems"]
+tags = ["education", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://kalk.dev/"
+repository = "https://github.com/xoofx/kalk"
+version = "0.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/kalk"
+github_repo = "xoofx/kalk"
+github_portable_asset = "kalk.{version}.win-x64.zip"
+github_arm64_asset = "kalk.{version}.win-arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "enigma"
+name = "Enigma"
+publisher = "Enigma-Game"
+summary = "A puzzle game inspired by Oxyd on the Atari ST and Rock'n'Roll on the Amiga."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://www.nongnu.org/enigma/index.html"
+repository = "https://github.com/Enigma-Game/Enigma"
+version = "1.30"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/enigma"
+github_repo = "Enigma-Game/Enigma"
+github_portable_asset = "Enigma-{version}-windows10.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ydl-ui"
+name = "Ydl UI"
+publisher = "Maxstupo"
+summary = "A UI for the command-line video downloader youtube-dl."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Maxstupo/ydl-ui"
+repository = "https://github.com/Maxstupo/ydl-ui"
+version = "2.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/ydl-ui"
+github_repo = "Maxstupo/ydl-ui"
+github_portable_asset = "YDL-UI_v{version}.0_Portable.zip"
+portable_available = true

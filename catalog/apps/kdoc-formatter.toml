@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kdoc-formatter"
+name = "Kdoc Formatter"
+publisher = "tnorbye"
+summary = "Reformats Kotlin KDoc comments, reflowing text and other cleanup."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/tnorbye/kdoc-formatter"
+repository = "https://github.com/tnorbye/kdoc-formatter"
+version = "1.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/kdoc-formatter"
+github_repo = "tnorbye/kdoc-formatter"
+github_portable_asset = "kdoc-formatter-{version}.zip"
+portable_available = true

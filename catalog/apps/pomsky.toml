@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pomsky"
+name = "Pomsky"
+publisher = "pomsky-lang"
+summary = "Pomsky is a new, portable, regular expression language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://pomsky-lang.org"
+repository = "https://github.com/pomsky-lang/pomsky"
+version = "0.12.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pomsky"
+github_repo = "pomsky-lang/pomsky"
+github_portable_asset = "pomsky-bin-x86_64-pc-windows-msvc.zip"
+portable_available = true

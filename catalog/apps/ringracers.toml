@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ringracers"
+name = "RingRacers"
+publisher = "KartKrewDev"
+summary = "Dr. Robotnik's Ring Racers is a kart racing video game originally based on the 3D Sonic the Hedgehog fangame Sonic Robo Blast 2, itself based on a modified version of Doom Legacy."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://kartkrew.org/"
+repository = "https://github.com/KartKrewDev/RingRacers"
+version = "2.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/ringracers"
+github_repo = "KartKrewDev/RingRacers"
+github_setup_asset = "Dr.Robotnik.s-Ring-Racers-v{version}-Installer.exe"
+portable_available = false

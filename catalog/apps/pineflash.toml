@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pineflash"
+name = "Pineflash"
+publisher = "Spagett1"
+summary = "A tool to flash ironos to the pinecil soldering iron and possibly other pine64 devices in the future."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0-only"
+homepage = "https://github.com/Spagett1/PineFlash"
+repository = "https://github.com/Spagett1/pineflash"
+version = "0.5.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/pineflash"
+github_repo = "Spagett1/pineflash"
+github_setup_asset = "pineflash-{version}-win64.exe"
+portable_available = false

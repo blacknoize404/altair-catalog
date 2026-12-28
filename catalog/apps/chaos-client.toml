@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chaos-client"
+name = "Chaos Client"
+publisher = "projectdiscovery"
+summary = "Go client to communicate with Chaos DB API."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://chaos.projectdiscovery.io/"
+repository = "https://github.com/projectdiscovery/chaos-client"
+version = "0.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/chaos-client"
+github_repo = "projectdiscovery/chaos-client"
+github_portable_asset = "chaos-client_{version}_windows_amd64.zip"
+portable_available = true

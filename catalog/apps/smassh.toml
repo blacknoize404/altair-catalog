@@ -1,0 +1,22 @@
+[[apps]]
+slug = "smassh"
+name = "Smassh"
+publisher = "kraanzu"
+summary = "TUI-based typing test application inspired by Monkeytype."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/kraanzu/smassh"
+repository = "https://github.com/kraanzu/smassh"
+version = "3.2.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/smassh"
+github_repo = "kraanzu/smassh"
+github_setup_asset = "windows-smassh.exe"
+portable_available = false

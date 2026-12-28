@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ytt"
+name = "Ytt"
+publisher = "carvel-dev"
+summary = "YAML templating tool that works on YAML structure instead of text."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://carvel.dev/ytt"
+repository = "https://github.com/carvel-dev/ytt"
+version = "0.56.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ytt"
+github_repo = "carvel-dev/ytt"
+github_setup_asset = "ytt-windows-amd64.exe"
+github_arm64_asset = "ytt-windows-arm64.exe"
+portable_available = false

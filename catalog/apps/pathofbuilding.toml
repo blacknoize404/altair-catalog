@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pathofbuilding"
+name = "PathOfBuilding"
+publisher = "Openarl"
+summary = "Offline build planner for Path of Exile."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Openarl/PathOfBuilding"
+repository = "https://github.com/Openarl/PathOfBuilding"
+version = "1.4.170"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "games/pathofbuilding"
+github_repo = "Openarl/PathOfBuilding"
+github_portable_asset = "PathOfBuilding-{version}.zip"
+portable_available = true

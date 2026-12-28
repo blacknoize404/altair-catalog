@@ -1,0 +1,22 @@
+[[apps]]
+slug = "media-tester"
+name = "MediaTester"
+publisher = "dkrahmer"
+summary = "An utility designed to test any media (SD, microSD, thumb drives, memory sticks, etc.) and verify it stores the expected number of bytes."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/dkrahmer/MediaTester"
+repository = "https://github.com/dkrahmer/MediaTester"
+version = "0.4.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/media-tester"
+github_repo = "dkrahmer/MediaTester"
+github_setup_asset = "MediaTester.exe"
+portable_available = false

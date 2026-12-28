@@ -1,0 +1,22 @@
+[[apps]]
+slug = "beeref"
+name = "Beeref"
+publisher = "rbreu"
+summary = "A Simple Reference Image Viewer."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://beeref.org"
+repository = "https://github.com/rbreu/beeref"
+version = "0.3.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/beeref"
+github_repo = "rbreu/beeref"
+github_setup_asset = "BeeRef-{version}.exe"
+portable_available = false

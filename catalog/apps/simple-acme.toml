@@ -1,0 +1,23 @@
+[[apps]]
+slug = "simple-acme"
+name = "Simple Acme"
+publisher = "simple-acme"
+summary = "A Simple ACME Client (fork of win-acme)."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://simple-acme.com/"
+repository = "https://github.com/simple-acme/simple-acme"
+version = "2.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/simple-acme"
+github_repo = "simple-acme/simple-acme"
+github_portable_asset = "simple-acme.v{version}.2566.win-x64.trimmed.zip"
+github_arm64_asset = "simple-acme.v{version}.2566.win-arm64.pluggable.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mailsend-go"
+name = "Mailsend GO"
+publisher = "muquit"
+summary = "A multi-platform command line tool to send mail via SMTP protocol."
+categories = ["communication", "utilities", "foss-gems"]
+tags = ["communication", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/muquit/mailsend-go"
+repository = "https://github.com/muquit/mailsend-go"
+version = "1.0.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/mailsend-go"
+github_repo = "muquit/mailsend-go"
+github_portable_asset = "mailsend-go-v{version}-windows-amd64.d.zip"
+portable_available = true

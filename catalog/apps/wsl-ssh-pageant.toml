@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl-ssh-pageant"
+name = "Wsl Ssh Pageant"
+publisher = "benpye"
+summary = "A Pageant -> TCP bridge for use with WSL, allowing for Pageant to be used as an ssh-ageant within the WSL environment."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/benpye/wsl-ssh-pageant"
+repository = "https://github.com/benpye/wsl-ssh-pageant"
+version = "20201121.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/wsl-ssh-pageant"
+github_repo = "benpye/wsl-ssh-pageant"
+github_setup_asset = "wsl-ssh-pageant-amd64.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "universal-ctags"
+name = "Universal Ctags"
+publisher = "universal-ctags"
+summary = "Generates an index (or tag) file of language objects found in source files for many popular programming languages."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://ctags.io"
+repository = "https://github.com/universal-ctags/ctags-win32"
+version = "6.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/universal-ctags"
+github_repo = "universal-ctags/ctags-win32"
+github_portable_asset = "ctags-v{version}-x64.zip"
+portable_available = true

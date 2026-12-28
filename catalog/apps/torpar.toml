@@ -1,0 +1,22 @@
+[[apps]]
+slug = "torpar"
+name = "Torpar"
+publisher = "varbhat"
+summary = "TUI Client for Torrent Paradise."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/varbhat/torpar"
+repository = "https://github.com/varbhat/torpar"
+version = "1.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/torpar"
+github_repo = "varbhat/torpar"
+github_setup_asset = "torpar-win-amd64.exe"
+portable_available = false

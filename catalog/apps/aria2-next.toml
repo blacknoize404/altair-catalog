@@ -1,0 +1,23 @@
+[[apps]]
+slug = "aria2-next"
+name = "Aria2 Next"
+publisher = "AnInsomniacy"
+summary = "Maintained aria2 fork with extensive bug fixes and modernized architecture."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://github.com/AnInsomniacy/aria2-next"
+repository = "https://github.com/AnInsomniacy/aria2-next"
+version = "3.1.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/aria2-next"
+github_repo = "AnInsomniacy/aria2-next"
+github_setup_asset = "aria2-next-{version}-windows-x86_64.exe"
+github_arm64_asset = "aria2-next-{version}-windows-arm64.exe"
+portable_available = false

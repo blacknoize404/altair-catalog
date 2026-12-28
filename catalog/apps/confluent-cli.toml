@@ -1,0 +1,22 @@
+[[apps]]
+slug = "confluent-cli"
+name = "Confluent Cli"
+publisher = "confluentinc"
+summary = "The Confluent command-line interface (CLI)."
+categories = ["developer"]
+tags = ["developer", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://docs.confluent.io/confluent-cli/current/overview.html"
+repository = "https://github.com/confluentinc/cli"
+version = "4.85.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/confluent-cli"
+github_repo = "confluentinc/cli"
+github_portable_asset = "confluent_{version}_windows_amd64.zip"
+portable_available = true

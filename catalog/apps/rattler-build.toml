@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rattler-build"
+name = "Rattler Build"
+publisher = "prefix-dev"
+summary = "A universal Conda package builder for Windows, macOS and Linux."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://rattler-build.prefix.dev/"
+repository = "https://github.com/prefix-dev/rattler-build"
+version = "0.82.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/rattler-build"
+github_repo = "prefix-dev/rattler-build"
+github_portable_asset = "rattler-build-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "rattler-build-aarch64-pc-windows-msvc.exe"
+portable_available = true

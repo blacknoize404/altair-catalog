@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deew"
+name = "Deew"
+publisher = "pcrlnd"
+summary = "Dolby Encoding Engine Wrapper."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/pcrlnd/deew"
+repository = "https://github.com/pcrlnd/deew"
+version = "5.10.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/deew"
+github_repo = "pcrlnd/deew"
+github_setup_asset = "deew.exe"
+portable_available = false

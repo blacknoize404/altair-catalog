@@ -1,0 +1,22 @@
+[[apps]]
+slug = "codesnap"
+name = "Codesnap"
+publisher = "codesnap-rs"
+summary = "Command-line tool for generating beautiful code snippets."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/codesnap-rs/codesnap"
+repository = "https://github.com/codesnap-rs/codesnap"
+version = "0.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/codesnap"
+github_repo = "codesnap-rs/codesnap"
+github_portable_asset = "codesnap-cli_v{version}_x86_64-pc-windows-msvc.zip"
+portable_available = true

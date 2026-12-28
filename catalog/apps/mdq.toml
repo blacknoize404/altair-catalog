@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mdq"
+name = "Mdq"
+publisher = "yshavit"
+summary = "Like jq but for Markdown."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/yshavit/mdq"
+repository = "https://github.com/yshavit/mdq"
+version = "0.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/mdq"
+github_repo = "yshavit/mdq"
+github_portable_asset = "mdq-windows-x64.zip"
+portable_available = true

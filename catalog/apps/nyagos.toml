@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nyagos"
+name = "Nyagos"
+publisher = "nyaosorg"
+summary = "The hybrid Commandline Shell betweeeeeeen UNIX & DOS."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://nyaos.org/nyagos/"
+repository = "https://github.com/nyaosorg/nyagos"
+version = "4.4.20_2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/nyagos"
+github_repo = "nyaosorg/nyagos"
+github_portable_asset = "nyagos-{version}-windows-amd64.zip"
+portable_available = true

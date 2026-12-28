@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nohboard"
+name = "NohBoard"
+publisher = "ThoNohT"
+summary = "A keyboard visualizer."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/ThoNohT/NohBoard"
+repository = "https://github.com/ThoNohT/NohBoard"
+version = "1.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/nohboard"
+github_repo = "ThoNohT/NohBoard"
+github_portable_asset = "NohBoard-ReWrite-v{version}.zip"
+portable_available = true

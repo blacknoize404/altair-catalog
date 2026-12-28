@@ -1,0 +1,22 @@
+[[apps]]
+slug = "harfbuzz"
+name = "Harfbuzz"
+publisher = "harfbuzz"
+summary = "Text shaping engine. Supports OpenType and Apple Advanced Typography."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://harfbuzz.github.io/"
+repository = "https://github.com/harfbuzz/harfbuzz"
+version = "15.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 80
+
+[apps.sources]
+scoop = "main/harfbuzz"
+github_repo = "harfbuzz/harfbuzz"
+github_portable_asset = "harfbuzz-win64-{version}.zip"
+portable_available = true

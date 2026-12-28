@@ -1,0 +1,22 @@
+[[apps]]
+slug = "millennium-installer"
+name = "Millennium Installer"
+publisher = "SteamClientHomebrew"
+summary = "Simple standalone program which automates the installation, removal and maintenance of Millennium."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://steambrew.app"
+repository = "https://github.com/SteamClientHomebrew/Installer"
+version = "1.12.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/millennium-installer"
+github_repo = "SteamClientHomebrew/Installer"
+github_setup_asset = "MillenniumInstaller-Windows.exe"
+portable_available = false

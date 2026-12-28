@@ -1,0 +1,22 @@
+[[apps]]
+slug = "less"
+name = "Less"
+publisher = "jftuga"
+summary = "A terminal pager program used to view (but not change) the contents of a text file one screen at a time, similar to the 'more' command."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.greenwoodsoftware.com/less/"
+repository = "https://github.com/jftuga/less-Windows"
+version = "less-v710"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/less"
+github_repo = "jftuga/less-Windows"
+github_portable_asset = "less-x64.zip"
+portable_available = true

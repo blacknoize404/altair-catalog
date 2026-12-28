@@ -1,0 +1,23 @@
+[[apps]]
+slug = "scala-cli"
+name = "Scala Cli"
+publisher = "VirtusLab"
+summary = "Command-line tool to interact with the Scala language. It lets you compile, run, test, and package your Scala code (and more!)."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://scala-cli.virtuslab.org/"
+repository = "https://github.com/VirtusLab/scala-cli"
+version = "1.20.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/scala-cli"
+github_repo = "VirtusLab/scala-cli"
+github_portable_asset = "scala-cli-x86_64-pc-win32.zip"
+github_arm64_asset = "scala-cli-aarch64-pc-win32-jvm.zip"
+portable_available = true

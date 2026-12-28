@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gog-galaxy-plugin-downloader"
+name = "Gog Galaxy Plugin Downloader"
+publisher = "Slashbunny"
+summary = "GOG Galaxy 2.0 plugin downloader."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Slashbunny/gog-galaxy-plugin-downloader"
+repository = "https://github.com/Slashbunny/gog-galaxy-plugin-downloader"
+version = "0.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/gog-galaxy-plugin-downloader"
+github_repo = "Slashbunny/gog-galaxy-plugin-downloader"
+github_portable_asset = "gog-plugins-downloader-v{version}.zip"
+portable_available = true

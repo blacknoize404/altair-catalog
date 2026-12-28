@@ -1,0 +1,22 @@
+[[apps]]
+slug = "outlook-window-hook"
+name = "OutlookWindowHook"
+publisher = "Palsternakka"
+summary = "Keep Outlook running in the background when the main window is closed."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Palsternakka/OutlookWindowHook"
+repository = "https://github.com/Palsternakka/OutlookWindowHook"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/outlook-window-hook"
+github_repo = "Palsternakka/OutlookWindowHook"
+github_portable_asset = "OutlookWindowsHook-Standalone.zip"
+portable_available = true

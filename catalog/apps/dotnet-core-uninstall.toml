@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dotnet-core-uninstall"
+name = "Dotnet Core Uninstall"
+publisher = "dotnet"
+summary = "The .NET uninstall tool (dotnet-core-uninstall) lets you remove .NET SDKs and runtimes from a system."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://learn.microsoft.com/en-us/dotnet/core/additional-tools/uninstall-tool"
+repository = "https://github.com/dotnet/cli-lab"
+version = "1.7.756201"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/dotnet-core-uninstall"
+github_repo = "dotnet/cli-lab"
+github_setup_asset = "dotnet-core-uninstall.msi"
+portable_available = false

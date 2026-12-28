@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ccl"
+name = "Ccl"
+publisher = "Clozure"
+summary = "Clozure Common Lisp."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ccl.clozure.com/"
+repository = "https://github.com/Clozure/ccl"
+version = "1.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ccl"
+github_repo = "Clozure/ccl"
+github_portable_asset = "ccl-{version}-windowsx86.zip"
+portable_available = true

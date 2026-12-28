@@ -1,0 +1,23 @@
+[[apps]]
+slug = "redumper"
+name = "Redumper"
+publisher = "superg"
+summary = "Command-line tool for creating accurate optical disc dumps."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/superg/redumper"
+repository = "https://github.com/superg/redumper"
+version = "b793"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/redumper"
+github_repo = "superg/redumper"
+github_portable_asset = "redumper-{version}-windows-x64.zip"
+github_arm64_asset = "redumper-{version}-windows-arm64.zip"
+portable_available = true

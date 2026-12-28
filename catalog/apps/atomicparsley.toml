@@ -1,0 +1,22 @@
+[[apps]]
+slug = "atomicparsley"
+name = "Atomicparsley"
+publisher = "wez"
+summary = "Lightweight command line program for reading, parsing and setting metadata into MPEG-4 files."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/wez/atomicparsley"
+repository = "https://github.com/wez/atomicparsley"
+version = "20240608.083822.1ed9031"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/atomicparsley"
+github_repo = "wez/atomicparsley"
+github_portable_asset = "AtomicParsleyWindows.zip"
+portable_available = true

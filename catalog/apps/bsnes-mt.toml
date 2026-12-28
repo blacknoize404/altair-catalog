@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bsnes-mt"
+name = "Bsnes Mt"
+publisher = "Marat-Tanalin"
+summary = "Bsnes-mt is a fork of bsnes that adds video features like pixel-perfect, integer-ratio scaling, as well as the aspect ratio that corresponds to that of the SNES console."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT|GPL-3.0-or-later"
+homepage = "https://tanalin.com/en/projects/bsnes-mt/"
+repository = "https://github.com/Marat-Tanalin/bsnes-mt"
+version = "1.3.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/bsnes-mt"
+github_repo = "Marat-Tanalin/bsnes-mt"
+github_portable_asset = "bsnes-mt-{version}.7z"
+portable_available = true

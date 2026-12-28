@@ -1,0 +1,22 @@
+[[apps]]
+slug = "discord-rpc-extension"
+name = "Discord-RPC-Extension"
+publisher = "lolamtisch"
+summary = "Server for the Discord RPC Extension."
+categories = ["communication", "utilities", "foss-gems"]
+tags = ["communication", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/lolamtisch/Discord-RPC-Extension"
+repository = "https://github.com/lolamtisch/Discord-RPC-Extension"
+version = "0.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/discord-rpc-extension"
+github_repo = "lolamtisch/Discord-RPC-Extension"
+github_portable_asset = "windows_64bit.zip"
+portable_available = true

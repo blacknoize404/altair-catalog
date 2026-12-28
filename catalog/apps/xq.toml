@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xq"
+name = "Xq"
+publisher = "sibprogrammer"
+summary = "Command-line XML and HTML beautifier and content extractor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sibprogrammer/xq"
+repository = "https://github.com/sibprogrammer/xq"
+version = "1.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/xq"
+github_repo = "sibprogrammer/xq"
+github_portable_asset = "xq_{version}_windows_amd64.zip"
+portable_available = true

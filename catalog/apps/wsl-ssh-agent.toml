@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wsl-ssh-agent"
+name = "Wsl Ssh Agent"
+publisher = "rupor-github"
+summary = "Helper to interface with Windows ssh-agent.exe service from Windows Subsystem for Linux (WSL)."
+categories = ["security", "productivity", "foss-gems"]
+tags = ["security", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/rupor-github/wsl-ssh-agent"
+repository = "https://github.com/rupor-github/wsl-ssh-agent"
+version = "1.6.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/wsl-ssh-agent"
+github_repo = "rupor-github/wsl-ssh-agent"
+github_portable_asset = "wsl-ssh-agent.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xfetch"
+name = "Xfetch"
+publisher = "xfetch-cli"
+summary = "A fast, customizable system information fetch tool for the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/xfetch-cli/xfetch"
+repository = "https://github.com/xfetch-cli/xfetch"
+version = "1.0.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/xfetch"
+github_repo = "xfetch-cli/xfetch"
+github_portable_asset = "xfetch-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

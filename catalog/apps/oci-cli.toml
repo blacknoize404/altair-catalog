@@ -1,0 +1,22 @@
+[[apps]]
+slug = "oci-cli"
+name = "Oci Cli"
+publisher = "oracle"
+summary = "Command line interface for Oracle Cloud Infrastructure."
+categories = ["developer"]
+tags = ["developer", "desktop"]
+badges = []
+license = "UPL-1.0"
+homepage = "https://cloud.oracle.com/cloud-infrastructure"
+repository = "https://github.com/oracle/oci-cli"
+version = "3.99.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/oci-cli"
+github_repo = "oracle/oci-cli"
+github_setup_asset = "oci-cli-{version}-Windows-Server-Installer.msi"
+portable_available = false

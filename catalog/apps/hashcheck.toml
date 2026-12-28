@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hashcheck"
+name = "HashCheck"
+publisher = "gurnec"
+summary = "HashCheck Shell Extension for Windows with added SHA2, SHA3, and multithreading."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/gurnec/HashCheck"
+repository = "https://github.com/gurnec/HashCheck"
+version = "2.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "extras/hashcheck"
+github_repo = "gurnec/HashCheck"
+github_setup_asset = "HashCheckSetup-v{version}.exe"
+portable_available = false

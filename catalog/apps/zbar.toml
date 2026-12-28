@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zbar"
+name = "Zbar"
+publisher = "mchehab"
+summary = "Application and library for reading bar codes from various sources."
+categories = ["utilities", "media", "foss-gems"]
+tags = ["utilities", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1"
+homepage = "https://github.com/mchehab/zbar"
+repository = "https://github.com/mchehab/zbar"
+version = "0.23.95"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/zbar"
+github_repo = "mchehab/zbar"
+github_portable_asset = "zbar-win_x86_64-DShow.zip"
+portable_available = true

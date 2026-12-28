@@ -1,0 +1,22 @@
+[[apps]]
+slug = "open-log-viewer"
+name = "Open Log Viewer"
+publisher = "tmoreno"
+summary = "Multi-platform log viewer built with Electron and styled with Material Design."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/tmoreno/open-log-viewer"
+repository = "https://github.com/tmoreno/open-log-viewer"
+version = "1.6.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/open-log-viewer"
+github_repo = "tmoreno/open-log-viewer"
+github_setup_asset = "open-log-viewer_{version}.exe"
+portable_available = false

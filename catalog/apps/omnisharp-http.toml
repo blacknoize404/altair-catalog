@@ -1,0 +1,23 @@
+[[apps]]
+slug = "omnisharp-http"
+name = "Omnisharp Http"
+publisher = "OmniSharp"
+summary = "A .NET development platform based on roslyn workspaces."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.omnisharp.net"
+repository = "https://github.com/OmniSharp/omnisharp-roslyn"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/omnisharp-http"
+github_repo = "OmniSharp/omnisharp-roslyn"
+github_portable_asset = "omnisharp-win-x64.zip"
+github_arm64_asset = "omnisharp-win-arm64.zip"
+portable_available = true

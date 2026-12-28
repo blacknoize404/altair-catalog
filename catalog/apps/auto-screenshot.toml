@@ -1,0 +1,22 @@
+[[apps]]
+slug = "auto-screenshot"
+name = "AutoScreenshot"
+publisher = "artem78"
+summary = "Automatic screenshots at fixed time intervals."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["design", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/artem78/AutoScreenshot"
+repository = "https://github.com/artem78/AutoScreenshot"
+version = "1.23.4.200"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/auto-screenshot"
+github_repo = "artem78/AutoScreenshot"
+github_portable_asset = "AutoScreenshot_v{version}_Windows_x64_portable.zip"
+portable_available = true

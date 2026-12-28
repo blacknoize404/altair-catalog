@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qrscan"
+name = "Qrscan"
+publisher = "sayanarijit"
+summary = "Scan a QR code in the terminal using the system camera or a given image."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sayanarijit/qrscan"
+repository = "https://github.com/sayanarijit/qrscan"
+version = "0.1.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/qrscan"
+github_repo = "sayanarijit/qrscan"
+github_portable_asset = "qrscan-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

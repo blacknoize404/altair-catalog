@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pageedit"
+name = "PageEdit"
+publisher = "Sigil-Ebook"
+summary = "EPub XHTML Visual Editor."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/Sigil-Ebook/PageEdit"
+repository = "https://github.com/Sigil-Ebook/PageEdit"
+version = "2.7.6"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/pageedit"
+github_repo = "Sigil-Ebook/PageEdit"
+github_setup_asset = "PageEdit-{version}-Windows-x64-Setup.exe"
+portable_available = false

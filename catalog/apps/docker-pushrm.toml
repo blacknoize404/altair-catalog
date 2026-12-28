@@ -1,0 +1,22 @@
+[[apps]]
+slug = "docker-pushrm"
+name = "Docker Pushrm"
+publisher = "christian-korneck"
+summary = "Docker Push Readme - a Docker CLI plugin to update container repo docs."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/christian-korneck/docker-pushrm"
+repository = "https://github.com/christian-korneck/docker-pushrm"
+version = "1.9.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/docker-pushrm"
+github_repo = "christian-korneck/docker-pushrm"
+github_setup_asset = "docker-pushrm_windows_amd64.exe"
+portable_available = false

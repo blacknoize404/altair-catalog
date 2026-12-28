@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dapr-cli"
+name = "Dapr Cli"
+publisher = "dapr"
+summary = "Command-line tools for Dapr."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/dapr/cli"
+repository = "https://github.com/dapr/cli"
+version = "1.19.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/dapr-cli"
+github_repo = "dapr/cli"
+github_portable_asset = "dapr_windows_amd64.zip"
+portable_available = true

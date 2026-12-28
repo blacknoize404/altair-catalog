@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ov"
+name = "Ov"
+publisher = "noborus"
+summary = "Feature-rich terminal-based text viewer."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://noborus.github.io/ov"
+repository = "https://github.com/noborus/ov"
+version = "0.55.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/ov"
+github_repo = "noborus/ov"
+github_portable_asset = "ov_{version}_windows_amd64.zip"
+github_arm64_asset = "ov_{version}_windows_arm64.zip"
+portable_available = true

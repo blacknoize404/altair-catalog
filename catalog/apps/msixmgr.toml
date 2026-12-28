@@ -1,0 +1,22 @@
+[[apps]]
+slug = "msixmgr"
+name = "Msixmgr"
+publisher = "microsoft"
+summary = "Command-line tool for installing, managing and unpacking MSIX packages."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/microsoft/msix-packaging"
+repository = "https://github.com/microsoft/msix-packaging"
+version = "MSIX-Core-1.2-release"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/msixmgr"
+github_repo = "microsoft/msix-packaging"
+github_portable_asset = "msixmgr.zip"
+portable_available = true

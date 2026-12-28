@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ascii-image-converter"
+name = "Ascii Image Converter"
+publisher = "TheZoraiz"
+summary = "A cross-platform command-line tool to convert images into ascii art and print them on the console. Now supports braille art!"
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/TheZoraiz/ascii-image-converter/"
+repository = "https://github.com/TheZoraiz/ascii-image-converter"
+version = "1.13.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/ascii-image-converter"
+github_repo = "TheZoraiz/ascii-image-converter"
+github_portable_asset = "ascii-image-converter_Windows_amd64_64bit.zip"
+github_arm64_asset = "ascii-image-converter_Windows_arm64_64bit.zip"
+portable_available = true

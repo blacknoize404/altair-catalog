@@ -1,0 +1,23 @@
+[[apps]]
+slug = "glitter"
+name = "Glitter"
+publisher = "Milo123459"
+summary = "Git tooling of the future."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Milo123459/glitter"
+repository = "https://github.com/Milo123459/glitter"
+version = "1.6.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/glitter"
+github_repo = "Milo123459/glitter"
+github_portable_asset = "glitter-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "glitter-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mpls"
+name = "Mpls"
+publisher = "mhersson"
+summary = "Markdown Preview Language Server."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/mhersson/mpls"
+repository = "https://github.com/mhersson/mpls"
+version = "0.24.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/mpls"
+github_repo = "mhersson/mpls"
+github_portable_asset = "mpls_{version}_windows_amd64.zip"
+github_arm64_asset = "mpls_{version}_windows_arm64.zip"
+portable_available = true

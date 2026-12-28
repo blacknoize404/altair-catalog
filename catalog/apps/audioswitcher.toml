@@ -1,0 +1,22 @@
+[[apps]]
+slug = "audioswitcher"
+name = "Audioswitcher"
+publisher = "xenolightning"
+summary = "Makes switching between sound devices trivial. No longer do you have to go into Control Panel or the Windows® Sound options, instead there is an easy to access icon, or even hotkeys."
+categories = ["developer", "utilities"]
+tags = ["developer", "utilities", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "MS-PL"
+homepage = "https://audioswit.ch"
+repository = "https://github.com/xenolightning/AudioSwitcher_v1"
+version = "1.8.0.142"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/audioswitcher"
+github_repo = "xenolightning/AudioSwitcher_v1"
+github_portable_asset = "AudioSwitcher.zip"
+portable_available = true

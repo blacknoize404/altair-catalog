@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clink-flex-prompt"
+name = "Clink Flex Prompt"
+publisher = "chrisant996"
+summary = "Flexible customizable prompt for Clink."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/chrisant996/clink-flex-prompt"
+repository = "https://github.com/chrisant996/clink-flex-prompt"
+version = "0.18"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/clink-flex-prompt"
+github_repo = "chrisant996/clink-flex-prompt"
+github_portable_asset = "clink-flex-prompt-{version}.zip"
+portable_available = true

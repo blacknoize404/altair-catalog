@@ -1,0 +1,22 @@
+[[apps]]
+slug = "syncmlviewer"
+name = "SyncMLViewer"
+publisher = "okieselbach"
+summary = "A small real time SyncML protocol Viewer."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/okieselbach/SyncMLViewer"
+repository = "https://github.com/okieselbach/SyncMLViewer"
+version = "1.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/syncmlviewer"
+github_repo = "okieselbach/SyncMLViewer"
+github_portable_asset = "SyncMLViewer-v140.zip"
+portable_available = true

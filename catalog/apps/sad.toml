@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sad"
+name = "Sad"
+publisher = "ms-jpq"
+summary = "CLI search and replace | Space Age seD."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/ms-jpq/sad"
+repository = "https://github.com/ms-jpq/sad"
+version = "0.4.33"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/sad"
+github_repo = "ms-jpq/sad"
+github_portable_asset = "x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "aarch64-pc-windows-msvc.zip"
+portable_available = true

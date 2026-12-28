@@ -1,0 +1,22 @@
+[[apps]]
+slug = "simplyserial"
+name = "SimplySerial"
+publisher = "fasteddy516"
+summary = "A serial terminal that runs as a Windows console application."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/fasteddy516/SimplySerial"
+repository = "https://github.com/fasteddy516/SimplySerial"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/simplyserial"
+github_repo = "fasteddy516/SimplySerial"
+github_portable_asset = "SimplySerial_{version}_standalone.zip"
+portable_available = true

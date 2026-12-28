@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uncap"
+name = "Uncap"
+publisher = "susam"
+summary = "Map Caps Lock to Escape, or any key to any key."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/susam/uncap"
+repository = "https://github.com/susam/uncap"
+version = "0.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/uncap"
+github_repo = "susam/uncap"
+github_setup_asset = "uncap.exe"
+portable_available = false

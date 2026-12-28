@@ -1,0 +1,23 @@
+[[apps]]
+slug = "flamelens"
+name = "Flamelens"
+publisher = "YS-L"
+summary = "Interactive flamegraph viewer in the terminal."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/YS-L/flamelens"
+repository = "https://github.com/YS-L/flamelens"
+version = "0.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/flamelens"
+github_repo = "YS-L/flamelens"
+github_portable_asset = "flamelens-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "flamelens-aarch64-pc-windows-msvc.zip"
+portable_available = true

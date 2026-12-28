@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gitas"
+name = "Gitas"
+publisher = "letmutex"
+summary = "A terminal UI to switch between multiple Git accounts and run git commands as any of them."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/letmutex/gitas"
+repository = "https://github.com/letmutex/gitas"
+version = "0.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/gitas"
+github_repo = "letmutex/gitas"
+github_portable_asset = "gitas-v{version}-windows-x64.zip"
+github_arm64_asset = "gitas-v{version}-windows-arm64.zip"
+portable_available = true

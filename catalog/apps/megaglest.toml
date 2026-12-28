@@ -1,0 +1,22 @@
+[[apps]]
+slug = "megaglest"
+name = "Megaglest"
+publisher = "MegaGlest"
+summary = "Real-time 3D strategy game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0-or-later"
+homepage = "https://megaglest.org/"
+repository = "https://github.com/MegaGlest/megaglest-source"
+version = "3.13.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/megaglest"
+github_repo = "MegaGlest/megaglest-source"
+github_setup_asset = "MegaGlest-Installer-{version}_windows_64bit.exe"
+portable_available = false

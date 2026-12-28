@@ -1,0 +1,22 @@
+[[apps]]
+slug = "luau-lsp"
+name = "Luau Lsp"
+publisher = "JohnnyMorganz"
+summary = "Language Server Implementation for Luau."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/JohnnyMorganz/luau-lsp"
+repository = "https://github.com/JohnnyMorganz/luau-lsp"
+version = "1.71.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/luau-lsp"
+github_repo = "JohnnyMorganz/luau-lsp"
+github_portable_asset = "luau-lsp-win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "walksnail-osd-tool"
+name = "Walksnail Osd Tool"
+publisher = "avsaase"
+summary = "Cross-platform tool for rendering the flight controller OSD and SRT data from the Walksnail Avatar HD FPV system on top of the goggle or VRX recording."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/avsaase/walksnail-osd-tool"
+repository = "https://github.com/avsaase/walksnail-osd-tool"
+version = "0.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/walksnail-osd-tool"
+github_repo = "avsaase/walksnail-osd-tool"
+github_portable_asset = "walksnail-osd-tool-windows.zip"
+portable_available = true

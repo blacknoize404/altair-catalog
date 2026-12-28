@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bom"
+name = "Bom"
+publisher = "kubernetes-sigs"
+summary = "A utility that lets you create, view and transform Software Bills of Materials (SBOMs)."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://kubernetes-sigs.github.io/bom/"
+repository = "https://github.com/kubernetes-sigs/bom"
+version = "0.8.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/bom"
+github_repo = "kubernetes-sigs/bom"
+github_setup_asset = "bom-amd64-windows.exe"
+portable_available = false

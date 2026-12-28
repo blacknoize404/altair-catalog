@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nancy"
+name = "Nancy"
+publisher = "sonatype-nexus-community"
+summary = "A tool to check for vulnerabilities in Golang dependencies, powered by Sonatype OSS Index."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/sonatype-nexus-community/nancy"
+repository = "https://github.com/sonatype-nexus-community/nancy"
+version = "2.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/nancy"
+github_repo = "sonatype-nexus-community/nancy"
+github_portable_asset = "nancy-v{version}-windows-amd64.zip"
+portable_available = true

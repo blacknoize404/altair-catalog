@@ -1,0 +1,22 @@
+[[apps]]
+slug = "inbac"
+name = "Inbac"
+publisher = "weclaw1"
+summary = "Python application for fast interactive image cropping."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/weclaw1/inbac"
+repository = "https://github.com/weclaw1/inbac"
+version = "2.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/inbac"
+github_repo = "weclaw1/inbac"
+github_portable_asset = "inbac-Windows.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "civo"
+name = "Civo"
+publisher = "civo"
+summary = "CLI library for managing cloud resources such as instances and Kubernetes clusters at Civo.com."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/civo/cli"
+repository = "https://github.com/civo/cli"
+version = "1.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/civo"
+github_repo = "civo/cli"
+github_portable_asset = "civo-{version}-windows-amd64.zip"
+github_arm64_asset = "civo-{version}-windows-arm64.zip"
+portable_available = true

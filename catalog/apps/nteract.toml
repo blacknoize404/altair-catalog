@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nteract"
+name = "Nteract"
+publisher = "nteract"
+summary = "Nteract and create with data, words, and visuals."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://nteract.io"
+repository = "https://github.com/nteract/nteract"
+version = "2.11.0-stable.202611261702"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/nteract"
+github_repo = "nteract/nteract"
+github_setup_asset = "runtimed-windows-x64.exe"
+github_arm64_asset = "runtimed-windows-arm64.exe"
+portable_available = false

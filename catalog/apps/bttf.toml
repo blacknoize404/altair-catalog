@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bttf"
+name = "Bttf"
+publisher = "BurntSushi"
+summary = "A command line tool for datetime arithmetic, parsing, formatting and more."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/BurntSushi/bttf"
+repository = "https://github.com/BurntSushi/bttf"
+version = "0.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/bttf"
+github_repo = "BurntSushi/bttf"
+github_portable_asset = "bttf-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

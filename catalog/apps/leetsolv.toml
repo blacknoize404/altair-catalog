@@ -1,0 +1,23 @@
+[[apps]]
+slug = "leetsolv"
+name = "Leetsolv"
+publisher = "eannchen"
+summary = "A CLI tool for DSA problem revision with spaced repetition, powered by a customized SuperMemo 2 algorithm."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/eannchen/leetsolv"
+repository = "https://github.com/eannchen/leetsolv"
+version = "1.2.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/leetsolv"
+github_repo = "eannchen/leetsolv"
+github_setup_asset = "leetsolv-windows-amd64.exe"
+github_arm64_asset = "leetsolv-windows-arm64.exe"
+portable_available = false

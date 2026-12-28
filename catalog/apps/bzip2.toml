@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bzip2"
+name = "Bzip2"
+publisher = "philr"
+summary = "Freely available, patent free, high-quality data compressor."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/philr/bzip2-windows"
+repository = "https://github.com/philr/bzip2-windows"
+version = "1.0.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/bzip2"
+github_repo = "philr/bzip2-windows"
+github_portable_asset = "bzip2-{version}-win-x64.zip"
+portable_available = true

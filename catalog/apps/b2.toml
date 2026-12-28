@@ -1,0 +1,22 @@
+[[apps]]
+slug = "b2"
+name = "B2"
+publisher = "Backblaze"
+summary = "Command-line tool that gives easy access to all of the capabilities of B2 Cloud Storage."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://www.backblaze.com/b2/docs/quick_command_line.html"
+repository = "https://github.com/Backblaze/B2_Command_Line_Tool"
+version = "5.0.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/b2"
+github_repo = "Backblaze/B2_Command_Line_Tool"
+github_setup_asset = "b2-windows.exe"
+portable_available = false

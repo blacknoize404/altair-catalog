@@ -1,0 +1,22 @@
+[[apps]]
+slug = "plex-mpv-shim"
+name = "Plex Mpv Shim"
+publisher = "iwalton3"
+summary = "Cast media from Plex Mobile and Web apps to MPV. (Unofficial)."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/iwalton3/plex-mpv-shim"
+repository = "https://github.com/iwalton3/plex-mpv-shim"
+version = "1.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/plex-mpv-shim"
+github_repo = "iwalton3/plex-mpv-shim"
+github_setup_asset = "plex-mpv-shim_{version}_installer.exe"
+portable_available = false

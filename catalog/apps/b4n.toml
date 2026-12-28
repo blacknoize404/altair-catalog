@@ -1,0 +1,23 @@
+[[apps]]
+slug = "b4n"
+name = "B4n"
+publisher = "fioletoven"
+summary = "Lightweight and fast terminal UI application for browsing Kubernetes clusters and their resources."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/fioletoven/b4n"
+repository = "https://github.com/fioletoven/b4n"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/b4n"
+github_repo = "fioletoven/b4n"
+github_portable_asset = "b4n-{version}-x86_64-windows.zip"
+github_arm64_asset = "b4n-{version}-aarch64-windows.zip"
+portable_available = true

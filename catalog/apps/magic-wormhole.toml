@@ -1,0 +1,22 @@
+[[apps]]
+slug = "magic-wormhole"
+name = "Magic Wormhole"
+publisher = "aquacash5"
+summary = "Securely transfer data between computers."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://magic-wormhole.readthedocs.io/en/latest/"
+repository = "https://github.com/aquacash5/magic-wormhole-exe"
+version = "0.25.0.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/magic-wormhole"
+github_repo = "aquacash5/magic-wormhole-exe"
+github_setup_asset = "wormhole.exe"
+portable_available = false

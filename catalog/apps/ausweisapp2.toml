@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ausweisapp2"
+name = "Ausweisapp2"
+publisher = "Governikus"
+summary = "Authenticate to websites with german ID."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "EUPL-1.2"
+homepage = "https://www.ausweisapp.bund.de/"
+repository = "https://github.com/Governikus/AusweisApp"
+version = "2.6.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/ausweisapp2"
+github_repo = "Governikus/AusweisApp"
+github_setup_asset = "AusweisApp-{version}-AMD64.msi"
+portable_available = false

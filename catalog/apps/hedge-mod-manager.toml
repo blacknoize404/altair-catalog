@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hedge-mod-manager"
+name = "HedgeModManager"
+publisher = "thesupersonic16"
+summary = "Mod manager for all PC Hedgehog Engine Sonic games (and Puyo Puyo Tetris 2)."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/thesupersonic16/HedgeModManager/"
+repository = "https://github.com/thesupersonic16/HedgeModManager"
+version = "7.15"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/hedge-mod-manager"
+github_repo = "thesupersonic16/HedgeModManager"
+github_setup_asset = "HedgeModManager.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tidy"
+name = "Tidy"
+publisher = "htacg"
+summary = "Tidy HTML and XML files."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://www.html-tidy.org/"
+repository = "https://github.com/htacg/tidy-html5"
+version = "5.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/tidy"
+github_repo = "htacg/tidy-html5"
+github_portable_asset = "tidy-{version}-win64.zip"
+portable_available = true

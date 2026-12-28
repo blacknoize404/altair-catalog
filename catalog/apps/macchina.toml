@@ -1,0 +1,23 @@
+[[apps]]
+slug = "macchina"
+name = "Macchina"
+publisher = "Macchina-CLI"
+summary = "A system information fetcher, with an emphasis on performance and minimalism."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/Macchina-CLI/macchina"
+repository = "https://github.com/Macchina-CLI/macchina"
+version = "6.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/macchina"
+github_repo = "Macchina-CLI/macchina"
+github_setup_asset = "macchina-v{version}-windows-x86_64.exe"
+github_arm64_asset = "macchina-v{version}-windows-aarch64.exe"
+portable_available = false

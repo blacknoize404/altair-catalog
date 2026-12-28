@@ -1,0 +1,23 @@
+[[apps]]
+slug = "superhtml"
+name = "Superhtml"
+publisher = "kristoff-it"
+summary = "HTML Language Server & Templating Language Library."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/kristoff-it/superhtml"
+repository = "https://github.com/kristoff-it/superhtml"
+version = "0.7.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/superhtml"
+github_repo = "kristoff-it/superhtml"
+github_portable_asset = "x86_64-windows.zip"
+github_arm64_asset = "aarch64-windows.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gotify-cli"
+name = "Gotify Cli"
+publisher = "gotify"
+summary = "A command line interface for pushing messages to Gotify server."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://gotify.net/"
+repository = "https://github.com/gotify/cli"
+version = "2.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gotify-cli"
+github_repo = "gotify/cli"
+github_setup_asset = "gotify-cli-windows-amd64.exe"
+portable_available = false

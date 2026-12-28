@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mfgtools"
+name = "Mfgtools"
+publisher = "nxp-imx"
+summary = "Freescale/NXP I.MX Chip image deploy tools."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/nxp-imx/mfgtools"
+repository = "https://github.com/nxp-imx/mfgtools"
+version = "uuu_1.5.243"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/mfgtools"
+github_repo = "nxp-imx/mfgtools"
+github_setup_asset = "uuu.exe"
+portable_available = false

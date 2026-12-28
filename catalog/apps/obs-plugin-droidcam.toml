@@ -1,0 +1,22 @@
+[[apps]]
+slug = "obs-plugin-droidcam"
+name = "Obs Plugin Droidcam"
+publisher = "dev47apps"
+summary = "An OBS plugin that allows the user to use their phone as a webcam for OBS Studio."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://www.dev47apps.com/obs/"
+repository = "https://github.com/dev47apps/droidcam-obs-plugin"
+version = "2.5.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/obs-plugin-droidcam"
+github_repo = "dev47apps/droidcam-obs-plugin"
+github_setup_asset = "DroidCamOBS.Setup.{version}.exe"
+portable_available = false

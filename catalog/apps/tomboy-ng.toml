@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tomboy-ng"
+name = "Tomboy Ng"
+publisher = "tomboy-notes"
+summary = "Tomboy-ng is a desktop simple note-taking application for Windows and other platforms."
+categories = ["productivity", "office-documents", "foss-gems"]
+tags = ["productivity", "office-documents", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/tomboy-notes/tomboy-ng"
+repository = "https://github.com/tomboy-notes/tomboy-ng"
+version = "0.43"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/tomboy-ng"
+github_repo = "tomboy-notes/tomboy-ng"
+github_setup_asset = "tomboy-ng-setup-{version}.exe"
+portable_available = false

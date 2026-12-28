@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tuxedo"
+name = "Tuxedo"
+publisher = "webstonehq"
+summary = "A fast, keyboard-driven terminal UI for todo.txt."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/webstonehq/tuxedo"
+repository = "https://github.com/webstonehq/tuxedo"
+version = "2026.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tuxedo"
+github_repo = "webstonehq/tuxedo"
+github_portable_asset = "tuxedo-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

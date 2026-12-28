@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winpty"
+name = "Winpty"
+publisher = "rprichard"
+summary = "A Windows software package providing an interface similar to a Unix pty-master for communicating with Windows console programs."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rprichard/winpty"
+repository = "https://github.com/rprichard/winpty"
+version = "0.4.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/winpty"
+github_repo = "rprichard/winpty"
+github_portable_asset = "winpty-{version}-msvc2015.zip"
+portable_available = true

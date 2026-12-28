@@ -1,0 +1,22 @@
+[[apps]]
+slug = "caesium-clt"
+name = "Caesium Clt"
+publisher = "Lymphatus"
+summary = "Compress and convert JPEG, PNG and WebP images from the command line."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://saerasoft.com/caesiumclt/"
+repository = "https://github.com/Lymphatus/caesium-clt"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/caesium-clt"
+github_repo = "Lymphatus/caesium-clt"
+github_portable_asset = "caesiumclt-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

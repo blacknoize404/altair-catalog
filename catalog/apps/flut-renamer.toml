@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flut-renamer"
+name = "Flut Renamer"
+publisher = "sun-jiao"
+summary = "A bulk file renamer written in flutter (dart)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/sun-jiao/flut-renamer"
+repository = "https://github.com/sun-jiao/flut-renamer"
+version = "1.6.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/flut-renamer"
+github_repo = "sun-jiao/flut-renamer"
+github_setup_asset = "flut-renamer.exe"
+portable_available = false

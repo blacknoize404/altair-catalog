@@ -1,0 +1,23 @@
+[[apps]]
+slug = "stackit"
+name = "Stackit"
+publisher = "stackitcloud"
+summary = "STACKIT Command Line Interface (CLI) to manage STACKIT resources."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://stackit.com/en"
+repository = "https://github.com/stackitcloud/stackit-cli"
+version = "0.80.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/stackit"
+github_repo = "stackitcloud/stackit-cli"
+github_portable_asset = "stackit-cli_{version}_windows_amd64.zip"
+github_arm64_asset = "stackit-cli_{version}_windows_arm64.zip"
+portable_available = true

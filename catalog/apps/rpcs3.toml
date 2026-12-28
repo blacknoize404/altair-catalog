@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rpcs3"
+name = "Rpcs3"
+publisher = "RPCS3"
+summary = "Open-source Sony PlayStation 3 emulator."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://rpcs3.net/"
+repository = "https://github.com/RPCS3/rpcs3-binaries-win"
+version = "build-127867be7ace3eb40b2bdc0ac0b2e75bfedce18b"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/rpcs3"
+github_repo = "RPCS3/rpcs3-binaries-win"
+github_portable_asset = "rpcs3-v0.0.44-20783-127867be_win64_msvc.7z"
+portable_available = true

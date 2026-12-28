@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tf"
+name = "Tf"
+publisher = "dex4er"
+summary = "Less verbose and more shell-friendly Terraform."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/dex4er/tf"
+repository = "https://github.com/dex4er/tf"
+version = "2.15.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/tf"
+github_repo = "dex4er/tf"
+github_setup_asset = "tf-windows-amd64.exe"
+github_arm64_asset = "tf-windows-arm64.exe"
+portable_available = false

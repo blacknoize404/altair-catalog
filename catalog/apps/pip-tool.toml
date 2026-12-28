@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pip-tool"
+name = "PiP-Tool"
+publisher = "LionelJouin"
+summary = "Use the Picture in Picture mode on Windows."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/LionelJouin/PiP-Tool"
+repository = "https://github.com/LionelJouin/PiP-Tool"
+version = "1.1.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/pip-tool"
+github_repo = "LionelJouin/PiP-Tool"
+github_setup_asset = "PiP-Tool.msi"
+portable_available = false

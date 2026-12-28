@@ -1,0 +1,22 @@
+[[apps]]
+slug = "arcade-manager-console"
+name = "Arcade Manager Console"
+publisher = "cosmo0"
+summary = "CLI version of Arcade management tool."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://cosmo0.github.io/arcade-manager"
+repository = "https://github.com/cosmo0/arcade-manager"
+version = "26.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/arcade-manager-console"
+github_repo = "cosmo0/arcade-manager"
+github_portable_asset = "ArcadeManager-win-console.zip"
+portable_available = true

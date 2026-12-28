@@ -1,0 +1,22 @@
+[[apps]]
+slug = "docto"
+name = "DocTo"
+publisher = "tobya"
+summary = "Simple command line utility for converting .doc & .xls files to any supported format."
+categories = ["office-documents", "utilities", "foss-gems"]
+tags = ["office-documents", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tobya.github.io/DocTo"
+repository = "https://github.com/tobya/DocTo"
+version = "1.16"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/docto"
+github_repo = "tobya/DocTo"
+github_portable_asset = "docto_64.zip"
+portable_available = true

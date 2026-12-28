@@ -1,0 +1,23 @@
+[[apps]]
+slug = "langsmith-cli"
+name = "Langsmith Cli"
+publisher = "langchain-ai"
+summary = "A coding agent-first CLI for interacting with LangSmith."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/langchain-ai/langsmith-cli"
+repository = "https://github.com/langchain-ai/langsmith-cli"
+version = "0.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/langsmith-cli"
+github_repo = "langchain-ai/langsmith-cli"
+github_portable_asset = "langsmith_windows_amd64.zip"
+github_arm64_asset = "langsmith_windows_arm64.zip"
+portable_available = true

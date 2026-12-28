@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scallion"
+name = "Scallion"
+publisher = "lachesis"
+summary = "GPU-based Onion Hash generator."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lachesis/scallion"
+repository = "https://github.com/lachesis/scallion"
+version = "2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/scallion"
+github_repo = "lachesis/scallion"
+github_portable_asset = "scallion-v{version}.zip"
+portable_available = true

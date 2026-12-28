@@ -1,0 +1,22 @@
+[[apps]]
+slug = "elixir-ls"
+name = "Elixir Ls"
+publisher = "elixir-lsp"
+summary = "Language server for Elixir."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://elixir-lsp.github.io/elixir-ls/"
+repository = "https://github.com/elixir-lsp/elixir-ls"
+version = "0.31.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/elixir-ls"
+github_repo = "elixir-lsp/elixir-ls"
+github_portable_asset = "elixir-ls-v{version}.zip"
+portable_available = true

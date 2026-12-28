@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vboxvmservice"
+name = "VBoxVmService"
+publisher = "onlyfang"
+summary = "Windows Service to run VirtualBox VMs automatically."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Freeware"
+homepage = "https://github.com/onlyfang/VBoxVmService/"
+repository = "https://github.com/onlyfang/VBoxVmService"
+version = "7.2-Prune"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/vboxvmservice"
+github_repo = "onlyfang/VBoxVmService"
+github_setup_asset = "VBoxVmService-{version}.exe"
+portable_available = false

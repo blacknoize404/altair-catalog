@@ -1,0 +1,23 @@
+[[apps]]
+slug = "fvim"
+name = "Fvim"
+publisher = "yatli"
+summary = "Neovim front-end UI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/yatli/fvim"
+repository = "https://github.com/yatli/fvim"
+version = "0.3.549+ee4316c"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/fvim"
+github_repo = "yatli/fvim"
+github_portable_asset = "fvim-win7-x64-v0.3.548+g2e4087d-2-gee4316c.zip"
+github_arm64_asset = "fvim-win-arm64-v0.3.548+g2e4087d-2-gee4316c.zip"
+portable_available = true

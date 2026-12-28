@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hashlink"
+name = "Hashlink"
+publisher = "HaxeFoundation"
+summary = "HashLink is a virtual machine for Haxe."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://hashlink.haxe.org/"
+repository = "https://github.com/HaxeFoundation/hashlink"
+version = "1.16"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/hashlink"
+github_repo = "HaxeFoundation/hashlink"
+github_portable_asset = "hashlink-{version}.0-win.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yanu"
+name = "Yanu"
+publisher = "nozwock"
+summary = "Yet Another NSP Updater for Skyline."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://github.com/nozwock/yanu"
+repository = "https://github.com/nozwock/yanu"
+version = "0.10.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/yanu"
+github_repo = "nozwock/yanu"
+github_setup_asset = "yanu-cli-x86_64-pc-windows-msvc.exe"
+portable_available = false

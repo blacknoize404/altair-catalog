@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jpegoptim"
+name = "Jpegoptim"
+publisher = "tjko"
+summary = "Utility to optimize/compress JPEG files."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.iki.fi/tjko/projects.html"
+repository = "https://github.com/tjko/jpegoptim"
+version = "1.5.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/jpegoptim"
+github_repo = "tjko/jpegoptim"
+github_portable_asset = "jpegoptim-{version}-x64-windows.zip"
+portable_available = true

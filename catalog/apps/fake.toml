@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fake"
+name = "Fake"
+publisher = "fsprojects"
+summary = "F# Make, build automation tool for .NET with similar capabilities to make and rake."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["productivity", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://fake.build"
+repository = "https://github.com/fsprojects/FAKE"
+version = "6.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/fake"
+github_repo = "fsprojects/FAKE"
+github_portable_asset = "fake-dotnetcore-win-x64.zip"
+portable_available = true

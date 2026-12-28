@@ -1,0 +1,22 @@
+[[apps]]
+slug = "redeclipse"
+name = "Redeclipse"
+publisher = "redeclipse"
+summary = "Free arena shooter with parkour elements and a cooperative map editor."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://redeclipse.net/"
+repository = "https://github.com/redeclipse/base"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/redeclipse"
+github_repo = "redeclipse/base"
+github_portable_asset = "redeclipse_{version}_win.zip"
+portable_available = true

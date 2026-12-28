@@ -1,0 +1,22 @@
+[[apps]]
+slug = "proto"
+name = "Proto"
+publisher = "moonrepo"
+summary = "A pluggable multi-language version manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://moonrepo.dev/docs/proto"
+repository = "https://github.com/moonrepo/proto"
+version = "0.65.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/proto"
+github_repo = "moonrepo/proto"
+github_portable_asset = "proto_cli-x86_64-pc-windows-msvc.zip"
+portable_available = true

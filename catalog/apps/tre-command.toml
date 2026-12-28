@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tre-command"
+name = "Tre Command"
+publisher = "dduan"
+summary = "Improved Tree command."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dduan/tre"
+repository = "https://github.com/dduan/tre"
+version = "0.4.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tre-command"
+github_repo = "dduan/tre"
+github_portable_asset = "tre-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

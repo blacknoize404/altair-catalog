@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hourglass"
+name = "Hourglass"
+publisher = "dziemborowicz"
+summary = "The simple countdown timer for Windows."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["productivity", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://chris.dziemborowicz.com/apps/hourglass/"
+repository = "https://github.com/dziemborowicz/hourglass"
+version = "1.15.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/hourglass"
+github_repo = "dziemborowicz/hourglass"
+github_setup_asset = "HourglassPortable.exe"
+portable_available = false

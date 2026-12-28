@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cyanrip"
+name = "Cyanrip"
+publisher = "cyanreg"
+summary = "Fully featured CLI-based CD ripper supporting flac/tta/alac/wavpack/mp3/aac/vorbis, AccurateRip, MusicBrainz, HDCD, and more."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "LGPL-2.1"
+homepage = "https://github.com/cyanreg/cyanrip"
+repository = "https://github.com/cyanreg/cyanrip"
+version = "0.9.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/cyanrip"
+github_repo = "cyanreg/cyanrip"
+github_setup_asset = "cyanrip-win64.exe"
+portable_available = false

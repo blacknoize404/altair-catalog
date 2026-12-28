@@ -1,0 +1,22 @@
+[[apps]]
+slug = "process-governor"
+name = "Process Governor"
+publisher = "lowleveldesign"
+summary = "Set various constraints and limits on Windows processes."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lowleveldesign/process-governor"
+repository = "https://github.com/lowleveldesign/process-governor"
+version = "4.1.26190"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/process-governor"
+github_repo = "lowleveldesign/process-governor"
+github_portable_asset = "procgov.zip"
+portable_available = true

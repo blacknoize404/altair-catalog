@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ubports-installer"
+name = "Ubports Installer"
+publisher = "ubports"
+summary = "A friendly cross-platform Installer for Ubuntu Touch."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://ubuntu-touch.io//ubuntu-touch.io"
+repository = "https://github.com/ubports/ubports-installer"
+version = "0.11.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/ubports-installer"
+github_repo = "ubports/ubports-installer"
+github_setup_asset = "ubports-installer_{version}_win_x64.exe"
+portable_available = false

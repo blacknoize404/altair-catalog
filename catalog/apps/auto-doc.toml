@@ -1,0 +1,23 @@
+[[apps]]
+slug = "auto-doc"
+name = "Auto Doc"
+publisher = "tj-actions"
+summary = "Generate a beautiful, easy-to-read markdown table or YAML code block with just a few lines of code."
+categories = ["office-documents", "productivity", "foss-gems"]
+tags = ["office-documents", "productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/tj-actions/auto-doc"
+repository = "https://github.com/tj-actions/auto-doc"
+version = "3.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/auto-doc"
+github_repo = "tj-actions/auto-doc"
+github_portable_asset = "auto-doc_{version}_Windows_x86_64.zip"
+github_arm64_asset = "auto-doc_{version}_Windows_arm64.zip"
+portable_available = true

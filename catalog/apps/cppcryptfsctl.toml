@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cppcryptfsctl"
+name = "Cppcryptfsctl"
+publisher = "bailey27"
+summary = "Cppcryptfs is an implementation of the gocryptfs encrypted overlay filesystem in C++ for Windows."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/bailey27/cppcryptfs"
+repository = "https://github.com/bailey27/cppcryptfs"
+version = "1.4.5.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/cppcryptfsctl"
+github_repo = "bailey27/cppcryptfs"
+github_setup_asset = "cppcryptfsctl.exe"
+portable_available = false

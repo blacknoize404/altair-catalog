@@ -1,0 +1,22 @@
+[[apps]]
+slug = "traymond"
+name = "Traymond"
+publisher = "fcFn"
+summary = "A simple Windows app for minimizing windows to tray icons."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/fcFn/traymond"
+repository = "https://github.com/fcFn/traymond"
+version = "1.0.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/traymond"
+github_repo = "fcFn/traymond"
+github_setup_asset = "Traymond.exe"
+portable_available = false

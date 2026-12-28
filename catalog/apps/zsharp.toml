@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zsharp"
+name = "Z-Sharp"
+publisher = "sam-astro"
+summary = "A custom programming interpreter for ZSharp (Z#), a custom programming language developed by sam-astro."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sam-astro/Z-Sharp"
+repository = "https://github.com/sam-astro/Z-Sharp"
+version = "2.1.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/zsharp"
+github_repo = "sam-astro/Z-Sharp"
+github_portable_asset = "ZS_Win_Base_Raw.zip"
+portable_available = true

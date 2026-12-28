@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ghostscript"
+name = "Ghostscript"
+publisher = "ArtifexSoftware"
+summary = "An interpreter for the PostScript language and for PDF."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "AGPL-3.0-or-later|Freeware"
+homepage = "https://www.ghostscript.com"
+repository = "https://github.com/ArtifexSoftware/ghostpdl-downloads"
+version = "gs10081"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ghostscript"
+github_repo = "ArtifexSoftware/ghostpdl-downloads"
+github_setup_asset = "{version}w64.exe"
+portable_available = false

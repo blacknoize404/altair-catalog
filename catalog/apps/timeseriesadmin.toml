@@ -1,0 +1,22 @@
+[[apps]]
+slug = "timeseriesadmin"
+name = "Timeseriesadmin"
+publisher = "timeseriesadmin"
+summary = "Administration panel and querying interface for InfluxDB databases."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://timeseriesadmin.github.io/"
+repository = "https://github.com/timeseriesadmin/timeseriesadmin"
+version = "0.1.13"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/timeseriesadmin"
+github_repo = "timeseriesadmin/timeseriesadmin"
+github_setup_asset = "TimeSeriesAdmin.exe"
+portable_available = false

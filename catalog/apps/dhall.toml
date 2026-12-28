@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dhall"
+name = "Dhall"
+publisher = "dhall-lang"
+summary = "Command-line tooling for the Dhall configuration language."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://dhall-lang.org"
+repository = "https://github.com/dhall-lang/dhall-haskell"
+version = "1.42.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/dhall"
+github_repo = "dhall-lang/dhall-haskell"
+github_portable_asset = "dhall-{version}-x86_64-windows.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sdl2-ttf"
+name = "Sdl2 Ttf"
+publisher = "libsdl-org"
+summary = "SDL_ttf is a library that provides support for TrueType (.ttf) font files with Simple Directmedia Layer."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://github.com/libsdl-org/SDL_ttf"
+repository = "https://github.com/libsdl-org/SDL_ttf"
+version = "2.24.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/sdl2-ttf"
+github_repo = "libsdl-org/SDL_ttf"
+github_portable_asset = "SDL2_ttf-devel-{version}-VC.zip"
+portable_available = true

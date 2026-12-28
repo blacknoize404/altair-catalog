@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wingetcreate"
+name = "Wingetcreate"
+publisher = "microsoft"
+summary = "The Windows Package Manager Manifest Creator command-line tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/microsoft/winget-create"
+repository = "https://github.com/microsoft/winget-create"
+version = "1.28.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/wingetcreate"
+github_repo = "microsoft/winget-create"
+github_setup_asset = "wingetcreate.exe"
+portable_available = false

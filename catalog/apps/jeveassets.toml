@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jeveassets"
+name = "Jeveassets"
+publisher = "GoldenGnu"
+summary = "JEveAssets is an out-of-game asset manager for EVE Online, written in Java."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/GoldenGnu/jeveassets"
+repository = "https://github.com/GoldenGnu/jeveassets"
+version = "jeveassets-8.2.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/jeveassets"
+github_repo = "GoldenGnu/jeveassets"
+github_portable_asset = "{version}.zip"
+portable_available = true

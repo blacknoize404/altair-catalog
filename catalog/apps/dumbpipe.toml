@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dumbpipe"
+name = "Dumbpipe"
+publisher = "n0-computer"
+summary = "A netcat-inspired command-line tool that creates an encrypted pipe between two machines, built on iroh."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0|MIT"
+homepage = "https://dumbpipe.dev"
+repository = "https://github.com/n0-computer/dumbpipe"
+version = "0.40.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/dumbpipe"
+github_repo = "n0-computer/dumbpipe"
+github_portable_asset = "dumbpipe-v{version}-windows-x86_64.zip"
+portable_available = true

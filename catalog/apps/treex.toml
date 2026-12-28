@@ -1,0 +1,23 @@
+[[apps]]
+slug = "treex"
+name = "Treex"
+publisher = "shiquda"
+summary = "Treex is a powerful command-line tool for directory structure visualization with filters in various formats."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/shiquda/treex"
+repository = "https://github.com/shiquda/treex"
+version = "0.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/treex"
+github_repo = "shiquda/treex"
+github_portable_asset = "treex-v{version}-windows-amd64.zip"
+github_arm64_asset = "treex-v{version}-windows-arm64.zip"
+portable_available = true

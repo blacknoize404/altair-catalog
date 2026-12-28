@@ -1,0 +1,22 @@
+[[apps]]
+slug = "runelite"
+name = "Runelite"
+publisher = "runelite"
+summary = "An open source Old School RuneScape client."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause"
+homepage = "https://runelite.net"
+repository = "https://github.com/runelite/launcher"
+version = "2.8.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/runelite"
+github_repo = "runelite/launcher"
+github_setup_asset = "RuneLiteSetup.exe"
+portable_available = false

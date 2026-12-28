@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ricochet"
+name = "Ricochet"
+publisher = "ricochet-im"
+summary = "Anonymous peer-to-peer instant messaging."
+categories = ["security", "communication", "foss-gems"]
+tags = ["security", "communication", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://ricochet.im"
+repository = "https://github.com/ricochet-im/ricochet"
+version = "1.1.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "extras/ricochet"
+github_repo = "ricochet-im/ricochet"
+github_setup_asset = "ricochet-{version}-win-install.exe"
+portable_available = false

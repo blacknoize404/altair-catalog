@@ -1,0 +1,23 @@
+[[apps]]
+slug = "typioca"
+name = "Typioca"
+publisher = "bloznelis"
+summary = "Minimal, terminal based typing speed tester."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/bloznelis/typioca"
+repository = "https://github.com/bloznelis/typioca"
+version = "3.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/typioca"
+github_repo = "bloznelis/typioca"
+github_setup_asset = "typioca-win-amd64.exe"
+github_arm64_asset = "typioca-win-arm64.exe"
+portable_available = false

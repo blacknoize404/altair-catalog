@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aria-ng-gui"
+name = "Aria Ng Gui"
+publisher = "Xmader"
+summary = "An Aria2 GUI for Windows & Linux & MacOS."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://aria-ng.xmader.com/"
+repository = "https://github.com/Xmader/aria-ng-gui"
+version = "3.1.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "extras/aria-ng-gui"
+github_repo = "Xmader/aria-ng-gui"
+github_portable_asset = "AriaNgGUI-win32-x64.zip"
+portable_available = true

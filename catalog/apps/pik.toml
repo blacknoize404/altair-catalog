@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pik"
+name = "Pik"
+publisher = "jacek-kurlit"
+summary = "A interactive tool that helps to find and kill process."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://crates.io/crates/pik"
+repository = "https://github.com/jacek-kurlit/pik"
+version = "1.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/pik"
+github_repo = "jacek-kurlit/pik"
+github_portable_asset = "pik-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

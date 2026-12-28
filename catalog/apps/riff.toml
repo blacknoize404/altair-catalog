@@ -1,0 +1,22 @@
+[[apps]]
+slug = "riff"
+name = "Riff"
+publisher = "walles"
+summary = "A diff filter highlighting which line parts have changed."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/walles/riff"
+repository = "https://github.com/walles/riff"
+version = "3.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/riff"
+github_repo = "walles/riff"
+github_setup_asset = "riff-{version}-x86_64-windows.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shiba"
+name = "Shiba"
+publisher = "rhysd"
+summary = "Rich markdown live preview app with linter."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rhysd/Shiba"
+repository = "https://github.com/rhysd/Shiba"
+version = "2.0.0-alpha.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/shiba"
+github_repo = "rhysd/Shiba"
+github_portable_asset = "shiba_windows_x86_64_v{version}.exe.zip"
+portable_available = true

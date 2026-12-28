@@ -1,0 +1,23 @@
+[[apps]]
+slug = "eask-cli"
+name = "Eask Cli"
+publisher = "emacs-eask"
+summary = "Command-line tool for building and testing Emacs Lisp packages."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://emacs-eask.github.io/"
+repository = "https://github.com/emacs-eask/cli"
+version = "0.12.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/eask-cli"
+github_repo = "emacs-eask/cli"
+github_portable_asset = "eask_{version}_win-x64.zip"
+github_arm64_asset = "eask_{version}_win-arm64.zip"
+portable_available = true

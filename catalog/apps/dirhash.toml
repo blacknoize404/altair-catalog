@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dirhash"
+name = "DirHash"
+publisher = "idrassi"
+summary = "DirHash is a Windows console program that computes the hash of a given directory content or a single file."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://idrassi.github.io/DirHash"
+repository = "https://github.com/idrassi/DirHash"
+version = "DirHash_1.26.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/dirhash"
+github_repo = "idrassi/DirHash"
+github_portable_asset = "DirHash-1.26.1-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "abc"
+name = "Abc"
+publisher = "appbaseio"
+summary = "Command-line tool to interact with appbase.io."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/appbaseio/abc"
+repository = "https://github.com/appbaseio/abc"
+version = "1.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/abc"
+github_repo = "appbaseio/abc"
+github_portable_asset = "abc-windows-{version}.zip"
+portable_available = true

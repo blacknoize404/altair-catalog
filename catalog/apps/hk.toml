@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hk"
+name = "Hk"
+publisher = "jdx"
+summary = "A git hook manager and project linting tool with an emphasis on performance."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://hk.jdx.dev"
+repository = "https://github.com/jdx/hk"
+version = "2.19.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/hk"
+github_repo = "jdx/hk"
+github_portable_asset = "hk-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "hk-aarch64-pc-windows-msvc.zip"
+portable_available = true

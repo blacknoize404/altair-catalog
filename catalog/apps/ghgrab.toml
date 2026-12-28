@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ghgrab"
+name = "Ghgrab"
+publisher = "abhixdd"
+summary = "A simple, pretty terminal tool that lets you browse and download files from GitHub, GitLab, Codeberg, Gitea, and Forgejo without leaving your CLI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://ghgrab.readthedocs.io"
+repository = "https://github.com/abhixdd/ghgrab"
+version = "2.3.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ghgrab"
+github_repo = "abhixdd/ghgrab"
+github_setup_asset = "ghgrab-win32.exe"
+portable_available = false

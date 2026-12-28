@@ -1,0 +1,22 @@
+[[apps]]
+slug = "winflexbison"
+name = "Winflexbison"
+publisher = "lexxmark"
+summary = "A Windows port of Flex (the fast lexical analyser) and GNU Bison (parser generator)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/lexxmark/winflexbison"
+repository = "https://github.com/lexxmark/winflexbison"
+version = "2.5.26"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/winflexbison"
+github_repo = "lexxmark/winflexbison"
+github_portable_asset = "win_flex_bison-{version}.zip"
+portable_available = true

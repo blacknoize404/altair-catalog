@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gibo"
+name = "Gibo"
+publisher = "simonwhitaker"
+summary = "Gibo (short for .gitignore boilerplates) is a shell script to help you easily access .gitignore boilerplates from github.com/github/gitignore."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/simonwhitaker/gibo"
+repository = "https://github.com/simonwhitaker/gibo"
+version = "3.0.23"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/gibo"
+github_repo = "simonwhitaker/gibo"
+github_portable_asset = "gibo_Windows_x86_64.zip"
+github_arm64_asset = "gibo_Windows_arm64.zip"
+portable_available = true

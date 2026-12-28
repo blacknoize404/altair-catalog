@@ -1,0 +1,22 @@
+[[apps]]
+slug = "playit"
+name = "Playit"
+publisher = "playit-cloud"
+summary = "Playit.gg is a networking service that enables users to host game servers at home, making them accessible to players worldwide through its custom tunneling software and Anycast Network."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause"
+homepage = "https://playit.gg/"
+repository = "https://github.com/playit-cloud/playit-agent"
+version = "2.1.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/playit"
+github_repo = "playit-cloud/playit-agent"
+github_setup_asset = "playit-windows-x86_64.exe"
+portable_available = false

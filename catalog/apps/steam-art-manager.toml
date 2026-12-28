@@ -1,0 +1,22 @@
+[[apps]]
+slug = "steam-art-manager"
+name = "Steam-Art-Manager"
+publisher = "Tormak9970"
+summary = "Tool for setting the artwork of your Steam library."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Tormak9970/Steam-Art-Manager"
+repository = "https://github.com/Tormak9970/Steam-Art-Manager"
+version = "3.32.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/steam-art-manager"
+github_repo = "Tormak9970/Steam-Art-Manager"
+github_portable_asset = "steam-art-manager_{version}.msi.zip"
+portable_available = true

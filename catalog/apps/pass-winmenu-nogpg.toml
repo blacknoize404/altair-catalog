@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pass-winmenu-nogpg"
+name = "Pass Winmenu Nogpg"
+publisher = "geluk"
+summary = "A simple, easy-to-use password manager for Windows that follows the philosophy of (and is compatible with) the Linux password manager pass."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Baggykiin/pass-winmenu"
+repository = "https://github.com/geluk/pass-winmenu"
+version = "1.14"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/pass-winmenu-nogpg"
+github_repo = "geluk/pass-winmenu"
+github_portable_asset = "pass-winmenu-nogpg.zip"
+portable_available = true

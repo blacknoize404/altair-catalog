@@ -1,0 +1,22 @@
+[[apps]]
+slug = "s3deploy"
+name = "S3deploy"
+publisher = "bep"
+summary = "Deploy static websites to Amazon S3 and CloudFront with Gzip and custom headers support (e.g. 'Cache-Control')."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/bep/s3deploy"
+repository = "https://github.com/bep/s3deploy"
+version = "2.16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/s3deploy"
+github_repo = "bep/s3deploy"
+github_portable_asset = "s3deploy_{version}_windows-amd64.zip"
+portable_available = true

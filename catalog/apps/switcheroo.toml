@@ -1,0 +1,22 @@
+[[apps]]
+slug = "switcheroo"
+name = "Switcheroo"
+publisher = "kvakulo"
+summary = "The humble incremental-search task switcher for Windows."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["productivity", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kvakulo/Switcheroo"
+repository = "https://github.com/kvakulo/Switcheroo"
+version = "0.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/switcheroo"
+github_repo = "kvakulo/Switcheroo"
+github_portable_asset = "switcheroo-portable.zip"
+portable_available = true

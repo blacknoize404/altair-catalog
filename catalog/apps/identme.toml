@@ -1,0 +1,22 @@
+[[apps]]
+slug = "identme"
+name = "Identme"
+publisher = "xmit-dev"
+summary = "Public IP address lookup."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "0BSD"
+homepage = "https://www.ident.me"
+repository = "https://github.com/xmit-dev/ident.me"
+version = "0.6.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/identme"
+github_repo = "xmit-dev/ident.me"
+github_setup_asset = "identme.x64.exe"
+portable_available = false

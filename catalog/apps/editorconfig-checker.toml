@@ -1,0 +1,23 @@
+[[apps]]
+slug = "editorconfig-checker"
+name = "Editorconfig Checker"
+publisher = "editorconfig-checker"
+summary = "A tool to verify that your files are in harmony with your .editorconfig."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://editorconfig-checker.github.io"
+repository = "https://github.com/editorconfig-checker/editorconfig-checker"
+version = "4.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/editorconfig-checker"
+github_repo = "editorconfig-checker/editorconfig-checker"
+github_portable_asset = "editorconfig-checker-windows-amd64.zip"
+github_arm64_asset = "editorconfig-checker-windows-arm64.zip"
+portable_available = true

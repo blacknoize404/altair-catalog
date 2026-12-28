@@ -1,0 +1,22 @@
+[[apps]]
+slug = "starfox64-recompiled"
+name = "Starfox64 Recompiled"
+publisher = "sonicdcer"
+summary = "Static recompilation of Starfox 64 for PC."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/sonicdcer/Starfox64Recomp"
+repository = "https://github.com/sonicdcer/Starfox64Recomp"
+version = "1.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/starfox64-recompiled"
+github_repo = "sonicdcer/Starfox64Recomp"
+github_portable_asset = "Starfox64Recompiled-v{version}-Windows-RelWithDebInfo.zip"
+portable_available = true

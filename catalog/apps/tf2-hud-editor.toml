@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tf2-hud-editor"
+name = "TF2HUD.Editor"
+publisher = "CriticalFlaw"
+summary = "Install and customize your favorite custom Team Fortress 2 HUDs."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://criticalflaw.ca/TF2HUD.Editor"
+repository = "https://github.com/CriticalFlaw/TF2HUD.Editor"
+version = "4.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/tf2-hud-editor"
+github_repo = "CriticalFlaw/TF2HUD.Editor"
+github_portable_asset = "tf2hud-editor-win64.zip"
+portable_available = true

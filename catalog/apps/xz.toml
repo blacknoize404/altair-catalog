@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xz"
+name = "Xz"
+publisher = "tukaani-project"
+summary = "XZ Utils is free general-purpose data compression software with a high compression ratio."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1-or-later,GPL-2.0-or-later,GPL-3.0-or-later,Public Domain"
+homepage = "https://tukaani.org/xz/"
+repository = "https://github.com/tukaani-project/xz"
+version = "5.8.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/xz"
+github_repo = "tukaani-project/xz"
+github_portable_asset = "xz-{version}-windows.7z"
+portable_available = true

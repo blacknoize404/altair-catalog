@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gosuki"
+name = "Gosuki"
+publisher = "blob42"
+summary = "Multi-browser, realtime, bookmark manager."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://gosuki.net"
+repository = "https://github.com/blob42/gosuki"
+version = "1.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gosuki"
+github_repo = "blob42/gosuki"
+github_portable_asset = "gosuki-v{version}-windows-amd64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "aws-vault"
+name = "Aws Vault"
+publisher = "ByteNess"
+summary = "Securely store and access AWS credentials in development environments (Maintained fork)."
+categories = ["security", "cloud", "foss-gems"]
+tags = ["security", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://byteness.github.io/aws-vault/"
+repository = "https://github.com/ByteNess/aws-vault"
+version = "7.19.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/aws-vault"
+github_repo = "ByteNess/aws-vault"
+github_setup_asset = "aws-vault-windows-amd64.exe"
+github_arm64_asset = "aws-vault-windows-arm64.exe"
+portable_available = false

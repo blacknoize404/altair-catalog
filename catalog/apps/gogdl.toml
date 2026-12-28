@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gogdl"
+name = "Gogdl"
+publisher = "Heroic-Games-Launcher"
+summary = "GOG download module for Heroic Games Launcher."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/Heroic-Games-Launcher/heroic-gogdl"
+repository = "https://github.com/Heroic-Games-Launcher/heroic-gogdl"
+version = "1.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/gogdl"
+github_repo = "Heroic-Games-Launcher/heroic-gogdl"
+github_setup_asset = "gogdl_windows_x86_64.exe"
+github_arm64_asset = "gogdl_windows_arm64.exe"
+portable_available = false

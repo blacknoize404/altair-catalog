@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vale-ls"
+name = "Vale Ls"
+publisher = "vale-cli"
+summary = "The Vale Language Server (vale-ls) is an implementation of the Language Server Protocol (LSP) for Vale."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/vale-cli/vale-ls"
+repository = "https://github.com/vale-cli/vale-ls"
+version = "0.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/vale-ls"
+github_repo = "vale-cli/vale-ls"
+github_portable_asset = "vale-ls-x86_64-pc-windows-gnu.zip"
+github_arm64_asset = "vale-ls-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "retro-rogue-collection"
+name = "Retro Rogue Collection"
+publisher = "mikeyk730"
+summary = "Six versions of the classic Rogue game with customizable retro graphics and Rogomatic support."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/mikeyk730/Rogue-Collection"
+repository = "https://github.com/mikeyk730/Rogue-Collection"
+version = "3.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/retro-rogue-collection"
+github_repo = "mikeyk730/Rogue-Collection"
+github_portable_asset = "RogueCollection_3_1_0_qt_static.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lessmsi"
+name = "Lessmsi"
+publisher = "activescott"
+summary = "Windows Installer (.msi) files content viewer and extractor."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://lessmsi.activescott.com"
+repository = "https://github.com/activescott/lessmsi"
+version = "2.12.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/lessmsi"
+github_repo = "activescott/lessmsi"
+github_portable_asset = "lessmsi-v{version}.zip"
+portable_available = true

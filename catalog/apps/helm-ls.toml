@@ -1,0 +1,22 @@
+[[apps]]
+slug = "helm-ls"
+name = "Helm Ls"
+publisher = "mrjosh"
+summary = "Language server for Helm."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/mrjosh/helm-ls"
+repository = "https://github.com/mrjosh/helm-ls"
+version = "0.5.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/helm-ls"
+github_repo = "mrjosh/helm-ls"
+github_setup_asset = "helm_ls_windows_amd64.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vt-uploader"
+name = "Vt Uploader"
+publisher = "SamuelTulach"
+summary = "A simple application written in C# that allows for file uploading to the VirusTotal website. (Requires a VirusTotal API Key)."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/SamuelTulach/VirusTotalUploader"
+repository = "https://github.com/SamuelTulach/VirusTotalUploader"
+version = "0.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/vt-uploader"
+github_repo = "SamuelTulach/VirusTotalUploader"
+github_portable_asset = "vt_portable.zip"
+portable_available = true

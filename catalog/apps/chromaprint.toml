@@ -1,0 +1,22 @@
+[[apps]]
+slug = "chromaprint"
+name = "Chromaprint"
+publisher = "acoustid"
+summary = "Fpcalc binary from Chromaprint for generating audio fingerprints used by AcoustID."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-2.1-or-later"
+homepage = "https://acoustid.org/chromaprint"
+repository = "https://github.com/acoustid/chromaprint"
+version = "1.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/chromaprint"
+github_repo = "acoustid/chromaprint"
+github_portable_asset = "chromaprint-fpcalc-{version}-windows-x86_64.zip"
+portable_available = true

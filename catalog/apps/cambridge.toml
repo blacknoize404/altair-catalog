@@ -1,0 +1,23 @@
+[[apps]]
+slug = "cambridge"
+name = "Cambridge"
+publisher = "cambridge-stacker"
+summary = "Open source arcade stacker."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://t-sp.in/cambridge"
+repository = "https://github.com/cambridge-stacker/cambridge"
+version = "0.4.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/cambridge"
+github_repo = "cambridge-stacker/cambridge"
+github_portable_asset = "cambridge_windows_x64.zip"
+github_arm64_asset = "cambridge_windows_aarch64_experimental.zip"
+portable_available = true

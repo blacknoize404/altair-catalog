@@ -1,0 +1,22 @@
+[[apps]]
+slug = "usbtree"
+name = "Usbtree"
+publisher = "gnomeria"
+summary = "A cross-platform TUI for inspecting USB devices."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gnomeria.github.io/usbtree"
+repository = "https://github.com/gnomeria/usbtree"
+version = "0.1.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/usbtree"
+github_repo = "gnomeria/usbtree"
+github_portable_asset = "usbtree_{version}_windows-amd64.zip"
+portable_available = true

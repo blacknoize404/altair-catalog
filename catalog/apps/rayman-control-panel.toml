@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rayman-control-panel"
+name = "RaymanControlPanel"
+publisher = "RayCarrot"
+summary = "Unified configuration and modding control panel for all PC Rayman games."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/RayCarrot/RayCarrot.RCP.Metro"
+repository = "https://github.com/RayCarrot/RaymanControlPanel"
+version = "14.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/rayman-control-panel"
+github_repo = "RayCarrot/RaymanControlPanel"
+github_setup_asset = "RaymanControlPanel.exe"
+portable_available = false

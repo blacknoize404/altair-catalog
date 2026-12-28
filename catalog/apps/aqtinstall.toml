@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aqtinstall"
+name = "Aqtinstall"
+publisher = "miurahr"
+summary = "A command line tool for downloading Qt binaries, documents and sources."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://aqtinstall.readthedocs.io/en/latest/"
+repository = "https://github.com/miurahr/aqtinstall"
+version = "3.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/aqtinstall"
+github_repo = "miurahr/aqtinstall"
+github_setup_asset = "aqt_x64.exe"
+portable_available = false

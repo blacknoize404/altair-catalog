@@ -1,0 +1,23 @@
+[[apps]]
+slug = "go-sqlcmd"
+name = "GO Sqlcmd"
+publisher = "microsoft"
+summary = "Sqlcmd is a multi-platform command line experience for Microsoft SQL Server and Azure SQL."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://learn.microsoft.com/sql/tools/sqlcmd/go-sqlcmd-utility"
+repository = "https://github.com/microsoft/go-sqlcmd"
+version = "1.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/go-sqlcmd"
+github_repo = "microsoft/go-sqlcmd"
+github_portable_asset = "sqlcmd-windows-amd64.zip"
+github_arm64_asset = "sqlcmd-windows-arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "scoop-search"
+name = "Scoop Search"
+publisher = "shilangyu"
+summary = "Fast scoop search drop-in replacement."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/shilangyu/scoop-search"
+repository = "https://github.com/shilangyu/scoop-search"
+version = "2.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/scoop-search"
+github_repo = "shilangyu/scoop-search"
+github_setup_asset = "scoop-search.exe"
+portable_available = false

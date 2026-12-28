@@ -1,0 +1,23 @@
+[[apps]]
+slug = "primesieve"
+name = "Primesieve"
+publisher = "kimwalisch"
+summary = "A command-line program and C/C++ library for quickly generating prime numbers."
+categories = ["education", "foss-gems"]
+tags = ["education", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/kimwalisch/primesieve"
+repository = "https://github.com/kimwalisch/primesieve"
+version = "13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/primesieve"
+github_repo = "kimwalisch/primesieve"
+github_portable_asset = "primesieve-{version}-win-x64.zip"
+github_arm64_asset = "primesieve-{version}-win-arm64.zip"
+portable_available = true

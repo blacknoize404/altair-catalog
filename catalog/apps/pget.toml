@@ -1,0 +1,23 @@
+[[apps]]
+slug = "pget"
+name = "Pget"
+publisher = "Code-Hex"
+summary = "A command-line downloader using parallel requests."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Code-Hex/pget"
+repository = "https://github.com/Code-Hex/pget"
+version = "0.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pget"
+github_repo = "Code-Hex/pget"
+github_portable_asset = "pget_.{version}_Windows_x86_64.zip"
+github_arm64_asset = "pget_.{version}_Windows_arm64.zip"
+portable_available = true

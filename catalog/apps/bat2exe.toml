@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bat2exe"
+name = "Bat2exe"
+publisher = "islamadel"
+summary = "A simple application which converts any windows batch file to a fully working executable .exe with an icon of your choice."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Freeware"
+homepage = "https://bat2exe.net"
+repository = "https://github.com/islamadel/bat2exe"
+version = "2.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/bat2exe"
+github_repo = "islamadel/bat2exe"
+github_setup_asset = "bat2exe.exe"
+portable_available = false

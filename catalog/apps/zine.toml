@@ -1,0 +1,23 @@
+[[apps]]
+slug = "zine"
+name = "Zine"
+publisher = "kristoff-it"
+summary = "Fast, Scalable, Flexible Static Site Generator (SSG)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://zine-ssg.io"
+repository = "https://github.com/kristoff-it/zine"
+version = "0.14.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/zine"
+github_repo = "kristoff-it/zine"
+github_portable_asset = "x86_64-windows.zip"
+github_arm64_asset = "aarch64-windows.zip"
+portable_available = true

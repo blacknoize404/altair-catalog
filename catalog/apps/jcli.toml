@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jcli"
+name = "Jcli"
+publisher = "jenkins-zh"
+summary = "Multiple Jenkins servers manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jenkins-zh/jenkins-cli"
+repository = "https://github.com/jenkins-zh/jenkins-cli"
+version = "0.0.47"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/jcli"
+github_repo = "jenkins-zh/jenkins-cli"
+github_portable_asset = "jcli-windows-amd64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "komac"
+name = "Komac"
+publisher = "russellbanks"
+summary = "The Community Manifest Creator for WinGet."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/russellbanks/Komac"
+repository = "https://github.com/russellbanks/Komac"
+version = "2.17.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/komac"
+github_repo = "russellbanks/Komac"
+github_setup_asset = "komac-{version}-x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "komac-{version}-aarch64-pc-windows-msvc.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-xargs"
+name = "Git Xargs"
+publisher = "gruntwork-io"
+summary = "A CLI tool for making updates across multiple Github repositories with a single command."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://blog.gruntwork.io/introducing-git-xargs-an-open-source-tool-to-update-multiple-github-repos-753f9f3675ec"
+repository = "https://github.com/gruntwork-io/git-xargs"
+version = "0.1.19"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/git-xargs"
+github_repo = "gruntwork-io/git-xargs"
+github_setup_asset = "git-xargs_windows_amd64.exe"
+portable_available = false

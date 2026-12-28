@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sed"
+name = "Sed"
+publisher = "mbuilov"
+summary = "Sed (stream editor) is a non-interactive command-line text editor."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0-or-later"
+homepage = "https://www.gnu.org/software/sed"
+repository = "https://github.com/mbuilov/sed-windows"
+version = "sed-4.9-x64-fixed"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/sed"
+github_repo = "mbuilov/sed-windows"
+github_setup_asset = "sed-4.9-x64.exe"
+portable_available = false

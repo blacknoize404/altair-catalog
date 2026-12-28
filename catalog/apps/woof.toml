@@ -1,0 +1,22 @@
+[[apps]]
+slug = "woof"
+name = "Woof"
+publisher = "fabiangreffrath"
+summary = "Woof! is a continuation of the Boom/MBF bloodline of Doom source ports."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://fabiangreffrath.github.io/woof/"
+repository = "https://github.com/fabiangreffrath/woof"
+version = "woof_16.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/woof"
+github_repo = "fabiangreffrath/woof"
+github_portable_asset = "Woof-16.0.0-win64.zip"
+portable_available = true

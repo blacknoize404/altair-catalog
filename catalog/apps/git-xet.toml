@@ -1,0 +1,21 @@
+[[apps]]
+slug = "git-xet"
+name = "Git Xet"
+publisher = "huggingface"
+summary = "Git LFS custom transfer agent that implements upload and download of files using the Xet protocol."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://huggingface.co/docs/hub/xet/index"
+repository = "https://github.com/huggingface/xet-core"
+version = "1.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/git-xet"
+github_repo = "huggingface/xet-core"
+portable_available = true

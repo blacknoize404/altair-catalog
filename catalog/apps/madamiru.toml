@@ -1,0 +1,22 @@
+[[apps]]
+slug = "madamiru"
+name = "Madamiru"
+publisher = "mtkennerly"
+summary = "A cross-platform media player that can automatically shuffle multiple videos, images, and songs at once in a grid layout."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/mtkennerly/madamiru"
+repository = "https://github.com/mtkennerly/madamiru"
+version = "0.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/madamiru"
+github_repo = "mtkennerly/madamiru"
+github_portable_asset = "madamiru-v{version}-win64.zip"
+portable_available = true

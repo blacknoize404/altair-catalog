@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nvy"
+name = "Nvy"
+publisher = "RMichelsen"
+summary = "A Neovim client in C++."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/RMichelsen/Nvy"
+repository = "https://github.com/RMichelsen/Nvy"
+version = "0.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/nvy"
+github_repo = "RMichelsen/Nvy"
+github_setup_asset = "Nvy.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "milton"
+name = "Milton"
+publisher = "serge-rgb"
+summary = "An infinite-canvas paint program."
+categories = ["design", "utilities", "foss-gems"]
+tags = ["design", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/serge-rgb/milton"
+repository = "https://github.com/serge-rgb/milton"
+version = "1.9.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/milton"
+github_repo = "serge-rgb/milton"
+github_portable_asset = "Milton_{version}_Standalone_x64.zip"
+portable_available = true

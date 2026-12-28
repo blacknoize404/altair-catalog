@@ -1,0 +1,22 @@
+[[apps]]
+slug = "micronaut"
+name = "Micronaut"
+publisher = "micronaut-projects"
+summary = "Micronaut - A modern, JVM-based (Java, Groovy, Kotlin), full-stack framework for building modular and testable microservice and serverless applications."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://micronaut.io"
+repository = "https://github.com/micronaut-projects/micronaut-starter"
+version = "5.2.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/micronaut"
+github_repo = "micronaut-projects/micronaut-starter"
+github_portable_asset = "micronaut-cli-{version}.zip"
+portable_available = true

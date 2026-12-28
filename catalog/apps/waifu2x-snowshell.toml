@@ -1,0 +1,22 @@
+[[apps]]
+slug = "waifu2x-snowshell"
+name = "Waifu2x Snowshell"
+publisher = "YukihoAA"
+summary = "GUI Shell for waifu2x-caffe, waifu2x-converter-cpp and waifu2x-ncnn-vulkan."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/YukihoAA/waifu2x_snowshell"
+repository = "https://github.com/YukihoAA/waifu2x_snowshell"
+version = "2.6.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/waifu2x-snowshell"
+github_repo = "YukihoAA/waifu2x_snowshell"
+github_portable_asset = "waifu2x-snowshell_v{version}.zip"
+portable_available = true

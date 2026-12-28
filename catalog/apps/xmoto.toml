@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xmoto"
+name = "Xmoto"
+publisher = "xmoto"
+summary = "Difficult 2D motocross racing/stunts game."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://xmoto.tuxfamily.org/"
+repository = "https://github.com/xmoto/xmoto"
+version = "0.6.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/xmoto"
+github_repo = "xmoto/xmoto"
+github_portable_asset = "xmoto-{version}-win32.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "todotxt-net"
+name = "Todotxt Net"
+publisher = "benrhughes"
+summary = "Implementation of todo.txt for Windows using the .NET framework."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["productivity", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause-FreeBSD"
+homepage = "https://benrhughes.github.io/todotxt.net/"
+repository = "https://github.com/benrhughes/todotxt.net"
+version = "3.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/todotxt-net"
+github_repo = "benrhughes/todotxt.net"
+github_portable_asset = "todotxt-portable-{version}.zip"
+portable_available = true

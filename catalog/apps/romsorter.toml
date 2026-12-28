@@ -1,0 +1,22 @@
+[[apps]]
+slug = "romsorter"
+name = "ROMSorter"
+publisher = "drakewill-CRL"
+summary = "Compress, or uncompress ROMs. Detect duplicates, catalog, manage CHD and DAT data, sort for Everdrive, or create 1G1R sets. All with one app."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/drakewill-CRL/ROMSorter"
+repository = "https://github.com/drakewill-CRL/ROMSorter"
+version = "release6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/romsorter"
+github_repo = "drakewill-CRL/ROMSorter"
+github_portable_asset = "ROMSorter-Release6.zip"
+portable_available = true

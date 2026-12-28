@@ -1,0 +1,23 @@
+[[apps]]
+slug = "just-lsp"
+name = "Just Lsp"
+publisher = "terror"
+summary = "A language server for just."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "CC0-1.0"
+homepage = "https://terror.github.io/just-lsp/"
+repository = "https://github.com/terror/just-lsp"
+version = "0.13.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/just-lsp"
+github_repo = "terror/just-lsp"
+github_portable_asset = "just-lsp-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "just-lsp-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "multibootusb"
+name = "Multibootusb"
+publisher = "mbusb"
+summary = "Create multiboot live Linux on a USB disk."
+categories = ["hardware", "developer", "foss-gems"]
+tags = ["hardware", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://github.com/mbusb/multibootusb"
+repository = "https://github.com/mbusb/multibootusb"
+version = "9.2.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/multibootusb"
+github_repo = "mbusb/multibootusb"
+github_setup_asset = "multibootusb-{version}-setup.exe"
+portable_available = false

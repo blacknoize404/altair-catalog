@@ -1,0 +1,22 @@
+[[apps]]
+slug = "injector"
+name = "Injector"
+publisher = "nefarius"
+summary = "Command line utility to inject and eject DLLs."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nefarius/Injector"
+repository = "https://github.com/nefarius/Injector"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/injector"
+github_repo = "nefarius/Injector"
+github_portable_asset = "Injector_x86_amd64_arm64.zip"
+portable_available = true

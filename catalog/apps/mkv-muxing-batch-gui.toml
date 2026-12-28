@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mkv-muxing-batch-gui"
+name = "Mkv Muxing Batch Gui"
+publisher = "yaser01"
+summary = "A GUI for batch muxing videos with subtitles, audio, chapters, and attachments."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/yaser01/mkv-muxing-batch-gui"
+repository = "https://github.com/yaser01/mkv-muxing-batch-gui"
+version = "2.4.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/mkv-muxing-batch-gui"
+github_repo = "yaser01/mkv-muxing-batch-gui"
+github_portable_asset = "MKV.Muxing.Batch.GUI.x64.v{version}.Qt6.Windows.Portable.zip"
+portable_available = true

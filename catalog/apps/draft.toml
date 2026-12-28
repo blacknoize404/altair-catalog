@@ -1,0 +1,22 @@
+[[apps]]
+slug = "draft"
+name = "Draft"
+publisher = "Azure"
+summary = "Create cloud-native applications on Kubernetes."
+categories = ["cloud", "foss-gems"]
+tags = ["cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/Azure/draft"
+repository = "https://github.com/Azure/draft"
+version = "0.17.18"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/draft"
+github_repo = "Azure/draft"
+github_setup_asset = "draft-windows-amd64.exe"
+portable_available = false

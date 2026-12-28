@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bencher"
+name = "Bencher"
+publisher = "bencherdev"
+summary = "A continuous benchmarking tool that tracks benchmark results over time and catches performance regressions in CI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Proprietary|Apache-2.0|MIT"
+homepage = "https://bencher.dev"
+repository = "https://github.com/bencherdev/bencher"
+version = "0.6.24"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/bencher"
+github_repo = "bencherdev/bencher"
+github_setup_asset = "bencher-v{version}-windows-x86-64.exe"
+portable_available = false

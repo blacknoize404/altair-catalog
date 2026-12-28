@@ -1,0 +1,22 @@
+[[apps]]
+slug = "odbc2parquet"
+name = "Odbc2parquet"
+publisher = "pacman82"
+summary = "A command line tool to query an ODBC data source and write the result into a parquet file."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/pacman82/odbc2parquet"
+repository = "https://github.com/pacman82/odbc2parquet"
+version = "11.0.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/odbc2parquet"
+github_repo = "pacman82/odbc2parquet"
+github_portable_asset = "odbc2parquet-win-x86_64.zip"
+portable_available = true

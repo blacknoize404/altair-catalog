@@ -1,0 +1,23 @@
+[[apps]]
+slug = "xdelta"
+name = "Xdelta"
+publisher = "jmacd"
+summary = "Xdelta version 3 is a C library and command-line tool for delta compression using VCDIFF/RFC 3284 streams."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/jmacd/xdelta"
+repository = "https://github.com/jmacd/xdelta"
+version = "3.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/xdelta"
+github_repo = "jmacd/xdelta"
+github_portable_asset = "xdelta3-{version}-windows-x86_64.zip"
+github_arm64_asset = "xdelta3-{version}-windows-arm64.zip"
+portable_available = true

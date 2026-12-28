@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jreleaser"
+name = "Jreleaser"
+publisher = "jreleaser"
+summary = "Release projects quickly and easily with JReleaser."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://jreleaser.org"
+repository = "https://github.com/jreleaser/jreleaser"
+version = "1.27.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/jreleaser"
+github_repo = "jreleaser/jreleaser"
+github_portable_asset = "jreleaser-{version}.zip"
+portable_available = true

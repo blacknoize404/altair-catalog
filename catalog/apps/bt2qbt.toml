@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bt2qbt"
+name = "Bt2qbt"
+publisher = "rumanzo"
+summary = "Cli tool for export from uTorrent/Bittorrent into qBittorrent."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/rumanzo/bt2qbt/"
+repository = "https://github.com/rumanzo/bt2qbt"
+version = "1.22"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/bt2qbt"
+github_repo = "rumanzo/bt2qbt"
+github_setup_asset = "bt2qbt_v{version}_amd64.exe"
+portable_available = false

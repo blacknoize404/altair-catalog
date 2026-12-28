@@ -1,0 +1,22 @@
+[[apps]]
+slug = "faas-cli"
+name = "Faas Cli"
+publisher = "openfaas"
+summary = "A framework for building serverless functions with Docker and Kubernetes which has first class support for metrics. (CLI)."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://www.openfaas.com/"
+repository = "https://github.com/openfaas/faas-cli"
+version = "0.18.18"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/faas-cli"
+github_repo = "openfaas/faas-cli"
+github_setup_asset = "faas-cli.exe"
+portable_available = false

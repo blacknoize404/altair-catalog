@@ -1,0 +1,22 @@
+[[apps]]
+slug = "litedb-studio"
+name = "LiteDB.Studio"
+publisher = "litedb-org"
+summary = "A GUI tool for viewing and editing documents for LiteDB v5."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://www.litedb.org"
+repository = "https://github.com/litedb-org/LiteDB.Studio"
+version = "1.0.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/litedb-studio"
+github_repo = "litedb-org/LiteDB.Studio"
+github_setup_asset = "LiteDB.Studio.exe"
+portable_available = false

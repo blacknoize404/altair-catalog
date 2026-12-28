@@ -1,0 +1,22 @@
+[[apps]]
+slug = "igrep"
+name = "Igrep"
+publisher = "konradsz"
+summary = "Runs grep (ripgrep's library) and allows to interactively pick its results and open selected match in a text editor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/konradsz/igrep"
+repository = "https://github.com/konradsz/igrep"
+version = "1.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/igrep"
+github_repo = "konradsz/igrep"
+github_portable_asset = "igrep-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

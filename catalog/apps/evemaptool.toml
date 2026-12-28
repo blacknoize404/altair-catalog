@@ -1,0 +1,22 @@
+[[apps]]
+slug = "evemaptool"
+name = "Evemaptool"
+publisher = "Slazanger"
+summary = "Slazanger's Eve Map Tool."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Slazanger/SMT"
+repository = "https://github.com/Slazanger/SMT"
+version = "SMT_150"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/evemaptool"
+github_repo = "Slazanger/SMT"
+github_portable_asset = "SMT_1.50.zip"
+portable_available = true

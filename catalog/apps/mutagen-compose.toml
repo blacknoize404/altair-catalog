@@ -1,0 +1,23 @@
+[[apps]]
+slug = "mutagen-compose"
+name = "Mutagen Compose"
+publisher = "mutagen-io"
+summary = "Compose with Mutagen integration."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://mutagen.io/documentation/orchestration/compose"
+repository = "https://github.com/mutagen-io/mutagen-compose"
+version = "0.18.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/mutagen-compose"
+github_repo = "mutagen-io/mutagen-compose"
+github_portable_asset = "mutagen-compose_windows_amd64_v{version}.zip"
+github_arm64_asset = "mutagen-compose_windows_arm64_v{version}.zip"
+portable_available = true

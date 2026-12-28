@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yapa"
+name = "Yapa"
+publisher = "lukaszbanasiak"
+summary = "A minimalistic desktop timer app for Pomodoro Technique users."
+categories = ["productivity", "foss-gems"]
+tags = ["productivity", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://lukaszbanasiak.github.io/YAPA/"
+repository = "https://github.com/lukaszbanasiak/YAPA"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/yapa"
+github_repo = "lukaszbanasiak/YAPA"
+github_portable_asset = "Portable.zip"
+portable_available = true

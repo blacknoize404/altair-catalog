@@ -1,0 +1,22 @@
+[[apps]]
+slug = "coq"
+name = "Coq"
+publisher = "rocq-prover"
+summary = "A formal proof management system. It provides a formal language to write mathematical definitions, executable algorithms and theorems together with an environment for semi-interactive development of machine-checked proofs."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "CC0-1.0"
+homepage = "https://coq.inria.fr/"
+repository = "https://github.com/rocq-prover/platform"
+version = "2026.07.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/coq"
+github_repo = "rocq-prover/platform"
+github_setup_asset = "signed_Rocq-Platform-release-{version}-version.9.1-Windows-x86_64.exe"
+portable_available = false

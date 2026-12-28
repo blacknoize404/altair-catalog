@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hackernews-tui"
+name = "hackernews-TUI"
+publisher = "aome510"
+summary = "A Terminal UI to browse Hacker News."
+categories = ["communication", "developer", "foss-gems"]
+tags = ["communication", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/aome510/hackernews-TUI"
+repository = "https://github.com/aome510/hackernews-TUI"
+version = "0.13.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/hackernews-tui"
+github_repo = "aome510/hackernews-TUI"
+github_portable_asset = "hackernews_tui-x86_64-pc-windows-msvc.zip"
+portable_available = true

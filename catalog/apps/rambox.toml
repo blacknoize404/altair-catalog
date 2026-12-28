@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rambox"
+name = "Rambox"
+publisher = "ramboxapp"
+summary = "Tool for organizing web apps into one application with rich features."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Proprietary"
+homepage = "https://rambox.app"
+repository = "https://github.com/ramboxapp/download"
+version = "3.2.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/rambox"
+github_repo = "ramboxapp/download"
+github_setup_asset = "Rambox-{version}-win-x64.exe"
+portable_available = false

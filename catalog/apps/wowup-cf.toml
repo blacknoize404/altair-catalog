@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wowup-cf"
+name = "WowUp.CF"
+publisher = "WowUp"
+summary = "World of Warcraft addon updater with CurseForge support."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://wowup.io/"
+repository = "https://github.com/WowUp/WowUp.CF"
+version = "2.26.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/wowup-cf"
+github_repo = "WowUp/WowUp.CF"
+github_setup_asset = "WowUp-CF-Setup-{version}.exe"
+portable_available = false

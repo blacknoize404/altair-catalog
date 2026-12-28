@@ -1,0 +1,23 @@
+[[apps]]
+slug = "azcopy"
+name = "Azcopy"
+publisher = "Azure"
+summary = "Command-line utility to download/upload blobs and files from Microsoft Azure storage accounts."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.microsoft.com/en-us/azure/storage/common/storage-use-azcopy-v10"
+repository = "https://github.com/Azure/azure-storage-azcopy"
+version = "10.34.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/azcopy"
+github_repo = "Azure/azure-storage-azcopy"
+github_portable_asset = "azcopy_windows_amd64_{version}.zip"
+github_arm64_asset = "azcopy_windows_arm64_{version}.zip"
+portable_available = true
