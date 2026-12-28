@@ -73,3 +73,10 @@ Once merged and published, grab your **Listed on Altair** or **Install with Alta
 - `.github/workflows/validate-pr.yml` automatically checks every PR for duplicate slugs, missing required fields, invalid categories/badges, broken Starter Pack references, and builds a test `catalog.sqlite.zst` archive.
 - Maintainers review metadata accuracy and WinGet/Scoop IDs before merging to `main`.
 - Merged additions are published automatically by `.github/workflows/nightly-catalog.yml` (or manual workflow dispatch).
+
+## Contributor Ranks & Stamps
+
+Every merged PR from a community contributor earns an automated thank-you comment with your Altair crew rank (**Stargazer → Navigator → Pathfinder → Pilot → Commander**) and stamps — including 📦 **Curator** for adding an app and 🌠 **Supernova** for adding **50+ apps** in a single merged PR!
+
+Contributors appear across all Altair surfaces: inside **About → Community Contributors** in the desktop app and on [altair.gerstudio.com/contributors](https://altair.gerstudio.com/contributors). See the full [Contributor Ranks & Stamps guide](https://github.com/dcryptoniun/AltairAppStore/blob/main/CONTRIBUTING.md#contributor-ranks--stamps).
+
