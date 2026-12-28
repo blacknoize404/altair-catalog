@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tombi"
+name = "Tombi"
+publisher = "tombi-toml"
+summary = "Feature-Rich TOML Toolkit."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tombi-toml.github.io/tombi/"
+repository = "https://github.com/tombi-toml/tombi"
+version = "1.12.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tombi"
+github_repo = "tombi-toml/tombi"
+github_portable_asset = "tombi-cli-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "tombi-cli-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

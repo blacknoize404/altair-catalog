@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mkvmergebatcher"
+name = "MKVmergeBatcher"
+publisher = "Bazzu85"
+summary = "A GUI for mkvmerge to create/execute custom created MKV models."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Bazzu85/MKVmergeBatcher"
+repository = "https://github.com/Bazzu85/MKVmergeBatcher"
+version = "2.0.46"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/mkvmergebatcher"
+github_repo = "Bazzu85/MKVmergeBatcher"
+github_portable_asset = "MKVmergeBatcher.{version}.zip"
+portable_available = true

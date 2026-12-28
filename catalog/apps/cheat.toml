@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cheat"
+name = "Cheat"
+publisher = "cheat"
+summary = "Create and view interactive cheatsheets on the command-line."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/cheat/cheat"
+repository = "https://github.com/cheat/cheat"
+version = "5.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 84
+
+[apps.sources]
+scoop = "main/cheat"
+github_repo = "cheat/cheat"
+github_portable_asset = "cheat-windows-amd64.exe.zip"
+portable_available = true

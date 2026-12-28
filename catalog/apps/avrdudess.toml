@@ -1,0 +1,22 @@
+[[apps]]
+slug = "avrdudess"
+name = "Avrdudess"
+publisher = "ZakKemble"
+summary = "A GUI for AVRDUDE."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://blog.zakkemble.net/avrdudess-a-gui-for-avrdude/"
+repository = "https://github.com/ZakKemble/AVRDUDESS"
+version = "2.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/avrdudess"
+github_repo = "ZakKemble/AVRDUDESS"
+github_portable_asset = "AVRDUDESS-{version}-portable.zip"
+portable_available = true

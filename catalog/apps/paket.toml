@@ -1,0 +1,22 @@
+[[apps]]
+slug = "paket"
+name = "Paket"
+publisher = "fsprojects"
+summary = "Dependency manager for .NET with support for NuGet and Git repositories."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://fsprojects.github.io/Paket/"
+repository = "https://github.com/fsprojects/Paket"
+version = "12.0.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/paket"
+github_repo = "fsprojects/Paket"
+github_setup_asset = "paket.exe"
+portable_available = false

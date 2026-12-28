@@ -1,0 +1,22 @@
+[[apps]]
+slug = "powershelleditorservices"
+name = "PowerShellEditorServices"
+publisher = "PowerShell"
+summary = "A common platform for PowerShell development support in any editor or application."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/PowerShell/PowerShellEditorServices"
+repository = "https://github.com/PowerShell/PowerShellEditorServices"
+version = "4.7.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/powershelleditorservices"
+github_repo = "PowerShell/PowerShellEditorServices"
+github_portable_asset = "PowerShellEditorServices.zip"
+portable_available = true

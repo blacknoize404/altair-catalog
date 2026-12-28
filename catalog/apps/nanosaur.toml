@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nanosaur"
+name = "Nanosaur"
+publisher = "jorio"
+summary = "Multi-platform port of the Mac OS-only game Nanosaur."
+categories = ["gaming"]
+tags = ["gaming", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "CC-BY-NC-SA-4.0"
+homepage = "https://pangeasoft.net/nano/"
+repository = "https://github.com/jorio/Nanosaur"
+version = "1.4.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/nanosaur"
+github_repo = "jorio/Nanosaur"
+github_portable_asset = "Nanosaur-{version}-windows-x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mozjpeg"
+name = "Mozjpeg"
+publisher = "garyzyg"
+summary = "Improved JPEG encoder."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause,IJG,Zlib"
+homepage = "https://github.com/mozilla/mozjpeg"
+repository = "https://github.com/garyzyg/mozjpeg-windows"
+version = "4.1.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/mozjpeg"
+github_repo = "garyzyg/mozjpeg-windows"
+github_portable_asset = "mozjpeg-x64.zip"
+portable_available = true

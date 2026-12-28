@@ -1,0 +1,22 @@
+[[apps]]
+slug = "resolute"
+name = "Resolute"
+publisher = "Gawdl3y"
+summary = "Mod Manager GUI for Resonite."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/Gawdl3y/Resolute"
+repository = "https://github.com/Gawdl3y/Resolute"
+version = "0.8.3"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/resolute"
+github_repo = "Gawdl3y/Resolute"
+github_setup_asset = "Resolute_{version}_x64_en-US.msi"
+portable_available = false

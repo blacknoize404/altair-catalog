@@ -1,0 +1,23 @@
+[[apps]]
+slug = "osslsigncode"
+name = "Osslsigncode"
+publisher = "mtrojnar"
+summary = "OpenSSL based Authenticode signing for PE/MSI/Java CAB files."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later"
+homepage = "https://github.com/mtrojnar/osslsigncode"
+repository = "https://github.com/mtrojnar/osslsigncode"
+version = "2.17"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/osslsigncode"
+github_repo = "mtrojnar/osslsigncode"
+github_portable_asset = "osslsigncode-{version}-windows-amd64.zip"
+github_arm64_asset = "osslsigncode-{version}-windows-arm64.zip"
+portable_available = true

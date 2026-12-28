@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sokoban"
+name = "Sokoban"
+publisher = "ShenMian"
+summary = "Sokoban with a solver."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ShenMian/sokoban-rs"
+repository = "https://github.com/ShenMian/sokoban-rs"
+version = "0.1.23"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/sokoban"
+github_repo = "ShenMian/sokoban-rs"
+github_portable_asset = "sokoban-windows-x86_64.zip"
+portable_available = true

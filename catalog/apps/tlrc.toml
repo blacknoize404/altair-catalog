@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tlrc"
+name = "Tlrc"
+publisher = "tldr-pages"
+summary = "A tldr client written in rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://tldr.sh/tlrc/"
+repository = "https://github.com/tldr-pages/tlrc"
+version = "1.13.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tlrc"
+github_repo = "tldr-pages/tlrc"
+github_portable_asset = "tlrc-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "tlrc-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pandoc-crossref"
+name = "Pandoc Crossref"
+publisher = "lierdakil"
+summary = "Pandoc filter for cross-references."
+categories = ["office-documents", "foss-gems"]
+tags = ["office-documents", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://hackage.haskell.org/package/pandoc-crossref"
+repository = "https://github.com/lierdakil/pandoc-crossref"
+version = "0.3.27"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pandoc-crossref"
+github_repo = "lierdakil/pandoc-crossref"
+github_portable_asset = "pandoc-crossref-Windows-X64.7z"
+portable_available = true

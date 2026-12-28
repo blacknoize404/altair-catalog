@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qaac"
+name = "Qaac"
+publisher = "nu774"
+summary = "A command line AAC/ALAC encoder frontend based on Apple encoder."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Public Domain,..."
+homepage = "https://sites.google.com/site/qaacpage/"
+repository = "https://github.com/nu774/qaac"
+version = "3.09"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/qaac"
+github_repo = "nu774/qaac"
+github_portable_asset = "qaac_{version}.zip"
+portable_available = true

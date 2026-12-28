@@ -1,0 +1,23 @@
+[[apps]]
+slug = "databricks-cli"
+name = "Databricks Cli"
+publisher = "databricks"
+summary = "CLI for interacting with the Databricks platform."
+categories = ["developer"]
+tags = ["developer", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://docs.databricks.com/aws/en/dev-tools/cli"
+repository = "https://github.com/databricks/cli"
+version = "1.33.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/databricks-cli"
+github_repo = "databricks/cli"
+github_portable_asset = "databricks_cli_{version}_windows_amd64.zip"
+github_arm64_asset = "databricks_cli_{version}_windows_arm64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "umoria"
+name = "Umoria"
+publisher = "dungeons-of-moria"
+summary = "A single player roguelike based on Lord of the Rings."
+categories = ["gaming", "media", "foss-gems"]
+tags = ["gaming", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://umoria.org/"
+repository = "https://github.com/dungeons-of-moria/umoria"
+version = "5.7.15"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/umoria"
+github_repo = "dungeons-of-moria/umoria"
+github_portable_asset = "umoria-5-7-15-win64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cnping"
+name = "Cnping"
+publisher = "cntools"
+summary = "Minimal Graphical IPV4 Ping/HTTP Ping Tool."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/cntools/cnping"
+repository = "https://github.com/cntools/cnping"
+version = "1.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/cnping"
+github_repo = "cntools/cnping"
+github_setup_asset = "cnping.exe"
+portable_available = false

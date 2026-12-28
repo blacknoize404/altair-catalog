@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sam"
+name = "Sam"
+publisher = "rex706"
+summary = "Steam Account Manager / Switcher."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Unlicense"
+homepage = "https://github.com/rex706/SAM"
+repository = "https://github.com/rex706/SAM"
+version = "1.5.9331.26720"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/sam"
+github_repo = "rex706/SAM"
+github_setup_asset = "SAM.exe"
+portable_available = false

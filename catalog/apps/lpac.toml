@@ -1,0 +1,23 @@
+[[apps]]
+slug = "lpac"
+name = "Lpac"
+publisher = "estkme-group"
+summary = "C-based eUICC LPA."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/estkme-group/lpac"
+repository = "https://github.com/estkme-group/lpac"
+version = "2.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/lpac"
+github_repo = "estkme-group/lpac"
+github_portable_asset = "lpac-windows-x86_64-mingw.zip"
+github_arm64_asset = "lpac-windows-arm64-mingw.zip"
+portable_available = true

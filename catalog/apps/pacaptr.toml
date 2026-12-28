@@ -1,0 +1,23 @@
+[[apps]]
+slug = "pacaptr"
+name = "Pacaptr"
+publisher = "rami3l"
+summary = "A wrapper for many package managers with pacman-style command syntax."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/rami3l/pacaptr"
+repository = "https://github.com/rami3l/pacaptr"
+version = "0.23.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/pacaptr"
+github_repo = "rami3l/pacaptr"
+github_portable_asset = "pacaptr-windows-amd64.zip"
+github_arm64_asset = "pacaptr-windows-arm64.zip"
+portable_available = true

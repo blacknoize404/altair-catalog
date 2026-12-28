@@ -1,0 +1,22 @@
+[[apps]]
+slug = "shadowsocks-qtun-plugin"
+name = "Shadowsocks Qtun Plugin"
+publisher = "shadowsocks"
+summary = "Yet another SIP003 plugin based on IETF-QUIC."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/shadowsocks/qtun"
+repository = "https://github.com/shadowsocks/qtun"
+version = "0.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/shadowsocks-qtun-plugin"
+github_repo = "shadowsocks/qtun"
+github_portable_asset = "qtun-windows-native-v{version}.zip"
+portable_available = true

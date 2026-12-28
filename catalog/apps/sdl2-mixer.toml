@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sdl2-mixer"
+name = "Sdl2 Mixer"
+publisher = "libsdl-org"
+summary = "SDL_mixer is an audio mixer that supports various file formats for Simple Directmedia Layer."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Zlib"
+homepage = "https://github.com/libsdl-org/SDL_mixer"
+repository = "https://github.com/libsdl-org/SDL_mixer"
+version = "2.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/sdl2-mixer"
+github_repo = "libsdl-org/SDL_mixer"
+github_portable_asset = "SDL2_mixer-devel-{version}-VC.zip"
+portable_available = true

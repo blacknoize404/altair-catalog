@@ -1,0 +1,23 @@
+[[apps]]
+slug = "aqua"
+name = "Aqua"
+publisher = "aquaproj"
+summary = "Declarative CLI version manager written in Go."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://aquaproj.github.io/"
+repository = "https://github.com/aquaproj/aqua"
+version = "2.66.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/aqua"
+github_repo = "aquaproj/aqua"
+github_portable_asset = "aqua_windows_amd64.zip"
+github_arm64_asset = "aqua_windows_arm64.zip"
+portable_available = true

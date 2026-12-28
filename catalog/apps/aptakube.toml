@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aptakube"
+name = "Aptakube"
+publisher = "aptakube"
+summary = "Modern, lightweight and multi-cluster Kubernetes GUI."
+categories = ["cloud", "utilities"]
+tags = ["cloud", "utilities", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Proprietary"
+homepage = "https://aptakube.com/"
+repository = "https://github.com/aptakube/aptakube"
+version = "1.23.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/aptakube"
+github_repo = "aptakube/aptakube"
+github_portable_asset = "Aptakube_{version}_x64.zip"
+portable_available = true

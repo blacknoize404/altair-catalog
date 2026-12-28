@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sacad"
+name = "Sacad"
+publisher = "desbma"
+summary = "A command line tool to download album covers without manual intervention."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MPL-2.0"
+homepage = "https://github.com/desbma/sacad"
+repository = "https://github.com/desbma/sacad"
+version = "3.0.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/sacad"
+github_repo = "desbma/sacad"
+github_portable_asset = "sacad_{version}_windows_x86_64.zip"
+portable_available = true

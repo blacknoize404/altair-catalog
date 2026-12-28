@@ -1,0 +1,22 @@
+[[apps]]
+slug = "keepass-plugin-keepassnatmsg"
+name = "Keepass Plugin Keepassnatmsg"
+publisher = "smorks"
+summary = "A plugin for KeePass 2.x and provides a secure means of exposing KeePass credentials to a browser using Native Messaging. Successor of KeePassHttp / Works with KeePassXC-Browser."
+categories = ["security", "communication", "foss-gems"]
+tags = ["security", "communication", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/smorks/keepassnatmsg"
+repository = "https://github.com/smorks/keepassnatmsg"
+version = "2.0.17"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/keepass-plugin-keepassnatmsg"
+github_repo = "smorks/keepassnatmsg"
+github_portable_asset = "KeePassNatMsg-v{version}-binaries.zip"
+portable_available = true

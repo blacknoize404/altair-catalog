@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jenv"
+name = "Jenv"
+publisher = "FelixSelter"
+summary = "Change your current Java version with one line."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/FelixSelter/JEnv-for-Windows"
+repository = "https://github.com/FelixSelter/JEnv-for-Windows"
+version = "2.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/jenv"
+github_repo = "FelixSelter/JEnv-for-Windows"
+github_portable_asset = "JEnv.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "cmkr"
+name = "Cmkr"
+publisher = "build-cpp"
+summary = "Modern build system based on CMake and TOML."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://cmkr.build"
+repository = "https://github.com/build-cpp/cmkr"
+version = "0.2.47"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/cmkr"
+github_repo = "build-cpp/cmkr"
+github_portable_asset = "cmkr-windows.zip"
+portable_available = true

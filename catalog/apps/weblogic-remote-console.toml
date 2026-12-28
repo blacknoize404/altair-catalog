@@ -1,0 +1,22 @@
+[[apps]]
+slug = "weblogic-remote-console"
+name = "Weblogic Remote Console"
+publisher = "oracle"
+summary = "A WebLogic Console that connects remotely using the WebLogic Management REST API."
+categories = ["developer"]
+tags = ["developer", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "UPL-1.0"
+homepage = "https://oracle.github.io/weblogic-remote-console/"
+repository = "https://github.com/oracle/weblogic-remote-console"
+version = "3.0.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/weblogic-remote-console"
+github_repo = "oracle/weblogic-remote-console"
+github_portable_asset = "WebLogic-Remote-Console-{version}-win.zip"
+portable_available = true

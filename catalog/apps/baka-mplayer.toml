@@ -1,0 +1,22 @@
+[[apps]]
+slug = "baka-mplayer"
+name = "Baka-MPlayer"
+publisher = "u8sand"
+summary = "FOSS libmpv based multimedia player."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/u8sand/Baka-MPlayer"
+repository = "https://github.com/u8sand/Baka-MPlayer"
+version = "2.0.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/baka-mplayer"
+github_repo = "u8sand/Baka-MPlayer"
+github_portable_asset = "Baka-MPlayer.x86_64.zip"
+portable_available = true

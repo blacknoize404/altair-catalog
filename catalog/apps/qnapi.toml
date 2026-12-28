@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qnapi"
+name = "Qnapi"
+publisher = "QNapi"
+summary = "Multi-engine, subtitle downloader."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-or-later"
+homepage = "https://qnapi.github.io/"
+repository = "https://github.com/QNapi/qnapi"
+version = "0.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/qnapi"
+github_repo = "QNapi/qnapi"
+github_portable_asset = "QNapi-{version}-portable.zip"
+portable_available = true

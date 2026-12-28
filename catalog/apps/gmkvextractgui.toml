@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gmkvextractgui"
+name = "gMKVExtractGUI"
+publisher = "Gpower2"
+summary = "A GUI for mkvextract utility (part of MKVToolNix) which incorporates most (if not all) functionality of mkvextract and mkvinfo utilities."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/Gpower2/gMKVExtractGUI"
+repository = "https://github.com/Gpower2/gMKVExtractGUI"
+version = "2.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/gmkvextractgui"
+github_repo = "Gpower2/gMKVExtractGUI"
+github_portable_asset = "gMKVExtractGUI.v{version}.7z"
+portable_available = true

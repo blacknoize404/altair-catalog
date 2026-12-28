@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pipes-rs"
+name = "Pipes RS"
+publisher = "lhvy"
+summary = "Animated pipes terminal screensaver."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/lhvy/pipes-rs"
+repository = "https://github.com/lhvy/pipes-rs"
+version = "1.6.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/pipes-rs"
+github_repo = "lhvy/pipes-rs"
+github_portable_asset = "pipes-rs-windows-x86_64.zip"
+portable_available = true

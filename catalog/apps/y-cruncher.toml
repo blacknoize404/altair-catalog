@@ -1,0 +1,22 @@
+[[apps]]
+slug = "y-cruncher"
+name = "Y Cruncher"
+publisher = "Mysticial"
+summary = "Scalable multi-threaded benchmark calculating multiple mathematical constants to trillions of digits."
+categories = ["hardware", "developer"]
+tags = ["hardware", "developer", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://www.numberworld.org/y-cruncher/"
+repository = "https://github.com/Mysticial/y-cruncher"
+version = "0.8.7.9547b"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/y-cruncher"
+github_repo = "Mysticial/y-cruncher"
+github_portable_asset = "y-cruncher.v{version}.zip"
+portable_available = true

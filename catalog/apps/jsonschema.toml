@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jsonschema"
+name = "Jsonschema"
+publisher = "sourcemeta"
+summary = "JSON Schema formatting, linting, testing, bundling and more for local development and CI/CD pipelines."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/sourcemeta/jsonschema"
+repository = "https://github.com/sourcemeta/jsonschema"
+version = "17.3.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/jsonschema"
+github_repo = "sourcemeta/jsonschema"
+github_portable_asset = "jsonschema-{version}-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vgmstream"
+name = "Vgmstream"
+publisher = "vgmstream"
+summary = "Vgmstream command line interface."
+categories = ["media"]
+tags = ["media", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "VGMStream Team"
+homepage = "https://vgmstream.org"
+repository = "https://github.com/vgmstream/vgmstream"
+version = "r2168"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/vgmstream"
+github_repo = "vgmstream/vgmstream"
+github_portable_asset = "vgmstream-win64.zip"
+portable_available = true

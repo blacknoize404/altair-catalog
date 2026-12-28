@@ -1,0 +1,22 @@
+[[apps]]
+slug = "msmpi"
+name = "Msmpi"
+publisher = "microsoft"
+summary = "Microsoft implementation of the Message Passing Interface standard for developing and running parallel applications on the Windows platform."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://docs.microsoft.com/en-us/message-passing-interface/microsoft-mpi"
+repository = "https://github.com/microsoft/Microsoft-MPI"
+version = "10.1.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/msmpi"
+github_repo = "microsoft/Microsoft-MPI"
+github_setup_asset = "msmpisetup.exe"
+portable_available = false

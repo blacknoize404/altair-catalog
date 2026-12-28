@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stuntrally"
+name = "Stuntrally"
+publisher = "stuntrally"
+summary = "Semi-realistic 3D rally racing game featuring a track editor."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://stuntrally.tuxfamily.org/"
+repository = "https://github.com/stuntrally/stuntrally"
+version = "2.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/stuntrally"
+github_repo = "stuntrally/stuntrally"
+github_setup_asset = "StuntRally-{version}-installer.exe"
+portable_available = false

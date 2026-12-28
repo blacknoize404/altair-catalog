@@ -1,0 +1,22 @@
+[[apps]]
+slug = "amulet"
+name = "Amulet"
+publisher = "ianmaclarty"
+summary = "Lua game toolkit."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.amulet.xyz"
+repository = "https://github.com/ianmaclarty/amulet"
+version = "1.21.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/amulet"
+github_repo = "ianmaclarty/amulet"
+github_portable_asset = "amulet-v{version}-windows.zip"
+portable_available = true

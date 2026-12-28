@@ -1,0 +1,22 @@
+[[apps]]
+slug = "flac"
+name = "Flac"
+publisher = "xiph"
+summary = "Free Lossless Audio Codec - command line tools."
+categories = ["media"]
+tags = ["media", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "GFDL-1.3"
+homepage = "https://xiph.org/flac/"
+repository = "https://github.com/xiph/flac"
+version = "1.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/flac"
+github_repo = "xiph/flac"
+github_portable_asset = "flac-{version}-win.zip"
+portable_available = true

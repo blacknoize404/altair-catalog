@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tickrs"
+name = "Tickrs"
+publisher = "tarkah"
+summary = "Realtime ticker data in your terminal."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/tarkah/tickrs"
+repository = "https://github.com/tarkah/tickrs"
+version = "0.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tickrs"
+github_repo = "tarkah/tickrs"
+github_portable_asset = "tickrs-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

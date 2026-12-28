@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ldc"
+name = "Ldc"
+publisher = "ldc-developers"
+summary = "LDC is LLVM based D-language compiler."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause,BSL-1.0,NCSA,MIT,GPL-2.0-or-later"
+homepage = "https://dlang.org/"
+repository = "https://github.com/ldc-developers/ldc"
+version = "1.43.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ldc"
+github_repo = "ldc-developers/ldc"
+github_portable_asset = "ldc2-{version}-windows-x64.7z"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "port-kill-console"
+name = "Port Kill Console"
+publisher = "treadiehq"
+summary = "Port Kill helps you find and free ports and caches blocking your dev work."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "FSL-1.1-MIT"
+homepage = "https://portkill.com"
+repository = "https://github.com/treadiehq/port-kill"
+version = "0.5.41"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/port-kill-console"
+github_repo = "treadiehq/port-kill"
+github_setup_asset = "port-kill-console-windows.exe"
+portable_available = false

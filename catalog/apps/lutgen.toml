@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lutgen"
+name = "Lutgen"
+publisher = "ozwaldorf"
+summary = "Blazingly fast interpolated LUT generator and applicator for arbitrary and popular color palettes. (CLI version)."
+categories = ["customization", "developer", "foss-gems"]
+tags = ["customization", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://lut.sh"
+repository = "https://github.com/ozwaldorf/lutgen-rs"
+version = "1.1.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/lutgen"
+github_repo = "ozwaldorf/lutgen-rs"
+github_setup_asset = "lutgen-cli-v-x86_64-pc-windows-msvc.exe"
+portable_available = false

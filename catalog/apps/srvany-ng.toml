@@ -1,0 +1,22 @@
+[[apps]]
+slug = "srvany-ng"
+name = "Srvany Ng"
+publisher = "birkett"
+summary = "Run any Windows application as a Service. Drop-in compatible replacement for \"srvany.exe\" from the W2K3 Resource Kit."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/birkett/srvany-ng"
+repository = "https://github.com/birkett/srvany-ng"
+version = "1.2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/srvany-ng"
+github_repo = "birkett/srvany-ng"
+github_portable_asset = "srvany-ng-{version}.zip"
+portable_available = true

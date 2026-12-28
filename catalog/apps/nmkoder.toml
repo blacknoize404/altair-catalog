@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nmkoder"
+name = "Nmkoder"
+publisher = "n00mkrad"
+summary = "A video encoding, muxing, and analysis GUI in Winforms, built around FFmpeg, FFprobe, and av1an."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/n00mkrad/nmkoder"
+repository = "https://github.com/n00mkrad/nmkoder"
+version = "1.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/nmkoder"
+github_repo = "n00mkrad/nmkoder"
+github_portable_asset = "Nmkoder1.10.7z"
+portable_available = true

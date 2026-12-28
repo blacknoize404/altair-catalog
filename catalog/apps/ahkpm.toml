@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ahkpm"
+name = "Ahkpm"
+publisher = "joshuacc"
+summary = "The AutoHotKey Package Manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://ahkpm.dev/"
+repository = "https://github.com/joshuacc/ahkpm"
+version = "0.7.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/ahkpm"
+github_repo = "joshuacc/ahkpm"
+github_setup_asset = "ahkpm-{version}.msi"
+portable_available = false

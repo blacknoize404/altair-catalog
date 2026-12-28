@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mancy"
+name = "Mancy"
+publisher = "princejwesley"
+summary = "A NodeJS REPL application based on Electron and React frameworks."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/princejwesley/Mancy"
+repository = "https://github.com/princejwesley/Mancy"
+version = "3.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "extras/mancy"
+github_repo = "princejwesley/Mancy"
+github_portable_asset = "Mancy-win32-x64.zip"
+portable_available = true

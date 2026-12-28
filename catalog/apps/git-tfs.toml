@@ -1,0 +1,22 @@
+[[apps]]
+slug = "git-tfs"
+name = "Git Tfs"
+publisher = "git-tfs"
+summary = "A Git/TFS bridge, similar to git-svn."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://git-tfs.com"
+repository = "https://github.com/git-tfs/git-tfs"
+version = "0.34.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/git-tfs"
+github_repo = "git-tfs/git-tfs"
+github_portable_asset = "GitTfs-{version}.zip"
+portable_available = true

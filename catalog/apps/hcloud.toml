@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hcloud"
+name = "Hcloud"
+publisher = "hetznercloud"
+summary = "Command-line interface for Hetzner Cloud."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/hetznercloud/cli"
+repository = "https://github.com/hetznercloud/cli"
+version = "1.72.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/hcloud"
+github_repo = "hetznercloud/cli"
+github_portable_asset = "hcloud-windows-amd64.zip"
+github_arm64_asset = "hcloud-windows-arm64.zip"
+portable_available = true

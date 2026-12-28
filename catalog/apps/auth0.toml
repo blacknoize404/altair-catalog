@@ -1,0 +1,23 @@
+[[apps]]
+slug = "auth0"
+name = "Auth0"
+publisher = "auth0"
+summary = "Build, manage and test your Auth0 integrations from the command-line."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://auth0.github.io/auth0-cli"
+repository = "https://github.com/auth0/auth0-cli"
+version = "1.42.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/auth0"
+github_repo = "auth0/auth0-cli"
+github_portable_asset = "auth0-cli_{version}_Windows_x86_64.zip"
+github_arm64_asset = "auth0-cli_{version}_Windows_arm64.zip"
+portable_available = true

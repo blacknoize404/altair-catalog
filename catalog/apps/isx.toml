@@ -1,0 +1,22 @@
+[[apps]]
+slug = "isx"
+name = "ISx"
+publisher = "lifenjoiner"
+summary = "InstallShield installer extractor. Continuation of 'ISXUnpack'."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lifenjoiner/ISx"
+repository = "https://github.com/lifenjoiner/ISx"
+version = "0.3.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/isx"
+github_repo = "lifenjoiner/ISx"
+github_portable_asset = "ISx-v{version}.7z"
+portable_available = true

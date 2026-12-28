@@ -1,0 +1,23 @@
+[[apps]]
+slug = "nano"
+name = "Nano"
+publisher = "okibcn"
+summary = "The legendary small and friendly GNU editor, UTF-8 and mouse ready for Windows 32/64/ARM CLI."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/okibcn/nano-for-windows"
+repository = "https://github.com/okibcn/nano-for-windows"
+version = "7.2-22.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/nano"
+github_repo = "okibcn/nano-for-windows"
+github_portable_asset = "nano-for-windows_win64_v{version}.zip"
+github_arm64_asset = "nano-for-windows_arm64_v{version}.zip"
+portable_available = true

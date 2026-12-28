@@ -1,0 +1,22 @@
+[[apps]]
+slug = "editorconfig"
+name = "Editorconfig"
+publisher = "editorconfig"
+summary = "Maintain consistent coding styles for multiple developers working on the same project across various editors and IDEs."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://editorconfig.org/"
+repository = "https://github.com/editorconfig/editorconfig-core-c"
+version = "0.12.11"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/editorconfig"
+github_repo = "editorconfig/editorconfig-core-c"
+github_portable_asset = "editorconfig-core-c_0ba157ef_x64.zip"
+portable_available = true

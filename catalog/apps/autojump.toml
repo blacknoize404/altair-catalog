@@ -1,0 +1,22 @@
+[[apps]]
+slug = "autojump"
+name = "Autojump"
+publisher = "xen0n"
+summary = "Rust implementation of autojump, a tool that helps navigate your filesystem in the command line, by recording the directories you use the most."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/xen0n/autojump-rs"
+repository = "https://github.com/xen0n/autojump-rs"
+version = "0.5.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/autojump"
+github_repo = "xen0n/autojump-rs"
+github_portable_asset = "autojump-x86_64-pc-windows-msvc.zip"
+portable_available = true

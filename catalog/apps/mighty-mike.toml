@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mighty-mike"
+name = "MightyMike"
+publisher = "jorio"
+summary = "Multi-platform port of the Mac OS-only game Mighty Mike."
+categories = ["gaming"]
+tags = ["gaming", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "CC-BY-NC-SA-4.0"
+homepage = "https://pangeasoft.net/mightymike/"
+repository = "https://github.com/jorio/MightyMike"
+version = "3.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/mighty-mike"
+github_repo = "jorio/MightyMike"
+github_portable_asset = "MightyMike-{version}-windows-x64-hotfix.zip"
+portable_available = true

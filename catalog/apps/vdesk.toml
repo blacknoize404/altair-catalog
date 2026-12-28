@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vdesk"
+name = "VDesk"
+publisher = "eksime"
+summary = "Launch programs on new virtual desktops."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/eksime/VDesk"
+repository = "https://github.com/eksime/VDesk"
+version = "1.2.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/vdesk"
+github_repo = "eksime/VDesk"
+github_setup_asset = "VDeskSetup.msi"
+portable_available = false

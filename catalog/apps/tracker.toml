@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tracker"
+name = "Tracker"
+publisher = "ShenMian"
+summary = "A terminal-based real-time satellite tracking and orbit prediction application."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/ShenMian/tracker"
+repository = "https://github.com/ShenMian/tracker"
+version = "0.2.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/tracker"
+github_repo = "ShenMian/tracker"
+github_portable_asset = "tracker-windows-x86_64.zip"
+github_arm64_asset = "tracker-windows-aarch64.zip"
+portable_available = true

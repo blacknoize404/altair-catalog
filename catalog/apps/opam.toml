@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opam"
+name = "Opam"
+publisher = "ocaml"
+summary = "Opam is a source-based package manager for OCaml."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "LGPL-2.1-only"
+homepage = "https://opam.ocaml.org/"
+repository = "https://github.com/ocaml/opam"
+version = "2.6.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/opam"
+github_repo = "ocaml/opam"
+github_setup_asset = "opam-{version}-x86_64-windows.exe"
+portable_available = false

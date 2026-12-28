@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xdelta3-cross-gui"
+name = "Xdelta3 Cross Gui"
+publisher = "dan0v"
+summary = "A cross-platform GUI for creating xDelta3 patches."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/dan0v/xdelta3-cross-gui"
+repository = "https://github.com/dan0v/xdelta3-cross-gui"
+version = "1.8.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/xdelta3-cross-gui"
+github_repo = "dan0v/xdelta3-cross-gui"
+github_portable_asset = "xdelta3-cross-gui_win_x86.zip"
+portable_available = true

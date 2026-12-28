@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dsc"
+name = "Dsc"
+publisher = "PowerShell"
+summary = "DSC since v3 is an open source command line application that abstracts the management of software components declaratively and idempotently."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/PowerShell/DSC"
+repository = "https://github.com/PowerShell/DSC"
+version = "3.3.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/dsc"
+github_repo = "PowerShell/DSC"
+github_portable_asset = "DSC-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "DSC-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

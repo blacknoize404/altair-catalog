@@ -1,0 +1,22 @@
+[[apps]]
+slug = "doomrunner"
+name = "DoomRunner"
+publisher = "Youda008"
+summary = "Modern preset-oriented graphical launcher of ZDoom and derivatives."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Youda008/DoomRunner"
+repository = "https://github.com/Youda008/DoomRunner"
+version = "1.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/doomrunner"
+github_repo = "Youda008/DoomRunner"
+github_portable_asset = "DoomRunner-{version}-Windows-recent_x86_64-static_exe.zip"
+portable_available = true

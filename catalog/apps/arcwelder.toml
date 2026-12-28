@@ -1,0 +1,22 @@
+[[apps]]
+slug = "arcwelder"
+name = "Arcwelder"
+publisher = "FormerLurker"
+summary = "Arc welder simplifies gcode for Marlin and Klipper 3D Printer."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0-or-later"
+homepage = "https://github.com/FormerLurker/ArcWelderLib"
+repository = "https://github.com/FormerLurker/ArcWelderLib"
+version = "1.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/arcwelder"
+github_repo = "FormerLurker/ArcWelderLib"
+github_portable_asset = "Windows.zip"
+portable_available = true

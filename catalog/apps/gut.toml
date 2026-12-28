@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gut"
+name = "Gut"
+publisher = "julien040"
+summary = "An easy to use Git client for the command line."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://gut-cli.dev"
+repository = "https://github.com/julien040/gut"
+version = "0.3.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gut"
+github_repo = "julien040/gut"
+github_portable_asset = "gut_Windows_x86_64.zip"
+github_arm64_asset = "gut_Windows_arm64.zip"
+portable_available = true

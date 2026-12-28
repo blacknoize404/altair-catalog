@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pacmc"
+name = "Pacmc"
+publisher = "jakobkmar"
+summary = "An easy-to-use Minecraft package manager and launcher."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://github.com/jakobkmar/pacmc"
+repository = "https://github.com/jakobkmar/pacmc"
+version = "0.5.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/pacmc"
+github_repo = "jakobkmar/pacmc"
+github_portable_asset = "pacmc-{version}.zip"
+portable_available = true

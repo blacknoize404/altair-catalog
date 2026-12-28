@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fnproject"
+name = "Fnproject"
+publisher = "fnproject"
+summary = "A container-native serverless platform that can be run anywhere (any cloud or on-premise)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://fnproject.io/"
+repository = "https://github.com/fnproject/cli"
+version = "0.6.74"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/fnproject"
+github_repo = "fnproject/cli"
+github_setup_asset = "fn.exe"
+portable_available = false

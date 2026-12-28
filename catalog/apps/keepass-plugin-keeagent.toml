@@ -1,0 +1,22 @@
+[[apps]]
+slug = "keepass-plugin-keeagent"
+name = "Keepass Plugin Keeagent"
+publisher = "dlech"
+summary = "Plugin for KeePass 2.x that allows SSH keys stored in a KeePass database to be used for SSH authentication by other programs."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0-only"
+homepage = "https://lechnology.com/software/keeagent/"
+repository = "https://github.com/dlech/KeeAgent"
+version = "0.13.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/keepass-plugin-keeagent"
+github_repo = "dlech/KeeAgent"
+github_portable_asset = "KeeAgent_v{version}.zip"
+portable_available = true

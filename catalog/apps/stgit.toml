@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stgit"
+name = "Stgit"
+publisher = "stacked-git"
+summary = "Manage Git commits as a stack of patches."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://stacked-git.github.io/"
+repository = "https://github.com/stacked-git/stgit"
+version = "2.7.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/stgit"
+github_repo = "stacked-git/stgit"
+github_setup_asset = "stgit-{version}.msi"
+portable_available = false

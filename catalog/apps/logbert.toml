@@ -1,0 +1,22 @@
+[[apps]]
+slug = "logbert"
+name = "Logbert"
+publisher = "couchcoding"
+summary = "Advanced log message viewer for log4net, log4j and others."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/couchcoding/Logbert"
+repository = "https://github.com/couchcoding/Logbert"
+version = "1.6.3.2"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/logbert"
+github_repo = "couchcoding/Logbert"
+github_setup_asset = "Logbert.{version}.-.Setup.-.x64.msi"
+portable_available = false

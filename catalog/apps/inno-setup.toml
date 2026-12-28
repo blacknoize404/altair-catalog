@@ -1,0 +1,22 @@
+[[apps]]
+slug = "inno-setup"
+name = "Inno Setup"
+publisher = "jrsoftware"
+summary = "An open-source installation builder for Windows applications."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Freeware"
+homepage = "https://www.jrsoftware.org/isinfo.php"
+repository = "https://github.com/jrsoftware/issrc"
+version = "is-7_1_1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 80
+
+[apps.sources]
+scoop = "extras/inno-setup"
+github_repo = "jrsoftware/issrc"
+github_setup_asset = "innosetup-7.1.1-x64.exe"
+portable_available = false

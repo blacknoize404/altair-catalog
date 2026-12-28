@@ -1,0 +1,22 @@
+[[apps]]
+slug = "perl"
+name = "Perl"
+publisher = "StrawberryPerl"
+summary = "A programming language suitable for writing simple scripts as well as complex applications."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-1.0-or-later|Artistic-1.0-Perl"
+homepage = "https://strawberryperl.com"
+repository = "https://github.com/StrawberryPerl/Perl-Dist-Strawberry"
+version = "SP_54232_64bit"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/perl"
+github_repo = "StrawberryPerl/Perl-Dist-Strawberry"
+github_portable_asset = "strawberry-perl-5.42.3.2-64bit-portable.zip"
+portable_available = true

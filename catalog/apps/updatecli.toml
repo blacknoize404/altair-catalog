@@ -1,0 +1,23 @@
+[[apps]]
+slug = "updatecli"
+name = "Updatecli"
+publisher = "updatecli"
+summary = "A tool used to apply file update strategies. Designed to be used from everywhere, each application 'run' detects if a value needs to be updated using a custom strategy then apply changes according to the strategy."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://www.updatecli.io/"
+repository = "https://github.com/updatecli/updatecli"
+version = "0.127.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/updatecli"
+github_repo = "updatecli/updatecli"
+github_portable_asset = "updatecli_Windows_x86_64.zip"
+github_arm64_asset = "updatecli_Windows_arm64.zip"
+portable_available = true

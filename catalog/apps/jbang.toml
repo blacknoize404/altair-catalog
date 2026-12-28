@@ -1,0 +1,22 @@
+[[apps]]
+slug = "jbang"
+name = "Jbang"
+publisher = "jbangdev"
+summary = "The tool to run java, jar or jsh files with automatic dependency fetching, immediate compilation and execution."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://jbang.dev/"
+repository = "https://github.com/jbangdev/jbang"
+version = "0.145.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/jbang"
+github_repo = "jbangdev/jbang"
+github_portable_asset = "jbang-{version}.zip"
+portable_available = true

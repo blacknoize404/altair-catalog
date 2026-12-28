@@ -1,0 +1,22 @@
+[[apps]]
+slug = "knative"
+name = "Knative"
+publisher = "knative"
+summary = "The Knative client kn is your door to the Knative world. It allows you to create Knative resources interactively from the command line or from within scripts."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://knative.dev"
+repository = "https://github.com/knative/client"
+version = "knative-v1.24.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/knative"
+github_repo = "knative/client"
+github_setup_asset = "kn-windows-amd64.exe"
+portable_available = false

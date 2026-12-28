@@ -1,0 +1,22 @@
+[[apps]]
+slug = "models"
+name = "Models"
+publisher = "reyamira"
+summary = "Fast CLI and TUI for browsing AI models, benchmarks, and coding agents."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/arimxyer/models"
+repository = "https://github.com/reyamira/models"
+version = "0.14.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/models"
+github_repo = "reyamira/models"
+github_portable_asset = "models-x86_64-pc-windows-msvc.zip"
+portable_available = true

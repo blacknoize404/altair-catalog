@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lemminx"
+name = "Lemminx"
+publisher = "redhat-developer"
+summary = "LeMMinX is a language server for XML and XSD files."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "EPL-2.0"
+homepage = "https://github.com/eclipse-lemminx/lemminx"
+repository = "https://github.com/redhat-developer/vscode-xml"
+version = "0.31.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/lemminx"
+github_repo = "redhat-developer/vscode-xml"
+github_portable_asset = "lemminx-win32.zip"
+portable_available = true

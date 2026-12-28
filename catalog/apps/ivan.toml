@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ivan"
+name = "Ivan"
+publisher = "Attnam"
+summary = "Iter Vehemens ad Necem - a continuation of the graphical roguelike by members of http://attnam.com."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/Attnam/ivan"
+repository = "https://github.com/Attnam/ivan"
+version = "060"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/ivan"
+github_repo = "Attnam/ivan"
+github_portable_asset = "IVAN-v{version}-win.zip"
+portable_available = true

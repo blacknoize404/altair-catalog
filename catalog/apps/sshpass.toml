@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sshpass"
+name = "Sshpass"
+publisher = "xhcoding"
+summary = "Windows version of sshpass - noninteractive ssh password provider."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/xhcoding/sshpass-win32"
+repository = "https://github.com/xhcoding/sshpass-win32"
+version = "1.0.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/sshpass"
+github_repo = "xhcoding/sshpass-win32"
+github_setup_asset = "sshpass.exe"
+portable_available = false

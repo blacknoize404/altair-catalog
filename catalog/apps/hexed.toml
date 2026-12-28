@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hexed"
+name = "Hexed"
+publisher = "samizzo"
+summary = "Console-based hex editor."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/samizzo/hexed"
+repository = "https://github.com/samizzo/hexed"
+version = "1.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/hexed"
+github_repo = "samizzo/hexed"
+github_setup_asset = "hexed.exe"
+portable_available = false

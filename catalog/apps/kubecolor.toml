@@ -1,0 +1,23 @@
+[[apps]]
+slug = "kubecolor"
+name = "Kubecolor"
+publisher = "kubecolor"
+summary = "Wraps kubectl with colorful output."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://kubecolor.github.io"
+repository = "https://github.com/kubecolor/kubecolor"
+version = "0.9.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/kubecolor"
+github_repo = "kubecolor/kubecolor"
+github_portable_asset = "kubecolor_{version}_windows_amd64.zip"
+github_arm64_asset = "kubecolor_{version}_windows_arm64.zip"
+portable_available = true

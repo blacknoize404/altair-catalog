@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tennis"
+name = "Tennis"
+publisher = "gurgeous"
+summary = "Render CSV files as stylish tables in the terminal."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/gurgeous/tennis"
+repository = "https://github.com/gurgeous/tennis"
+version = "0.8.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/tennis"
+github_repo = "gurgeous/tennis"
+github_portable_asset = "tennis_{version}_windows_amd64.zip"
+portable_available = true

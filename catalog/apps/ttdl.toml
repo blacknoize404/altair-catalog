@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ttdl"
+name = "Ttdl"
+publisher = "VladimirMarkelov"
+summary = "Terminal ToDo List (TTDL) manager using plain text todo.txt format."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/VladimirMarkelov/ttdl"
+repository = "https://github.com/VladimirMarkelov/ttdl"
+version = "6.2.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/ttdl"
+github_repo = "VladimirMarkelov/ttdl"
+github_portable_asset = "ttdl_{version}_win_x64.zip"
+portable_available = true

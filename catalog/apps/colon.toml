@@ -1,0 +1,22 @@
+[[apps]]
+slug = "colon"
+name = "Colon"
+publisher = "Chhekur"
+summary = "Flexible text editor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://chhekur.github.io/colon-ide/"
+repository = "https://github.com/Chhekur/colon-ide"
+version = "1.4.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/colon"
+github_repo = "Chhekur/colon-ide"
+github_setup_asset = "Colon-Setup-{version}.exe"
+portable_available = false

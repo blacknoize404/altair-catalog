@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sw-exporter"
+name = "Sw Exporter"
+publisher = "Xzandro"
+summary = "Parse intercepted data from Summoner's War and extract information on the monsters and runes of the user. They can then be uploaded to https://swarfarm.com/ for example."
+categories = ["gaming", "utilities", "foss-gems"]
+tags = ["gaming", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/Xzandro/sw-exporter"
+repository = "https://github.com/Xzandro/sw-exporter"
+version = "1.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/sw-exporter"
+github_repo = "Xzandro/sw-exporter"
+github_setup_asset = "Summoners-War-Exporter-Portable-{version}-win.exe"
+portable_available = false

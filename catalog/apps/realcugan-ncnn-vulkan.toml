@@ -1,0 +1,22 @@
+[[apps]]
+slug = "realcugan-ncnn-vulkan"
+name = "Realcugan Ncnn Vulkan"
+publisher = "nihui"
+summary = "NCNN implementation of Real-CUGAN image upscaling software."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nihui/realcugan-ncnn-vulkan"
+repository = "https://github.com/nihui/realcugan-ncnn-vulkan"
+version = "20220728"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/realcugan-ncnn-vulkan"
+github_repo = "nihui/realcugan-ncnn-vulkan"
+github_portable_asset = "realcugan-ncnn-vulkan-{version}-windows.zip"
+portable_available = true

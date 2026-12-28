@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gbt"
+name = "Gbt"
+publisher = "jtyr"
+summary = "Highly configurable prompt builder for Bash, ZSH and PowerShell written in Go."
+categories = ["developer", "customization", "foss-gems"]
+tags = ["developer", "customization", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jtyr/gbt"
+repository = "https://github.com/jtyr/gbt"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gbt"
+github_repo = "jtyr/gbt"
+github_portable_asset = "gbt-{version}-windows-amd64.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "zvm"
+name = "Zvm"
+publisher = "tristanisham"
+summary = "Zig Version Manager (zvm) is a tool for managing your Zig installs."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.zvm.app"
+repository = "https://github.com/tristanisham/zvm"
+version = "0.9.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/zvm"
+github_repo = "tristanisham/zvm"
+github_portable_asset = "zvm-windows-amd64.zip"
+github_arm64_asset = "zvm-windows-arm64.zip"
+portable_available = true

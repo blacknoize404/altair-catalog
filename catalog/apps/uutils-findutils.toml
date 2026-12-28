@@ -1,0 +1,22 @@
+[[apps]]
+slug = "uutils-findutils"
+name = "Uutils Findutils"
+publisher = "uutils"
+summary = "Rust implementation of GNU findutils."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://uutils.org/findutils/"
+repository = "https://github.com/uutils/findutils"
+version = "0.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/uutils-findutils"
+github_repo = "uutils/findutils"
+github_portable_asset = "findutils-x86_64-pc-windows-msvc.zip"
+portable_available = true

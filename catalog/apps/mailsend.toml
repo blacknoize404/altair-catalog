@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mailsend"
+name = "Mailsend"
+publisher = "muquit"
+summary = "A program to send mail via SMTP from command line."
+categories = ["communication", "utilities", "foss-gems"]
+tags = ["communication", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/muquit/mailsend"
+repository = "https://github.com/muquit/mailsend"
+version = "1.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/mailsend"
+github_repo = "muquit/mailsend"
+github_portable_asset = "mailsend-v{version}-windows-amd64.d.zip"
+portable_available = true

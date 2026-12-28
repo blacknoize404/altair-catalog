@@ -1,0 +1,22 @@
+[[apps]]
+slug = "updatehub"
+name = "UpdateHub"
+publisher = "NexovaDev"
+summary = "UpdateHub is a user-friendly application designed to streamline the software update process for your computer."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Freeware"
+homepage = "https://github.com/NexovaDev/UpdateHub"
+repository = "https://github.com/NexovaDev/UpdateHub"
+version = "2.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/updatehub"
+github_repo = "NexovaDev/UpdateHub"
+github_setup_asset = "UpdateHub-x64.exe"
+portable_available = false

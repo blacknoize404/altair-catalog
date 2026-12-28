@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ahoy"
+name = "Ahoy"
+publisher = "ahoy-cli"
+summary = "Automate and organize your workflows, no matter what technology you use."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://ahoy-cli.github.io"
+repository = "https://github.com/ahoy-cli/ahoy"
+version = "3.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/ahoy"
+github_repo = "ahoy-cli/ahoy"
+github_setup_asset = "ahoy-bin-windows-amd64.exe"
+github_arm64_asset = "ahoy-windows-arm64.zip"
+portable_available = false

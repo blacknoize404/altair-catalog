@@ -1,0 +1,22 @@
+[[apps]]
+slug = "geoipupdate"
+name = "Geoipupdate"
+publisher = "maxmind"
+summary = "GeoIP Update program to perform automatic updates of GeoIP2 and GeoIP Legacy binary databases."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/maxmind/geoipupdate"
+repository = "https://github.com/maxmind/geoipupdate"
+version = "8.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/geoipupdate"
+github_repo = "maxmind/geoipupdate"
+github_portable_asset = "geoipupdate_{version}_windows_amd64.zip"
+portable_available = true

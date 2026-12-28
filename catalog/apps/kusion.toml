@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kusion"
+name = "Kusion"
+publisher = "KusionStack"
+summary = "Platform Engineering Engine: Deliver intentions to Kubernetes and Clouds."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://kusionstack.io"
+repository = "https://github.com/KusionStack/kusion"
+version = "0.15.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/kusion"
+github_repo = "KusionStack/kusion"
+github_portable_asset = "kusion_{version}_windows_amd64.zip"
+portable_available = true

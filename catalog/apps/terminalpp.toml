@@ -1,0 +1,22 @@
+[[apps]]
+slug = "terminalpp"
+name = "Terminalpp"
+publisher = "terminalpp"
+summary = "A minimalist but powerful terminal emulator."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://terminalpp.com"
+repository = "https://github.com/terminalpp/terminalpp"
+version = "0.8.4"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/terminalpp"
+github_repo = "terminalpp/terminalpp"
+github_setup_asset = "terminalpp.msi"
+portable_available = false

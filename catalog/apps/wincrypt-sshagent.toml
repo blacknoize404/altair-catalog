@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wincrypt-sshagent"
+name = "WinCryptSSHAgent"
+publisher = "buptczq"
+summary = "A SSH Agent based-on Windows CryptoAPI."
+categories = ["security", "utilities", "foss-gems"]
+tags = ["security", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/buptczq/WinCryptSSHAgent"
+repository = "https://github.com/buptczq/WinCryptSSHAgent"
+version = "1.1.9"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/wincrypt-sshagent"
+github_repo = "buptczq/WinCryptSSHAgent"
+github_setup_asset = "WinCryptSSHAgent.exe"
+portable_available = false

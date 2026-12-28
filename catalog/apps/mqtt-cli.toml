@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mqtt-cli"
+name = "Mqtt Cli"
+publisher = "hivemq"
+summary = "MQTT CLI is a useful command line interface for connecting various MQTT clients supporting MQTT 5.0 and 3.1.1."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://hivemq.github.io/mqtt-cli/"
+repository = "https://github.com/hivemq/mqtt-cli"
+version = "4.58.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/mqtt-cli"
+github_repo = "hivemq/mqtt-cli"
+github_portable_asset = "mqtt-cli-{version}-win.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wumgr"
+name = "Wumgr"
+publisher = "DavidXanatos"
+summary = "Manage updates of Microsoft products."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/DavidXanatos/wumgr"
+repository = "https://github.com/DavidXanatos/wumgr"
+version = "1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/wumgr"
+github_repo = "DavidXanatos/wumgr"
+github_portable_asset = "WuMgr_v{version}b.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "beeftext"
+name = "Beeftext"
+publisher = "xmichelo"
+summary = "An open-source text substitution/snippet management tool."
+categories = ["productivity", "utilities", "foss-gems"]
+tags = ["productivity", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://beeftext.org/"
+repository = "https://github.com/xmichelo/Beeftext"
+version = "16.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/beeftext"
+github_repo = "xmichelo/Beeftext"
+github_portable_asset = "Beeftext-{version}-PortableEdition.zip"
+portable_available = true

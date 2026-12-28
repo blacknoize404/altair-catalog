@@ -1,0 +1,23 @@
+[[apps]]
+slug = "dum"
+name = "Dum"
+publisher = "egoist"
+summary = "An npm scripts runner written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/egoist/dum"
+repository = "https://github.com/egoist/dum"
+version = "0.1.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/dum"
+github_repo = "egoist/dum"
+github_portable_asset = "dum-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "dum-aarch64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sonar"
+name = "Sonar"
+publisher = "raskrebs"
+summary = "A CLI tool for inspecting and managing services listening on localhost ports."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/raskrebs/sonar"
+repository = "https://github.com/raskrebs/sonar"
+version = "0.10.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/sonar"
+github_repo = "raskrebs/sonar"
+github_portable_asset = "sonar_windows_amd64.zip"
+github_arm64_asset = "sonar_windows_arm64.zip"
+portable_available = true

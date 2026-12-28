@@ -1,0 +1,22 @@
+[[apps]]
+slug = "roswell"
+name = "Roswell"
+publisher = "roswell"
+summary = "Lisp implementation installer/manager and launcher."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/roswell/roswell"
+repository = "https://github.com/roswell/roswell"
+version = "26.10.119"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/roswell"
+github_repo = "roswell/roswell"
+github_portable_asset = "roswell_{version}_amd64.zip"
+portable_available = true

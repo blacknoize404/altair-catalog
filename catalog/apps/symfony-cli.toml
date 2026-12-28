@@ -1,0 +1,22 @@
+[[apps]]
+slug = "symfony-cli"
+name = "Symfony Cli"
+publisher = "symfony-cli"
+summary = "Helps Symfony developers manage projects, from local code to remote infrastructure."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "AGPL-3.0"
+homepage = "https://symfony.com"
+repository = "https://github.com/symfony-cli/symfony-cli"
+version = "5.23.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/symfony-cli"
+github_repo = "symfony-cli/symfony-cli"
+github_portable_asset = "symfony-cli_windows_amd64.zip"
+portable_available = true

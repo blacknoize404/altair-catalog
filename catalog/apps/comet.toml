@@ -1,0 +1,23 @@
+[[apps]]
+slug = "comet"
+name = "Comet"
+publisher = "imLinguin"
+summary = "Open Source implementation of GOG Galaxy Communication Service for SDK bundled with GOG games."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/imLinguin/comet"
+repository = "https://github.com/imLinguin/comet"
+version = "0.4.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/comet"
+github_repo = "imLinguin/comet"
+github_setup_asset = "comet-x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "comet-aarch64-pc-windows-msvc.exe"
+portable_available = false

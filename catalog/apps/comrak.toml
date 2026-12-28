@@ -1,0 +1,23 @@
+[[apps]]
+slug = "comrak"
+name = "Comrak"
+publisher = "kivikakk"
+summary = "A Rust-based CommonMark + GFM compatible Markdown parser and renderer."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause,MIT,CC-BY-SA-4.0"
+homepage = "https://comrak.ee"
+repository = "https://github.com/kivikakk/comrak"
+version = "1.4.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/comrak"
+github_repo = "kivikakk/comrak"
+github_setup_asset = "comrak-{version}-x86_64-pc-windows-msvc.exe"
+github_arm64_asset = "comrak-{version}-aarch64-pc-windows-msvc.exe"
+portable_available = false

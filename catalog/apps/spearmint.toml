@@ -1,0 +1,22 @@
+[[apps]]
+slug = "spearmint"
+name = "Spearmint"
+publisher = "clover-moe"
+summary = "Heavily modified version of the Quake III Arena engine, directly based on ioquake3 (November 2018)."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://clover.moe/spearmint/"
+repository = "https://github.com/clover-moe/spearmint"
+version = "release-1.0.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/spearmint"
+github_repo = "clover-moe/spearmint"
+github_portable_asset = "spearmint-1.0.3-windows.zip"
+portable_available = true

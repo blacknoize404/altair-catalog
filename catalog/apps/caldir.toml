@@ -1,0 +1,22 @@
+[[apps]]
+slug = "caldir"
+name = "Caldir"
+publisher = "t4t5"
+summary = "Tool for storing your calendar as a directory of ICS files and sync with cloud providers."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://caldir.org/"
+repository = "https://github.com/t4t5/caldir"
+version = "0.14.13"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/caldir"
+github_repo = "t4t5/caldir"
+github_portable_asset = "caldir-x86_64-pc-windows-msvc.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gauche"
+name = "Gauche"
+publisher = "shirok"
+summary = "Scheme Scripting Engine."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://practical-scheme.net/gauche/"
+repository = "https://github.com/shirok/Gauche"
+version = "release0_9_15"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/gauche"
+github_repo = "shirok/Gauche"
+github_setup_asset = "Gauche-mingw-0.9.15-64bit.msi"
+portable_available = false

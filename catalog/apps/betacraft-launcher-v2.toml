@@ -1,0 +1,22 @@
+[[apps]]
+slug = "betacraft-launcher-v2"
+name = "Betacraft Launcher V2"
+publisher = "betacraftuk"
+summary = "Unofficial launcher for legacy versions of Minecraft (v2 alpha)."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://betacraft.uk/"
+repository = "https://github.com/betacraftuk/betacraft-launcher"
+version = "1.09_17"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/betacraft-launcher-v2"
+github_repo = "betacraftuk/betacraft-launcher"
+github_portable_asset = "launcher-{version}-portable.exe"
+portable_available = true

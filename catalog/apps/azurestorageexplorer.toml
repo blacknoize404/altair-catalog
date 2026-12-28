@@ -1,0 +1,23 @@
+[[apps]]
+slug = "azurestorageexplorer"
+name = "AzureStorageExplorer"
+publisher = "microsoft"
+summary = "Easily manage the contents of Azure storage account."
+categories = ["cloud"]
+tags = ["cloud", "desktop"]
+badges = []
+license = "CC-BY-4.0"
+homepage = "https://azure.microsoft.com/en-us/features/storage-explorer/"
+repository = "https://github.com/microsoft/AzureStorageExplorer"
+version = "1.48.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/azurestorageexplorer"
+github_repo = "microsoft/AzureStorageExplorer"
+github_setup_asset = "StorageExplorer-windows-x64.exe"
+github_arm64_asset = "StorageExplorer-windows-arm64.exe"
+portable_available = false

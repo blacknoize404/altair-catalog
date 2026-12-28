@@ -1,0 +1,22 @@
+[[apps]]
+slug = "aws-nuke"
+name = "Aws Nuke"
+publisher = "ekristen"
+summary = "Allows deleting all resources of an AWS account."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://aws-nuke.ekristen.dev/"
+repository = "https://github.com/ekristen/aws-nuke"
+version = "3.69.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/aws-nuke"
+github_repo = "ekristen/aws-nuke"
+github_portable_asset = "aws-nuke-v{version}-windows-amd64.zip"
+portable_available = true

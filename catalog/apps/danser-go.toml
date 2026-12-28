@@ -1,0 +1,22 @@
+[[apps]]
+slug = "danser-go"
+name = "Danser GO"
+publisher = "Wieku"
+summary = "Dancing visualizer of osu! standard maps and custom osu! client written in Go. Also a generator for osu! videos."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Wieku/danser-go"
+repository = "https://github.com/Wieku/danser-go"
+version = "0.12.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/danser-go"
+github_repo = "Wieku/danser-go"
+github_portable_asset = "danser-{version}-win.zip"
+portable_available = true

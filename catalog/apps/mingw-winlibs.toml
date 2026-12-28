@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mingw-winlibs"
+name = "Mingw Winlibs"
+publisher = "brechtsanders"
+summary = "GNU Compiler Collection (WinLibs build)."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0-or-later,ZPL-2.1,BSD-2-Clause,..."
+homepage = "https://winlibs.com"
+repository = "https://github.com/brechtsanders/winlibs_mingw"
+version = "16.2.0posix-23.1.3-14.0.0-ucrt-r3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/mingw-winlibs"
+github_repo = "brechtsanders/winlibs_mingw"
+github_portable_asset = "winlibs-x86_64-posix-seh-gcc-16.2.0-mingw-w64ucrt-14.0.0-r3.7z"
+portable_available = true

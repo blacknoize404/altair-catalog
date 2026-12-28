@@ -1,0 +1,22 @@
+[[apps]]
+slug = "agnix"
+name = "Agnix"
+publisher = "agent-sh"
+summary = "The missing linter and lsp for AI coding assistants."
+categories = ["ai", "developer", "foss-gems"]
+tags = ["ai", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/agent-sh/agnix"
+repository = "https://github.com/agent-sh/agnix"
+version = "0.68.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/agnix"
+github_repo = "agent-sh/agnix"
+github_portable_asset = "agnix-lsp-x86_64-pc-windows-msvc.zip"
+portable_available = true

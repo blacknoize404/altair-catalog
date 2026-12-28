@@ -1,0 +1,23 @@
+[[apps]]
+slug = "rclip"
+name = "Rclip"
+publisher = "yurijmikhalevich"
+summary = "Grep for images – local, offline image search for the terminal."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/yurijmikhalevich/rclip"
+repository = "https://github.com/yurijmikhalevich/rclip"
+version = "5.1.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/rclip"
+github_repo = "yurijmikhalevich/rclip"
+github_portable_asset = "rclip-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "rclip-aarch64-pc-windows-msvc.zip"
+portable_available = true

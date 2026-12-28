@@ -1,0 +1,22 @@
+[[apps]]
+slug = "etl2pcapng"
+name = "Etl2pcapng"
+publisher = "microsoft"
+summary = "Convert .etl to .pcapng."
+categories = ["security", "media", "foss-gems"]
+tags = ["security", "media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/microsoft/etl2pcapng"
+repository = "https://github.com/microsoft/etl2pcapng"
+version = "1.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/etl2pcapng"
+github_repo = "microsoft/etl2pcapng"
+github_setup_asset = "etl2pcapng.exe"
+portable_available = false

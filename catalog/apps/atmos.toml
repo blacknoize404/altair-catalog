@@ -1,0 +1,23 @@
+[[apps]]
+slug = "atmos"
+name = "Atmos"
+publisher = "cloudposse"
+summary = "Terraform Orchestration Tool for DevOps."
+categories = ["cloud", "productivity", "foss-gems"]
+tags = ["cloud", "productivity", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://atmos.tools"
+repository = "https://github.com/cloudposse/atmos"
+version = "1.236.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/atmos"
+github_repo = "cloudposse/atmos"
+github_setup_asset = "atmos_{version}_windows_amd64.exe"
+github_arm64_asset = "atmos_{version}_windows_arm64.exe"
+portable_available = false

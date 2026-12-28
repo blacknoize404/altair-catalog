@@ -1,0 +1,22 @@
+[[apps]]
+slug = "lean-cli"
+name = "Lean Cli"
+publisher = "leancloud"
+summary = "LeanEngine Command Line Tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://leancloud.cn/docs/leanengine_cli.html"
+repository = "https://github.com/leancloud/lean-cli"
+version = "1.2.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/lean-cli"
+github_repo = "leancloud/lean-cli"
+github_setup_asset = "lean-windows-x64.exe"
+portable_available = false

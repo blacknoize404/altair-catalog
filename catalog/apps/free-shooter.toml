@@ -1,0 +1,22 @@
+[[apps]]
+slug = "free-shooter"
+name = "Free Shooter"
+publisher = "henrypp"
+summary = "Taking screenshots without bloatware features."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/henrypp/freeshooter"
+repository = "https://github.com/henrypp/freeshooter"
+version = "2.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/free-shooter"
+github_repo = "henrypp/freeshooter"
+github_portable_asset = "freeshooter-2.2-bin.7z"
+portable_available = true

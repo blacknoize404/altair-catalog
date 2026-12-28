@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ruby"
+name = "Ruby"
+publisher = "oneclick"
+summary = "A dynamic programming language with a focus on simplicity and productivity."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://rubyinstaller.org"
+repository = "https://github.com/oneclick/rubyinstaller2"
+version = "RubyInstaller-4.1.0-1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ruby"
+github_repo = "oneclick/rubyinstaller2"
+github_portable_asset = "rubyinstaller-4.1.0-1-x64.7z"
+portable_available = true

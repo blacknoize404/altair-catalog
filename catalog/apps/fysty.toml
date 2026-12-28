@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fysty"
+name = "Fysty"
+publisher = "lalbornoz"
+summary = "A fork of the SSH/Telnet client PuTTY with new features such as background images, transparent window, clickable URLs and zooming."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/lalbornoz/PuTTie"
+repository = "https://github.com/lalbornoz/PuTTie"
+version = "PuTTie-registry-Release-7604753a"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/fysty"
+github_repo = "lalbornoz/PuTTie"
+github_portable_asset = "{version}.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "opensupaplex"
+name = "Opensupaplex"
+publisher = "sergiou87"
+summary = "Reimplementation of Supaplex, a 2D puzzle game inspired by BoulderDash."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/sergiou87/open-supaplex"
+repository = "https://github.com/sergiou87/open-supaplex"
+version = "7.2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/opensupaplex"
+github_repo = "sergiou87/open-supaplex"
+github_portable_asset = "OpenSupaplex-windows-x86_64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "portwarden"
+name = "Portwarden"
+publisher = "vwxyzjn"
+summary = "Create Encrypted Backups of Your Bitwarden Vault with Attachments."
+categories = ["security", "cloud", "foss-gems"]
+tags = ["security", "cloud", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/vwxyzjn/portwarden"
+repository = "https://github.com/vwxyzjn/portwarden"
+version = "1.0.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/portwarden"
+github_repo = "vwxyzjn/portwarden"
+github_setup_asset = "portwarden_windows_amd64.exe"
+portable_available = false

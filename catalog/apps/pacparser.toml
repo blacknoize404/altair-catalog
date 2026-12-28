@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pacparser"
+name = "Pacparser"
+publisher = "manugarg"
+summary = "A library to parse proxy auto-config (PAC) files."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://pacparser.manugarg.com"
+repository = "https://github.com/manugarg/pacparser"
+version = "1.5.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/pacparser"
+github_repo = "manugarg/pacparser"
+github_portable_asset = "pacparser-v{version}-windows-x86_64.zip"
+portable_available = true

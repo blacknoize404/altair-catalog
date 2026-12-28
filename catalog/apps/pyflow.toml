@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pyflow"
+name = "Pyflow"
+publisher = "David-OConnor"
+summary = "A modern Python installation and dependency manager."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/David-OConnor/pyflow"
+repository = "https://github.com/David-OConnor/pyflow"
+version = "0.3.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pyflow"
+github_repo = "David-OConnor/pyflow"
+github_portable_asset = "pyflow.zip"
+portable_available = true

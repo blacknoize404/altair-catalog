@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gsl-shell"
+name = "Gsl Shell"
+publisher = "franko"
+summary = "GSL library shell based on LuaJIT2."
+categories = ["developer", "education", "foss-gems"]
+tags = ["developer", "education", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.nongnu.org/gsl-shell/"
+repository = "https://github.com/franko/gsl-shell"
+version = "2.3.6"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/gsl-shell"
+github_repo = "franko/gsl-shell"
+github_portable_asset = "gsl-shell-windows-x86-64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ffmpegthumbnailer"
+name = "Ffmpegthumbnailer"
+publisher = "dirkvdb"
+summary = "Lightweight video thumbnailer that can be used by file managers to create thumbnails for video files."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/dirkvdb/ffmpegthumbnailer"
+repository = "https://github.com/dirkvdb/ffmpegthumbnailer"
+version = "2.4.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ffmpegthumbnailer"
+github_repo = "dirkvdb/ffmpegthumbnailer"
+github_portable_asset = "ffmpegthumbnailer-windows-mingw64.zip"
+portable_available = true

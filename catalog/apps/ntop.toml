@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ntop"
+name = "NTop"
+publisher = "gsass1"
+summary = "Htop-like system-monitor with Vi-emulation for Windows."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/gsass1/NTop"
+repository = "https://github.com/gsass1/NTop"
+version = "0.3.21"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/ntop"
+github_repo = "gsass1/NTop"
+github_setup_asset = "NTop.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "wfinfo"
+name = "WFinfo"
+publisher = "WFCD"
+summary = "A Companion App for Warframe's fissue events. Designed to provide quick access to both Platinum and Ducat prices for all fissure rewards to make selecting the best reward easy."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://wfinfo.warframestat.us/"
+repository = "https://github.com/WFCD/WFinfo"
+version = "9.8.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/wfinfo"
+github_repo = "WFCD/WFinfo"
+github_portable_asset = "WFInfo.zip"
+portable_available = true

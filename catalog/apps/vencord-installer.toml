@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vencord-installer"
+name = "Vencord Installer"
+publisher = "Vencord"
+summary = "A GUI app for installing Vencord, a Discord client mod."
+categories = ["communication", "foss-gems"]
+tags = ["communication", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://vencord.dev/"
+repository = "https://github.com/Vencord/Installer"
+version = "1.6.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/vencord-installer"
+github_repo = "Vencord/Installer"
+github_setup_asset = "VencordInstaller.exe"
+portable_available = false

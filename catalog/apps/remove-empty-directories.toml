@@ -1,0 +1,22 @@
+[[apps]]
+slug = "remove-empty-directories"
+name = "Remove-Empty-Directories"
+publisher = "hxseven"
+summary = "Searches, displays and deletes empty directories recursively."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "LGPL-3.0"
+homepage = "https://github.com/hxseven/Remove-Empty-Directories"
+repository = "https://github.com/hxseven/Remove-Empty-Directories"
+version = "2.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/remove-empty-directories"
+github_repo = "hxseven/Remove-Empty-Directories"
+github_portable_asset = "red-v{version}-portable.zip"
+portable_available = true

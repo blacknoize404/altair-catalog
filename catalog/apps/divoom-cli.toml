@@ -1,0 +1,23 @@
+[[apps]]
+slug = "divoom-cli"
+name = "Divoom Cli"
+publisher = "r12f"
+summary = "Command line tool built on top of divoom APIs for controlling divoom devices, like pixoo."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/r12f/divoom"
+repository = "https://github.com/r12f/divoom"
+version = "0.1.42"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/divoom-cli"
+github_repo = "r12f/divoom"
+github_portable_asset = "divoom-cli.{version}.windows.x64.zip"
+github_arm64_asset = "divoom-cli.{version}.windows.arm64.msix"
+portable_available = true

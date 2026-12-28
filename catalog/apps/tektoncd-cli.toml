@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tektoncd-cli"
+name = "Tektoncd Cli"
+publisher = "tektoncd"
+summary = "A CLI for interacting with Tekton - a cloud native CI/CD solution."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/tektoncd/cli"
+repository = "https://github.com/tektoncd/cli"
+version = "0.47.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/tektoncd-cli"
+github_repo = "tektoncd/cli"
+github_portable_asset = "tkn_{version}_Windows_x86_64.zip"
+github_arm64_asset = "tkn_{version}_Windows_aarch64.zip"
+portable_available = true

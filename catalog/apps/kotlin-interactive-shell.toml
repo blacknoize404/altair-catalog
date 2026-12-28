@@ -1,0 +1,22 @@
+[[apps]]
+slug = "kotlin-interactive-shell"
+name = "Kotlin Interactive Shell"
+publisher = "Kotlin"
+summary = "This shell is an extensible implementation of Kotlin REPL."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/Kotlin/kotlin-interactive-shell"
+repository = "https://github.com/Kotlin/kotlin-interactive-shell"
+version = "0.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/kotlin-interactive-shell"
+github_repo = "Kotlin/kotlin-interactive-shell"
+github_portable_asset = "ki-archive.zip"
+portable_available = true

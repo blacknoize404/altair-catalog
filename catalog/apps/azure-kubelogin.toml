@@ -1,0 +1,23 @@
+[[apps]]
+slug = "azure-kubelogin"
+name = "Azure Kubelogin"
+publisher = "Azure"
+summary = "A client-go credential (exec) plugin implementing Azure authentication."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://azure.github.io/kubelogin/"
+repository = "https://github.com/Azure/kubelogin"
+version = "0.2.23"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/azure-kubelogin"
+github_repo = "Azure/kubelogin"
+github_portable_asset = "kubelogin-win-amd64.zip"
+github_arm64_asset = "kubelogin-win-arm64.zip"
+portable_available = true

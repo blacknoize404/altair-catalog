@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pgstream"
+name = "Pgstream"
+publisher = "xataio"
+summary = "An open source CDC command-line tool and library that offers Postgres replication support with DDL changes to any provided target."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://xata.io/documentation/opensource/pgstream/overview"
+repository = "https://github.com/xataio/pgstream"
+version = "1.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/pgstream"
+github_repo = "xataio/pgstream"
+github_setup_asset = "pgstream.win.amd64.exe"
+portable_available = false

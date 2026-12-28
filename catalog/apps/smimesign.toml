@@ -1,0 +1,22 @@
+[[apps]]
+slug = "smimesign"
+name = "Smimesign"
+publisher = "github"
+summary = "An S/MIME signing utility compatible with Git that allows developers to sign their commits and tags using X.509 certificates."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/github/smimesign"
+repository = "https://github.com/github/smimesign"
+version = "0.2.0-rc1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/smimesign"
+github_repo = "github/smimesign"
+github_portable_asset = "smimesign-windows-amd64-v{version}.zip"
+portable_available = true

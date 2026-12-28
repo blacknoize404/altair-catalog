@@ -1,0 +1,22 @@
+[[apps]]
+slug = "npiperelay"
+name = "Npiperelay"
+publisher = "jstarks"
+summary = "Npiperelay allows you to access Windows named pipes from WSL."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/jstarks/npiperelay"
+repository = "https://github.com/jstarks/npiperelay"
+version = "0.1.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/npiperelay"
+github_repo = "jstarks/npiperelay"
+github_portable_asset = "npiperelay_windows_amd64.zip"
+portable_available = true

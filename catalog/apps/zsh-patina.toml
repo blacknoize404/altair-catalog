@@ -1,0 +1,22 @@
+[[apps]]
+slug = "zsh-patina"
+name = "Zsh Patina"
+publisher = "michel-kraemer"
+summary = "A blazingly fast Zsh plugin performing syntax highlighting of your command line while you type."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/michel-kraemer/zsh-patina"
+repository = "https://github.com/michel-kraemer/zsh-patina"
+version = "1.13.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/zsh-patina"
+github_repo = "michel-kraemer/zsh-patina"
+github_portable_asset = "zsh-patina-v{version}-x86_64-pc-cygwin.zip"
+portable_available = true

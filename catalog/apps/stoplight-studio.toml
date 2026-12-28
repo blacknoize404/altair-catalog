@@ -1,0 +1,22 @@
+[[apps]]
+slug = "stoplight-studio"
+name = "Stoplight Studio"
+publisher = "stoplightio"
+summary = "Desktop editor for API Design and Technical Writing."
+categories = ["developer", "productivity"]
+tags = ["developer", "productivity", "desktop"]
+badges = []
+license = "Freeware"
+homepage = "https://stoplight.io/studio"
+repository = "https://github.com/stoplightio/studio"
+version = "2.10.0-stable.9587.git-0533c10"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/stoplight-studio"
+github_repo = "stoplightio/studio"
+github_setup_asset = "stoplight-studio-win.exe"
+portable_available = false

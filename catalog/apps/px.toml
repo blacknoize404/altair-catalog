@@ -1,0 +1,22 @@
+[[apps]]
+slug = "px"
+name = "Px"
+publisher = "genotrance"
+summary = "An HTTP proxy server to automatically authenticate through an NTLM proxy."
+categories = ["security", "foss-gems"]
+tags = ["security", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/genotrance/px"
+repository = "https://github.com/genotrance/px"
+version = "0.13.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/px"
+github_repo = "genotrance/px"
+github_portable_asset = "px-v{version}-windows-amd64.zip"
+portable_available = true

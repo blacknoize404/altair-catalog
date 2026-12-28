@@ -1,0 +1,22 @@
+[[apps]]
+slug = "hexo-blog-client"
+name = "Hexo Blog Client"
+publisher = "onlyxhb"
+summary = "Cross-platform hexo blog management client."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/Xonlystar/hexo-blog-client"
+repository = "https://github.com/onlyxhb/hexo-blog-client"
+version = "1.2.9"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/hexo-blog-client"
+github_repo = "onlyxhb/hexo-blog-client"
+github_setup_asset = "HexoBlogClient-Setup-{version}.exe"
+portable_available = false

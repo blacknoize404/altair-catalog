@@ -1,0 +1,23 @@
+[[apps]]
+slug = "parlay"
+name = "Parlay"
+publisher = "snyk"
+summary = "Enrich SBOMs with data from third party services."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/snyk/parlay"
+repository = "https://github.com/snyk/parlay"
+version = "0.11.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/parlay"
+github_repo = "snyk/parlay"
+github_portable_asset = "parlay_Windows_x86_64.zip"
+github_arm64_asset = "parlay_Windows_arm64.zip"
+portable_available = true

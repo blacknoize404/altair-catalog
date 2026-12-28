@@ -1,0 +1,22 @@
+[[apps]]
+slug = "weebp"
+name = "Weebp"
+publisher = "Francesco149"
+summary = "A wallpaper engine, set any window as your wallpaper."
+categories = ["customization", "foss-gems"]
+tags = ["customization", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Unlicense"
+homepage = "https://github.com/Francesco149/weebp"
+repository = "https://github.com/Francesco149/weebp"
+version = "0.6.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/weebp"
+github_repo = "Francesco149/weebp"
+github_portable_asset = "weebp-{version}-windows-x64.zip"
+portable_available = true

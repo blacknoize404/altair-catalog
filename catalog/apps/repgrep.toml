@@ -1,0 +1,22 @@
+[[apps]]
+slug = "repgrep"
+name = "Repgrep"
+publisher = "acheronfail"
+summary = "An interactive replacer for ripgrep that makes it easy to find and replace across files on the command line."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/acheronfail/repgrep"
+repository = "https://github.com/acheronfail/repgrep"
+version = "0.17.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/repgrep"
+github_repo = "acheronfail/repgrep"
+github_portable_asset = "repgrep-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

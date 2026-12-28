@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ggsql"
+name = "Ggsql"
+publisher = "posit-dev"
+summary = "A SQL extension for declarative data visualization based on the Grammar of Graphics."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://ggsql.org"
+repository = "https://github.com/posit-dev/ggsql"
+version = "0.6.0"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ggsql"
+github_repo = "posit-dev/ggsql"
+github_setup_asset = "ggsql_{version}_x64_en-US.msi"
+portable_available = false

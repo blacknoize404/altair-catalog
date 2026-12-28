@@ -1,0 +1,23 @@
+[[apps]]
+slug = "gopass-jsonapi"
+name = "Gopass Jsonapi"
+publisher = "gopasspw"
+summary = "Gopass Browser Bindings."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://www.gopass.pw/"
+repository = "https://github.com/gopasspw/gopass-jsonapi"
+version = "1.17.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/gopass-jsonapi"
+github_repo = "gopasspw/gopass-jsonapi"
+github_portable_asset = "gopass-jsonapi-{version}-windows-amd64.zip"
+github_arm64_asset = "gopass-jsonapi-{version}-windows-arm64.zip"
+portable_available = true

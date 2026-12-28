@@ -1,0 +1,23 @@
+[[apps]]
+slug = "cmctl"
+name = "Cmctl"
+publisher = "cert-manager"
+summary = "A command-line tool to manage cert-manager and its resources inside a Kubernetes cluster."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://cert-manager.io/docs/reference/cmctl/"
+repository = "https://github.com/cert-manager/cmctl"
+version = "2.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/cmctl"
+github_repo = "cert-manager/cmctl"
+github_setup_asset = "cmctl_windows_amd64.exe"
+github_arm64_asset = "cmctl_windows_arm64.exe"
+portable_available = false

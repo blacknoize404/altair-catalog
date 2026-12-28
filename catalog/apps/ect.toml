@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ect"
+name = "Ect"
+publisher = "fhanau"
+summary = "Fast and effective C++ file optimizer."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/fhanau/Efficient-Compression-Tool"
+repository = "https://github.com/fhanau/Efficient-Compression-Tool"
+version = "0.9.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ect"
+github_repo = "fhanau/Efficient-Compression-Tool"
+github_portable_asset = "ect-{version}-win64.zip"
+portable_available = true

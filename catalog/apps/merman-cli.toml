@@ -1,0 +1,22 @@
+[[apps]]
+slug = "merman-cli"
+name = "Merman Cli"
+publisher = "Latias94"
+summary = "Headless Mermaid-compatible diagram renderer for SVG, PNG, JPEG, PDF, ASCII, and Unicode output."
+categories = ["office-documents", "design", "foss-gems"]
+tags = ["office-documents", "design", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://frankorz.com/merman/"
+repository = "https://github.com/Latias94/merman"
+version = "0.14.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/merman-cli"
+github_repo = "Latias94/merman"
+github_portable_asset = "merman-cli-x86_64-pc-windows-msvc.zip"
+portable_available = true

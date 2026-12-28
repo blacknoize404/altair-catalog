@@ -1,0 +1,22 @@
+[[apps]]
+slug = "suanpan"
+name = "suanPan"
+publisher = "TLCFEM"
+summary = "Finite element analysis framework."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://tlcfem.github.io/suanPan/"
+repository = "https://github.com/TLCFEM/suanPan"
+version = "suanPan-v4.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/suanpan"
+github_repo = "TLCFEM/suanPan"
+github_portable_asset = "suanPan-win-mkl-vtk.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yuescript"
+name = "YueScript"
+publisher = "IppClub"
+summary = "A moonscipt dialect that is derived from the Moonscript language and continuously adopting new features to be more up to date. Just like moonscipt, it also compiles into Lua."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://yuescript.org/"
+repository = "https://github.com/IppClub/YueScript"
+version = "0.34.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/yuescript"
+github_repo = "IppClub/YueScript"
+github_portable_asset = "yue-windows-x64.7z"
+portable_available = true

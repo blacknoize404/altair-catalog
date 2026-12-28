@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gersemi"
+name = "Gersemi"
+publisher = "BlankSpruce"
+summary = "A formatter to make your CMake code the real treasure."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MPL-2.0"
+homepage = "https://github.com/BlankSpruce/gersemi"
+repository = "https://github.com/BlankSpruce/gersemi"
+version = "0.30.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/gersemi"
+github_repo = "BlankSpruce/gersemi"
+github_setup_asset = "gersemi-windows.exe"
+portable_available = false

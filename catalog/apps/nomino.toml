@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nomino"
+name = "Nomino"
+publisher = "yaa110"
+summary = "Batch rename utility for developers."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/yaa110/nomino"
+repository = "https://github.com/yaa110/nomino"
+version = "1.6.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/nomino"
+github_repo = "yaa110/nomino"
+github_setup_asset = "nomino-windows-64bit.exe"
+portable_available = false

@@ -1,0 +1,23 @@
+[[apps]]
+slug = "neo-cowsay"
+name = "Neo-cowsay"
+publisher = "Code-Hex"
+summary = "Cowsay written in Go, with more fun options."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Artistic-2.0"
+homepage = "https://github.com/Code-Hex/Neo-cowsay"
+repository = "https://github.com/Code-Hex/Neo-cowsay"
+version = "2.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/neo-cowsay"
+github_repo = "Code-Hex/Neo-cowsay"
+github_portable_asset = "cowsay_{version}_Windows_x86_64.zip"
+github_arm64_asset = "cowsay_{version}_Windows_arm64.zip"
+portable_available = true

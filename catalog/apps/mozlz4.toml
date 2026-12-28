@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mozlz4"
+name = "Mozlz4"
+publisher = "jusw85"
+summary = "A CLI tool for compressing and decompressing mozlz4 files."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/jusw85/mozlz4"
+repository = "https://github.com/jusw85/mozlz4"
+version = "0.1.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/mozlz4"
+github_repo = "jusw85/mozlz4"
+github_setup_asset = "mozlz4-win64.exe"
+portable_available = false

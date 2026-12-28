@@ -1,0 +1,22 @@
+[[apps]]
+slug = "podman-tui"
+name = "Podman Tui"
+publisher = "containers"
+summary = "Podman Terminal UI."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/containers/podman-tui"
+repository = "https://github.com/containers/podman-tui"
+version = "1.11.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/podman-tui"
+github_repo = "containers/podman-tui"
+github_portable_asset = "podman-tui-release-windows_amd64.zip"
+portable_available = true

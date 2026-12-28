@@ -1,0 +1,22 @@
+[[apps]]
+slug = "assume-role"
+name = "Assume Role"
+publisher = "remind101"
+summary = "Easily assume AWS roles in your terminal."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/remind101/assume-role"
+repository = "https://github.com/remind101/assume-role"
+version = "0.3.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/assume-role"
+github_repo = "remind101/assume-role"
+github_setup_asset = "assume-role-Windows.exe"
+portable_available = false

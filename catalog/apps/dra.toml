@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dra"
+name = "Dra"
+publisher = "devmatteini"
+summary = "A command line tool to download release assets from GitHub."
+categories = ["productivity", "developer", "foss-gems"]
+tags = ["productivity", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/devmatteini/dra"
+repository = "https://github.com/devmatteini/dra"
+version = "0.10.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/dra"
+github_repo = "devmatteini/dra"
+github_portable_asset = "dra-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

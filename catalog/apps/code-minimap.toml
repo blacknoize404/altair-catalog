@@ -1,0 +1,22 @@
+[[apps]]
+slug = "code-minimap"
+name = "Code Minimap"
+publisher = "wfxr"
+summary = "A high performance code minimap render."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/wfxr/code-minimap"
+repository = "https://github.com/wfxr/code-minimap"
+version = "0.6.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/code-minimap"
+github_repo = "wfxr/code-minimap"
+github_portable_asset = "code-minimap-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

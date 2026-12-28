@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sendme"
+name = "Sendme"
+publisher = "n0-computer"
+summary = "A command-line tool that sends files and directories over the internet, built on iroh."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/n0-computer/sendme"
+repository = "https://github.com/n0-computer/sendme"
+version = "0.37.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/sendme"
+github_repo = "n0-computer/sendme"
+github_portable_asset = "sendme-v{version}-windows-x86_64.zip"
+portable_available = true

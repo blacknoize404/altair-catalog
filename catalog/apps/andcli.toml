@@ -1,0 +1,23 @@
+[[apps]]
+slug = "andcli"
+name = "Andcli"
+publisher = "tjblackheart"
+summary = "A 2FA TUI for your shell."
+categories = ["security", "developer", "foss-gems"]
+tags = ["security", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/tjblackheart/andcli"
+repository = "https://github.com/tjblackheart/andcli"
+version = "2.9.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/andcli"
+github_repo = "tjblackheart/andcli"
+github_setup_asset = "andcli_v{version}_windows_amd64.exe"
+github_arm64_asset = "andcli_v{version}_windows_arm64.exe"
+portable_available = false

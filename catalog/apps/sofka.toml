@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sofka"
+name = "Sofka"
+publisher = "nklmilojevic"
+summary = "A Kubernetes TUI, reimagined in Rust - built on kube-rs and ratatui, async-first from the ground up."
+categories = ["cloud", "developer", "foss-gems"]
+tags = ["cloud", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://sofka.rs"
+repository = "https://github.com/nklmilojevic/sofka"
+version = "0.44.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/sofka"
+github_repo = "nklmilojevic/sofka"
+github_portable_asset = "sofka-v{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "sofka-v{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

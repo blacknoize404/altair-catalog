@@ -1,0 +1,22 @@
+[[apps]]
+slug = "armclient"
+name = "ARMClient"
+publisher = "projectkudu"
+summary = "A simple command line tool to invoke the Azure Resource Manager API."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://blog.davidebbo.com/2015/01/azure-resource-manager-client.html"
+repository = "https://github.com/projectkudu/ARMClient"
+version = "1.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/armclient"
+github_repo = "projectkudu/ARMClient"
+github_portable_asset = "ARMClient.zip"
+portable_available = true

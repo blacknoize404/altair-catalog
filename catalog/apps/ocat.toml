@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ocat"
+name = "Ocat"
+publisher = "GPUOpen-Tools"
+summary = "Provides an FPS overlay and performance measurement for D3D11, D3D12, and Vulkan."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/GPUOpen-Tools/OCAT"
+repository = "https://github.com/GPUOpen-Tools/ocat"
+version = "1.6.3"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/ocat"
+github_repo = "GPUOpen-Tools/ocat"
+github_setup_asset = "OCAT_v{version}.exe"
+portable_available = false

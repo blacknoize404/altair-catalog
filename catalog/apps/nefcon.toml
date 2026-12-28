@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nefcon"
+name = "Nefcon"
+publisher = "nefarius"
+summary = "Windows device driver installation and management tool."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/nefarius/nefcon"
+repository = "https://github.com/nefarius/nefcon"
+version = "1.21.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/nefcon"
+github_repo = "nefarius/nefcon"
+github_portable_asset = "nefcon_v{version}.zip"
+portable_available = true

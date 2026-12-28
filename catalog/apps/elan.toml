@@ -1,0 +1,22 @@
+[[apps]]
+slug = "elan"
+name = "Elan"
+publisher = "leanprover"
+summary = "A CLI tool for managing your installations of the Lean theorem prover."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/leanprover/elan"
+repository = "https://github.com/leanprover/elan"
+version = "4.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/elan"
+github_repo = "leanprover/elan"
+github_portable_asset = "elan-x86_64-pc-windows-msvc.zip"
+portable_available = true

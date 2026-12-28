@@ -1,0 +1,23 @@
+[[apps]]
+slug = "flyctl"
+name = "Flyctl"
+publisher = "superfly"
+summary = "Command line deployment/management client for fly.io services."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://fly.io"
+repository = "https://github.com/superfly/flyctl"
+version = "0.5.42"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/flyctl"
+github_repo = "superfly/flyctl"
+github_portable_asset = "flyctl_{version}_Windows_x86_64.zip"
+github_arm64_asset = "flyctl_{version}_Windows_arm64.zip"
+portable_available = true

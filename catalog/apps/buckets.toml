@@ -1,0 +1,22 @@
+[[apps]]
+slug = "buckets"
+name = "Buckets"
+publisher = "buckets"
+summary = "Private Family Budgeting App."
+categories = ["utilities"]
+tags = ["utilities", "desktop"]
+badges = []
+license = "Proprietary"
+homepage = "https://www.budgetwithbuckets.com"
+repository = "https://github.com/buckets/application"
+version = "0.80.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/buckets"
+github_repo = "buckets/application"
+github_setup_asset = "Buckets-Setup-{version}.exe"
+portable_available = false

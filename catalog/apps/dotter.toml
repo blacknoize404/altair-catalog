@@ -1,0 +1,22 @@
+[[apps]]
+slug = "dotter"
+name = "Dotter"
+publisher = "SuperCuber"
+summary = "Dotfile manager and templater."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Unlicense"
+homepage = "https://github.com/SuperCuber/dotter"
+repository = "https://github.com/SuperCuber/dotter"
+version = "0.13.5"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/dotter"
+github_repo = "SuperCuber/dotter"
+github_setup_asset = "dotter-windows-x64-msvc.exe"
+portable_available = false

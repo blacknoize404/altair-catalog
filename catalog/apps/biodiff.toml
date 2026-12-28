@@ -1,0 +1,22 @@
+[[apps]]
+slug = "biodiff"
+name = "Biodiff"
+publisher = "8051Enthusiast"
+summary = "Hex diff viewer using alignment algorithms from biology."
+categories = ["education", "developer", "foss-gems"]
+tags = ["education", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/8051Enthusiast/biodiff"
+repository = "https://github.com/8051Enthusiast/biodiff"
+version = "1.2.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/biodiff"
+github_repo = "8051Enthusiast/biodiff"
+github_portable_asset = "biodiff-windows-{version}.zip"
+portable_available = true

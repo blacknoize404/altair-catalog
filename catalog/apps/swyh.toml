@@ -1,0 +1,22 @@
+[[apps]]
+slug = "swyh"
+name = "Swyh"
+publisher = "StreamWhatYouHear"
+summary = "Stream the sound from your PC to an UPnP/DLNA device."
+categories = ["media", "foss-gems"]
+tags = ["media", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-2.0"
+homepage = "https://www.streamwhatyouhear.com/"
+repository = "https://github.com/StreamWhatYouHear/SWYH"
+version = "1.5.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/swyh"
+github_repo = "StreamWhatYouHear/SWYH"
+github_setup_asset = "SWYH_{version}.exe"
+portable_available = false

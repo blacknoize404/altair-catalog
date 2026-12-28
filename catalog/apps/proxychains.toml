@@ -1,0 +1,22 @@
+[[apps]]
+slug = "proxychains"
+name = "Proxychains"
+publisher = "shunf4"
+summary = "Windows port of proxychains, based on MinHook and DLL Injection."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://github.com/shunf4/proxychains-windows"
+repository = "https://github.com/shunf4/proxychains-windows"
+version = "0.6.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/proxychains"
+github_repo = "shunf4/proxychains-windows"
+github_portable_asset = "proxychains_{version}_win32_x64.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "get-iplayer"
+name = "Get Iplayer"
+publisher = "get-iplayer"
+summary = "Utility for downloading TV and radio programmes from BBC iPlayer and BBC Sounds."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0-only"
+homepage = "https://github.com/get-iplayer/get_iplayer"
+repository = "https://github.com/get-iplayer/get_iplayer_win32"
+version = "3.37.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/get-iplayer"
+github_repo = "get-iplayer/get_iplayer_win32"
+github_setup_asset = "get_iplayer-{version}-windows-x64-setup.exe"
+portable_available = false

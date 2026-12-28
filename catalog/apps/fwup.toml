@@ -1,0 +1,22 @@
+[[apps]]
+slug = "fwup"
+name = "Fwup"
+publisher = "fwup-home"
+summary = "Configurable embedded Linux firmware update creator and runner."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/fwup-home/fwup"
+repository = "https://github.com/fwup-home/fwup"
+version = "1.17.2"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/fwup"
+github_repo = "fwup-home/fwup"
+github_setup_asset = "fwup-{version}-windows-x86_64.exe"
+portable_available = false

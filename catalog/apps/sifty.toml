@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sifty"
+name = "Sifty"
+publisher = "Vortrix5"
+summary = "AI-assisted Windows maintenance CLI/TUI - sift junk, analyze disks, manage apps, updates and files."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://sifty.tech/"
+repository = "https://github.com/Vortrix5/sifty"
+version = "0.11.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/sifty"
+github_repo = "Vortrix5/sifty"
+github_setup_asset = "sifty.exe"
+portable_available = false

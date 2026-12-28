@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ki-editor"
+name = "Ki Editor"
+publisher = "ki-editor"
+summary = "Multi-cursor combinatoric modal editor."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MPL-2.0"
+homepage = "https://ki-editor.org"
+repository = "https://github.com/ki-editor/ki-editor"
+version = "0.1"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ki-editor"
+github_repo = "ki-editor/ki-editor"
+github_setup_asset = "ki-windows-x64.exe"
+github_arm64_asset = "ki-windows-arm64.exe"
+portable_available = false

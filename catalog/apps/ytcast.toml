@@ -1,0 +1,23 @@
+[[apps]]
+slug = "ytcast"
+name = "Ytcast"
+publisher = "MarcoLucidi01"
+summary = "Cast YouTube videos to your smart TV from command-line."
+categories = ["hardware", "media", "foss-gems"]
+tags = ["hardware", "media", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/MarcoLucidi01/ytcast"
+repository = "https://github.com/MarcoLucidi01/ytcast"
+version = "1.4.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/ytcast"
+github_repo = "MarcoLucidi01/ytcast"
+github_portable_asset = "ytcast-v{version}-windows-amd64.zip"
+github_arm64_asset = "ytcast-v{version}-windows-arm64.zip"
+portable_available = true

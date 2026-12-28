@@ -1,0 +1,22 @@
+[[apps]]
+slug = "xidel"
+name = "Xidel"
+publisher = "benibela"
+summary = "Command line tool to download and extract data from HTML/XML pages as well as JSON APIs."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.videlibri.de/xidel.html"
+repository = "https://github.com/benibela/xidel"
+version = "Xidel_0.9.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/xidel"
+github_repo = "benibela/xidel"
+github_portable_asset = "xidel-0.9.8.win32.zip"
+portable_available = true

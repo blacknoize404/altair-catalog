@@ -1,0 +1,23 @@
+[[apps]]
+slug = "hongdown"
+name = "Hongdown"
+publisher = "dahlia"
+summary = "A Markdown formatter that enforces Hong Minhee's Markdown style conventions."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/dahlia/hongdown"
+repository = "https://github.com/dahlia/hongdown"
+version = "0.5.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/hongdown"
+github_repo = "dahlia/hongdown"
+github_portable_asset = "hongdown-{version}-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "hongdown-{version}-aarch64-pc-windows-msvc.zip"
+portable_available = true

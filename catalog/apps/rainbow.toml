@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rainbow"
+name = "Rainbow"
+publisher = "arsham"
+summary = "Print text in rainbow pattern."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://github.com/arsham/rainbow"
+repository = "https://github.com/arsham/rainbow"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/rainbow"
+github_repo = "arsham/rainbow"
+github_portable_asset = "figurine_windows_v{version}.zip"
+portable_available = true

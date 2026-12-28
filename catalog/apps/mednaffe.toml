@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mednaffe"
+name = "Mednaffe"
+publisher = "AmatCoder"
+summary = "Front-end for Mednafen."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable"]
+license = "GPL-3.0"
+homepage = "https://github.com/AmatCoder/mednaffe/"
+repository = "https://github.com/AmatCoder/mednaffe"
+version = "0.9.3"
+installer_type = "portable"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/mednaffe"
+github_repo = "AmatCoder/mednaffe"
+github_portable_asset = "mednaffe-{version}-win.zip"
+portable_available = true

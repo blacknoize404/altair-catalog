@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rumdl"
+name = "Rumdl"
+publisher = "rvben"
+summary = "High-performance Markdown linter, written in Rust."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rvben/rumdl"
+repository = "https://github.com/rvben/rumdl"
+version = "0.4.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/rumdl"
+github_repo = "rvben/rumdl"
+github_portable_asset = "rumdl-v{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

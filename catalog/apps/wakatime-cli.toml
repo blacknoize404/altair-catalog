@@ -1,0 +1,23 @@
+[[apps]]
+slug = "wakatime-cli"
+name = "Wakatime Cli"
+publisher = "wakatime"
+summary = "Command line interface to WakaTime used by all WakaTime text editor plugins."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-3-Clause"
+homepage = "https://wakatime.com/"
+repository = "https://github.com/wakatime/wakatime-cli"
+version = "2.28.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/wakatime-cli"
+github_repo = "wakatime/wakatime-cli"
+github_portable_asset = "wakatime-cli-windows-amd64.zip"
+github_arm64_asset = "wakatime-cli-windows-arm64.zip"
+portable_available = true

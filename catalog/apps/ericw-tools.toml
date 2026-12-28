@@ -1,0 +1,22 @@
+[[apps]]
+slug = "ericw-tools"
+name = "Ericw Tools"
+publisher = "ericwa"
+summary = "Command-line tools for compiling and analyzing Quake maps."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://ericwa.github.io/ericw-tools/"
+repository = "https://github.com/ericwa/ericw-tools"
+version = "0.18.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/ericw-tools"
+github_repo = "ericwa/ericw-tools"
+github_portable_asset = "ericw-tools-v{version}-win64.zip"
+portable_available = true

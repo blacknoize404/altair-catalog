@@ -1,0 +1,23 @@
+[[apps]]
+slug = "prm"
+name = "Prm"
+publisher = "ldez"
+summary = "Pull Request Manager for Maintainers."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Apache-2.0"
+homepage = "https://ldez.github.io/prm/"
+repository = "https://github.com/ldez/prm"
+version = "3.6.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/prm"
+github_repo = "ldez/prm"
+github_portable_asset = "prm_v{version}_windows_amd64.zip"
+github_arm64_asset = "prm_v{version}_windows_arm64.zip"
+portable_available = true

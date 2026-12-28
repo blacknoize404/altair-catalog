@@ -1,0 +1,22 @@
+[[apps]]
+slug = "neko"
+name = "Neko"
+publisher = "HaxeFoundation"
+summary = "A high-level dynamically typed programming language."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://nekovm.org"
+repository = "https://github.com/HaxeFoundation/neko"
+version = "2-4-1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/neko"
+github_repo = "HaxeFoundation/neko"
+github_portable_asset = "neko-2.4.1-win64.zip"
+portable_available = true

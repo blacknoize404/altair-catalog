@@ -1,0 +1,22 @@
+[[apps]]
+slug = "armips"
+name = "Armips"
+publisher = "Kingcom"
+summary = "An assembler for various ARM and MIPS platforms."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/Kingcom/armips"
+repository = "https://github.com/Kingcom/armips"
+version = "0.11.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/armips"
+github_repo = "Kingcom/armips"
+github_portable_asset = "armips-v{version}-windows-x86.7z"
+portable_available = true

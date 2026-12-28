@@ -1,0 +1,23 @@
+[[apps]]
+slug = "tf-summarize"
+name = "Tf Summarize"
+publisher = "dineshba"
+summary = "A command-line utility to print the summary of a Terraform plan."
+categories = ["cloud", "utilities", "foss-gems"]
+tags = ["cloud", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dineshba/tf-summarize"
+repository = "https://github.com/dineshba/tf-summarize"
+version = "0.3.20"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/tf-summarize"
+github_repo = "dineshba/tf-summarize"
+github_portable_asset = "tf-summarize_windows_amd64.zip"
+github_arm64_asset = "tf-summarize_windows_arm64.zip"
+portable_available = true

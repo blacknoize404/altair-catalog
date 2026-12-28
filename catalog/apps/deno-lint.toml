@@ -1,0 +1,22 @@
+[[apps]]
+slug = "deno-lint"
+name = "Deno Lint"
+publisher = "denoland"
+summary = "Blazing fast linter for JavaScript and TypeScript written in Rust."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://docs.deno.com/lint/"
+repository = "https://github.com/denoland/deno_lint"
+version = "0.84.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/deno-lint"
+github_repo = "denoland/deno_lint"
+github_portable_asset = "dlint-x86_64-pc-windows-msvc.zip"
+portable_available = true

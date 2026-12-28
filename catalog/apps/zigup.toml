@@ -1,0 +1,23 @@
+[[apps]]
+slug = "zigup"
+name = "Zigup"
+publisher = "marler8997"
+summary = "Download and manage Zig compilers."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT-0"
+homepage = "https://github.com/marler8997/zigup"
+repository = "https://github.com/marler8997/zigup"
+version = "2025_05_24"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/zigup"
+github_repo = "marler8997/zigup"
+github_portable_asset = "zigup-x86_64-windows.zip"
+github_arm64_asset = "zigup-aarch64-windows.zip"
+portable_available = true

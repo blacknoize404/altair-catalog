@@ -1,0 +1,22 @@
+[[apps]]
+slug = "alass"
+name = "Alass"
+publisher = "kaegi"
+summary = "Automatic Language-Agnostic Subtitle Synchronization."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/kaegi/alass"
+repository = "https://github.com/kaegi/alass"
+version = "2.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/alass"
+github_repo = "kaegi/alass"
+github_portable_asset = "alass-windows64.zip"
+portable_available = true

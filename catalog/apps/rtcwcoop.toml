@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rtcwcoop"
+name = "Rtcwcoop"
+publisher = "rtcwcoop"
+summary = "Source port for playing Return to Castle Wolfenstein cooperatively."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://www.rtcwcoop.com/"
+repository = "https://github.com/rtcwcoop/rtcwcoop"
+version = "1.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/rtcwcoop"
+github_repo = "rtcwcoop/rtcwcoop"
+github_portable_asset = "rtcwcoop-{version}-win-x64.zip"
+portable_available = true

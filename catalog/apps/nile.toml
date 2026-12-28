@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nile"
+name = "Nile"
+publisher = "imLinguin"
+summary = "Unofficial Amazon Games Client."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/imLinguin/nile"
+repository = "https://github.com/imLinguin/nile"
+version = "1.2.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "games/nile"
+github_repo = "imLinguin/nile"
+github_setup_asset = "nile_windows_x86_64.exe"
+portable_available = false

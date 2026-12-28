@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gopher360"
+name = "Gopher360"
+publisher = "Tylemagne"
+summary = "App to turn a controller into a mouse and keyboard."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://github.com/Tylemagne/Gopher360"
+repository = "https://github.com/Tylemagne/Gopher360"
+version = "0.989"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "extras/gopher360"
+github_repo = "Tylemagne/Gopher360"
+github_setup_asset = "Gopher.exe"
+portable_available = false

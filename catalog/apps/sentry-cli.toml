@@ -1,0 +1,23 @@
+[[apps]]
+slug = "sentry-cli"
+name = "Sentry Cli"
+publisher = "getsentry"
+summary = "Connect to the Sentry API and manage projects related data."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://docs.sentry.io/cli/"
+repository = "https://github.com/getsentry/sentry-cli"
+version = "3.8.4"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/sentry-cli"
+github_repo = "getsentry/sentry-cli"
+github_setup_asset = "sentry-cli-Windows-x86_64.exe"
+github_arm64_asset = "sentry-cli-Windows-aarch64.exe"
+portable_available = false

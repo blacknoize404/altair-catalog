@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pt"
+name = "Pt"
+publisher = "monochromegane"
+summary = "A code search tool similar to ack and the_silver_searcher(ag) with multiple platform and multiple encoding support."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/monochromegane/the_platinum_searcher"
+repository = "https://github.com/monochromegane/the_platinum_searcher"
+version = "2.2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/pt"
+github_repo = "monochromegane/the_platinum_searcher"
+github_portable_asset = "pt_windows_amd64.zip"
+portable_available = true

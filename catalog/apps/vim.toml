@@ -1,0 +1,22 @@
+[[apps]]
+slug = "vim"
+name = "Vim"
+publisher = "vim"
+summary = "A highly configurable text editor."
+categories = ["developer", "utilities"]
+tags = ["developer", "utilities", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Vim"
+homepage = "https://www.vim.org"
+repository = "https://github.com/vim/vim-win32-installer"
+version = "9.2.1600"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/vim"
+github_repo = "vim/vim-win32-installer"
+github_portable_asset = "gvim_{version}_x64.zip"
+portable_available = true

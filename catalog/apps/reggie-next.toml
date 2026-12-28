@@ -1,0 +1,22 @@
+[[apps]]
+slug = "reggie-next"
+name = "Reggie-Next"
+publisher = "NSMBW-Community"
+summary = "Advanced level editor for New Super Mario Bros. Wii."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/CLF78/Reggie-Next"
+repository = "https://github.com/NSMBW-Community/Reggie-Next"
+version = "5.0.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/reggie-next"
+github_repo = "NSMBW-Community/Reggie-Next"
+github_portable_asset = "reggie_next_v{version}_windows.zip"
+portable_available = true

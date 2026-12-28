@@ -1,0 +1,22 @@
+[[apps]]
+slug = "sandman"
+name = "Sandman"
+publisher = "alexanderepstein"
+summary = "An application built with late night developers in mind."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://alexanderepstein.github.io/Sandman/"
+repository = "https://github.com/alexanderepstein/Sandman"
+version = "1.9.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/sandman"
+github_repo = "alexanderepstein/Sandman"
+github_portable_asset = "Sandman.Version.{version}.64.Bit.Windows.zip"
+portable_available = true

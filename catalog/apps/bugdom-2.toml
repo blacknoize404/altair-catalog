@@ -1,0 +1,22 @@
+[[apps]]
+slug = "bugdom-2"
+name = "Bugdom2"
+publisher = "jorio"
+summary = "Multi-platform port of the Mac OS-only game Bugdom 2."
+categories = ["gaming"]
+tags = ["gaming", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "CC-BY-NC-SA-4.0"
+homepage = "https://pangeasoft.net/bug2/"
+repository = "https://github.com/jorio/Bugdom2"
+version = "4.0.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/bugdom-2"
+github_repo = "jorio/Bugdom2"
+github_portable_asset = "Bugdom2-{version}-windows-x64.zip"
+portable_available = true

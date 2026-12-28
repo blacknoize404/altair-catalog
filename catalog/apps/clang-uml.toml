@@ -1,0 +1,22 @@
+[[apps]]
+slug = "clang-uml"
+name = "Clang Uml"
+publisher = "bkryza"
+summary = "Customizable automatic UML diagram generator for C++ based on Clang."
+categories = ["design", "foss-gems"]
+tags = ["design", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/bkryza/clang-uml"
+repository = "https://github.com/bkryza/clang-uml"
+version = "0.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/clang-uml"
+github_repo = "bkryza/clang-uml"
+github_setup_asset = "clang-uml-{version}-win64.exe"
+portable_available = false

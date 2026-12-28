@@ -1,0 +1,22 @@
+[[apps]]
+slug = "rsgain"
+name = "Rsgain"
+publisher = "complexlogic"
+summary = "A simple, but powerful ReplayGain 2.0 tagging utility."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "BSD-2-Clause"
+homepage = "https://github.com/complexlogic/rsgain"
+repository = "https://github.com/complexlogic/rsgain"
+version = "3.8"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/rsgain"
+github_repo = "complexlogic/rsgain"
+github_portable_asset = "rsgain-{version}-win64.zip"
+portable_available = true

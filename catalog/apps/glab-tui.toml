@@ -1,0 +1,22 @@
+[[apps]]
+slug = "glab-tui"
+name = "Glab Tui"
+publisher = "rcieri"
+summary = "A terminal user interface for GitLab and GitHub."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/rcieri/glab-tui"
+repository = "https://github.com/rcieri/glab-tui"
+version = "0.10.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/glab-tui"
+github_repo = "rcieri/glab-tui"
+github_portable_asset = "glab-tui-windows-amd64.zip"
+portable_available = true

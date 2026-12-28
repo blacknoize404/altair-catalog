@@ -1,0 +1,22 @@
+[[apps]]
+slug = "iortcw"
+name = "Iortcw"
+publisher = "iortcw"
+summary = "Source port for Return to Castle Wolfenstein."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/iortcw/iortcw"
+repository = "https://github.com/iortcw/iortcw"
+version = "1.51c"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/iortcw"
+github_repo = "iortcw/iortcw"
+github_portable_asset = "iortcw-{version}-win-x64.zip"
+portable_available = true

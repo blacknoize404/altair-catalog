@@ -1,0 +1,22 @@
+[[apps]]
+slug = "alire"
+name = "Alire"
+publisher = "alire-project"
+summary = "Command-line tool from the Alire project and supporting library."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/alire-project/alire"
+repository = "https://github.com/alire-project/alire"
+version = "2.1.1"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "main/alire"
+github_repo = "alire-project/alire"
+github_portable_asset = "alr-{version}-bin-x86_64-windows.zip"
+portable_available = true

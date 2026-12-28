@@ -1,0 +1,22 @@
+[[apps]]
+slug = "yasm"
+name = "Yasm"
+publisher = "yasm"
+summary = "Modular assembler based on NASM."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/yasm/yasm"
+repository = "https://github.com/yasm/yasm"
+version = "1.3.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/yasm"
+github_repo = "yasm/yasm"
+github_setup_asset = "yasm-{version}-win64.exe"
+portable_available = false

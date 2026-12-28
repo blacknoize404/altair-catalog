@@ -1,0 +1,22 @@
+[[apps]]
+slug = "agg"
+name = "Agg"
+publisher = "asciinema"
+summary = "Asciinema GIF generator."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "GPL-3.0"
+homepage = "https://docs.asciinema.org/manual/agg/"
+repository = "https://github.com/asciinema/agg"
+version = "1.9.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/agg"
+github_repo = "asciinema/agg"
+github_setup_asset = "agg-x86_64-pc-windows-msvc.exe"
+portable_available = false

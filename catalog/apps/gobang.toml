@@ -1,0 +1,22 @@
+[[apps]]
+slug = "gobang"
+name = "Gobang"
+publisher = "TaKO8Ki"
+summary = "TUI database management tool."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/TaKO8Ki/gobang"
+repository = "https://github.com/TaKO8Ki/gobang"
+version = "0.1.0-alpha.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 76
+
+[apps.sources]
+scoop = "main/gobang"
+github_repo = "TaKO8Ki/gobang"
+github_portable_asset = "gobang-{version}-x86_64-pc-windows-msvc.zip"
+portable_available = true

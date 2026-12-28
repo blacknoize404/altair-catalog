@@ -1,0 +1,22 @@
+[[apps]]
+slug = "osmosis"
+name = "Osmosis"
+publisher = "openstreetmap"
+summary = "A command line Java application for processing OSM data."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "Public Domain"
+homepage = "https://wiki.openstreetmap.org/wiki/Osmosis"
+repository = "https://github.com/openstreetmap/osmosis"
+version = "0.49.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/osmosis"
+github_repo = "openstreetmap/osmosis"
+github_portable_asset = "osmosis-{version}.zip"
+portable_available = true

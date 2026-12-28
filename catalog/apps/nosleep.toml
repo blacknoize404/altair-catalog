@@ -1,0 +1,22 @@
+[[apps]]
+slug = "nosleep"
+name = "NoSleep"
+publisher = "CHerSun"
+summary = "Lightweight Windows utility to prevent screen locking."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Unlicense"
+homepage = "https://github.com/CHerSun/NoSleep"
+repository = "https://github.com/CHerSun/NoSleep"
+version = "1.7.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/nosleep"
+github_repo = "CHerSun/NoSleep"
+github_setup_asset = "NoSleep.exe"
+portable_available = false

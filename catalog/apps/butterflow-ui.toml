@@ -1,0 +1,22 @@
+[[apps]]
+slug = "butterflow-ui"
+name = "Butterflow UI"
+publisher = "wagesj45"
+summary = "Graphical user interface for butterflow, a video manipulation tool."
+categories = ["media", "utilities", "foss-gems"]
+tags = ["media", "utilities", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/wagesj45/butterflow-ui"
+repository = "https://github.com/wagesj45/butterflow-ui"
+version = "1.1.1"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/butterflow-ui"
+github_repo = "wagesj45/butterflow-ui"
+github_setup_asset = "butterflow_ui.setup.msi"
+portable_available = false

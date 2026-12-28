@@ -1,0 +1,23 @@
+[[apps]]
+slug = "vmr"
+name = "Vmr"
+publisher = "gvcgo"
+summary = "A general version manager for thousands of SDKs with TUI inspired by lazygit."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://vdocs.vmr.dpdns.org"
+repository = "https://github.com/gvcgo/version-manager"
+version = "0.8.7"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/vmr"
+github_repo = "gvcgo/version-manager"
+github_portable_asset = "vmr-x86_64-pc-windows-msvc.zip"
+github_arm64_asset = "vmr-aarch64-pc-windows-msvc.zip"
+portable_available = true

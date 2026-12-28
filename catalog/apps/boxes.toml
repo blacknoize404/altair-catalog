@@ -1,0 +1,22 @@
+[[apps]]
+slug = "boxes"
+name = "Boxes"
+publisher = "ascii-boxes"
+summary = "A command line filter program that draws ASCII art boxes around your input text."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://boxes.thomasjensen.com/"
+repository = "https://github.com/ascii-boxes/boxes"
+version = "2.3.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/boxes"
+github_repo = "ascii-boxes/boxes"
+github_portable_asset = "boxes-{version}-intel-x64.zip"
+portable_available = true

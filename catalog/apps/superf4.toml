@@ -1,0 +1,22 @@
+[[apps]]
+slug = "superf4"
+name = "Superf4"
+publisher = "stefansundin"
+summary = "Force quit apps by pressing Ctrl-Alt-F4."
+categories = ["utilities", "foss-gems"]
+tags = ["utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://stefansundin.github.io/superf4/"
+repository = "https://github.com/stefansundin/superf4"
+version = "1.4"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/superf4"
+github_repo = "stefansundin/superf4"
+github_portable_asset = "SuperF4-{version}-64bit.zip"
+portable_available = true

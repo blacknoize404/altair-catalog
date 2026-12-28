@@ -1,0 +1,23 @@
+[[apps]]
+slug = "exercism"
+name = "Exercism"
+publisher = "exercism"
+summary = "A Go based command line tool for exercism.io."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://exercism.org/"
+repository = "https://github.com/exercism/cli"
+version = "3.5.9"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/exercism"
+github_repo = "exercism/cli"
+github_portable_asset = "exercism-{version}-windows-x86_64.zip"
+github_arm64_asset = "exercism-{version}-windows-arm64.zip"
+portable_available = true

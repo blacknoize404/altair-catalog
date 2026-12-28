@@ -1,0 +1,22 @@
+[[apps]]
+slug = "qefi-entry-manager"
+name = "QEFIEntryManager"
+publisher = "Inokinoki"
+summary = "A userspace cross-platform EFI boot entry management GUI App based on Qt."
+categories = ["hardware", "utilities", "foss-gems"]
+tags = ["hardware", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Inokinoki/QEFIEntryManager"
+repository = "https://github.com/Inokinoki/QEFIEntryManager"
+version = "0.5.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 64
+
+[apps.sources]
+scoop = "extras/qefi-entry-manager"
+github_repo = "Inokinoki/QEFIEntryManager"
+github_portable_asset = "QEFI.Entry.Manager.for.Windows.Qt5.15.2.zip"
+portable_available = true

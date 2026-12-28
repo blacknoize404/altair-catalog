@@ -1,0 +1,22 @@
+[[apps]]
+slug = "pkgconf"
+name = "Pkgconf"
+publisher = "pkgconf"
+summary = "Package compiler and linker metadata toolkit."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "ISC"
+homepage = "https://github.com/pkgconf/pkgconf"
+repository = "https://github.com/pkgconf/pkgconf"
+version = "pkgconf-3.0.11"
+installer_type = "msi"
+self_updating = false
+no_admin_required = false
+popularity_score = 68
+
+[apps.sources]
+scoop = "main/pkgconf"
+github_repo = "pkgconf/pkgconf"
+github_setup_asset = "pkgconf-x64-3.0.11.msi"
+portable_available = false

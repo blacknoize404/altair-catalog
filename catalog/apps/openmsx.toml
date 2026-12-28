@@ -1,0 +1,22 @@
+[[apps]]
+slug = "openmsx"
+name = "openMSX"
+publisher = "openMSX"
+summary = "Cycle-accurate MSX emulator."
+categories = ["gaming", "developer", "foss-gems"]
+tags = ["gaming", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-2.0"
+homepage = "https://openmsx.org/"
+repository = "https://github.com/openMSX/openMSX"
+version = "RELEASE_22_0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "games/openmsx"
+github_repo = "openMSX/openMSX"
+github_portable_asset = "openmsx-22.0-windows-vc-x64-bin.zip"
+portable_available = true

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "witchblast"
+name = "Witchblast"
+publisher = "Cirrus-Minor"
+summary = "Roguelite dungeon crawl shooter similar to The Binding of Isaac."
+categories = ["gaming", "foss-gems"]
+tags = ["gaming", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "GPL-3.0"
+homepage = "https://github.com/Cirrus-Minor/witchblast"
+repository = "https://github.com/Cirrus-Minor/witchblast"
+version = "0.7.5"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "games/witchblast"
+github_repo = "Cirrus-Minor/witchblast"
+github_portable_asset = "Witch.Blast.v{version}.zip"
+portable_available = true

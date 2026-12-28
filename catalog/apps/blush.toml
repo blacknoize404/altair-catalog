@@ -1,0 +1,22 @@
+[[apps]]
+slug = "blush"
+name = "Blush"
+publisher = "arsham"
+summary = "Grep with colours."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/arsham/blush"
+repository = "https://github.com/arsham/blush"
+version = "0.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/blush"
+github_repo = "arsham/blush"
+github_portable_asset = "blush_windows_v{version}.zip"
+portable_available = true

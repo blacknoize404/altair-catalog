@@ -1,0 +1,22 @@
+[[apps]]
+slug = "mq"
+name = "Mq"
+publisher = "harehare"
+summary = "A jq-like Markdown query language for command-line processing."
+categories = ["office-documents", "developer", "foss-gems"]
+tags = ["office-documents", "developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://mqlang.org"
+repository = "https://github.com/harehare/mq"
+version = "0.12.0"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/mq"
+github_repo = "harehare/mq"
+github_arm64_asset = "mq-aarch64-pc-windows-msvc.exe"
+portable_available = false

@@ -1,0 +1,22 @@
+[[apps]]
+slug = "starpls"
+name = "Starpls"
+publisher = "withered-magic"
+summary = "An LSP implementation for Starlark, the configuration language used by Bazel and Buck2."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "Apache-2.0"
+homepage = "https://github.com/withered-magic/starpls"
+repository = "https://github.com/withered-magic/starpls"
+version = "0.1.22"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/starpls"
+github_repo = "withered-magic/starpls"
+github_setup_asset = "starpls-windows-amd64.exe"
+portable_available = false

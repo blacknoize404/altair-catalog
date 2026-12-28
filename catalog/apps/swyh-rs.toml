@@ -1,0 +1,22 @@
+[[apps]]
+slug = "swyh-rs"
+name = "Swyh RS"
+publisher = "dheijl"
+summary = "DLNA/UPnP audio streaming software."
+categories = ["media", "developer", "foss-gems"]
+tags = ["media", "developer", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "MIT"
+homepage = "https://github.com/dheijl/swyh-rs"
+repository = "https://github.com/dheijl/swyh-rs"
+version = "1.21.2"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 68
+
+[apps.sources]
+scoop = "extras/swyh-rs"
+github_repo = "dheijl/swyh-rs"
+github_portable_asset = "swyh-rs-release.zip"
+portable_available = true

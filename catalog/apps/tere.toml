@@ -1,0 +1,22 @@
+[[apps]]
+slug = "tere"
+name = "Tere"
+publisher = "mgunyho"
+summary = "A terminal file explorer that acts as an alternative to the cd + ls commands."
+categories = ["developer", "utilities", "foss-gems"]
+tags = ["developer", "utilities", "foss-gems", "desktop", "portable", "foss"]
+badges = ["foss", "portable", "no-admin"]
+license = "EUPL-1.2"
+homepage = "https://github.com/mgunyho/tere"
+repository = "https://github.com/mgunyho/tere"
+version = "1.6.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 72
+
+[apps.sources]
+scoop = "main/tere"
+github_repo = "mgunyho/tere"
+github_portable_asset = "tere-{version}-x86_64-pc-windows-gnu.zip"
+portable_available = true

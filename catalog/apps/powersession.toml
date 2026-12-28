@@ -1,0 +1,22 @@
+[[apps]]
+slug = "powersession"
+name = "PowerSession"
+publisher = "Watfaq"
+summary = "Terminal session recorder (Asciinema format) written in C#."
+categories = ["developer", "foss-gems"]
+tags = ["developer", "foss-gems", "desktop", "foss"]
+badges = ["foss"]
+license = "MIT"
+homepage = "https://github.com/Watfaq/PowerSession"
+repository = "https://github.com/Watfaq/PowerSession"
+version = "1.4.7"
+installer_type = "exe"
+self_updating = false
+no_admin_required = false
+popularity_score = 60
+
+[apps.sources]
+scoop = "main/powersession"
+github_repo = "Watfaq/PowerSession"
+github_setup_asset = "PowerSession-win10-x64.exe"
+portable_available = false

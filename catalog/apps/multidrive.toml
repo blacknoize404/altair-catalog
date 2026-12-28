@@ -1,0 +1,22 @@
+[[apps]]
+slug = "multidrive"
+name = "Multidrive"
+publisher = "atola-technology"
+summary = "Free disk backup, clone, and wipe utility with CLI support."
+categories = ["backup-sync", "hardware"]
+tags = ["backup-sync", "hardware", "desktop", "portable"]
+badges = ["portable", "no-admin"]
+license = "Freeware"
+homepage = "https://multidrive.io"
+repository = "https://github.com/atola-technology/multidrive"
+version = "2.0"
+installer_type = "portable"
+self_updating = false
+no_admin_required = true
+popularity_score = 60
+
+[apps.sources]
+scoop = "extras/multidrive"
+github_repo = "atola-technology/multidrive"
+github_portable_asset = "MultiDrive_{version}.zip"
+portable_available = true
