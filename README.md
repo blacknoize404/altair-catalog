@@ -69,8 +69,24 @@ Once your app is merged into this catalog, embed an official badge in your READM
   <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-rose.svg" alt="Install with Altair (rose)" height="20" /></a>
 </p>
 
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-sky-md.svg" alt="Install with Altair (medium, sky)" height="36" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-indigo-md.svg" alt="Install with Altair (medium, indigo)" height="36" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-emerald-md.svg" alt="Install with Altair (medium, emerald)" height="36" /></a>
+</p>
+<p>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/listed-sky-lg.svg" alt="Listed on Altair App Store (large, sky)" height="54" /></a>
+  <a href="https://altair.gerstudio.com/docs#badges"><img src="https://altair.gerstudio.com/badges/install-indigo-lg.svg" alt="Install with Altair App Store (large, indigo)" height="54" /></a>
+</p>
+
 ```markdown
-<!-- Listed on Altair (default sky blue) -->
+<!-- Large button badge (54px) -->
+[![Install with Altair](https://altair.gerstudio.com/badges/install-indigo-lg.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+
+<!-- Medium button badge (36px) -->
+[![Listed on Altair](https://altair.gerstudio.com/badges/listed-sky-md.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+
+<!-- Listed on Altair (default sky blue, compact 20px) -->
 [![Listed on Altair](https://altair.gerstudio.com/badge.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
 
 <!-- Install with Altair (color options: sky | indigo | emerald | slate | violet | amber | rose) -->
@@ -79,8 +95,9 @@ Once your app is merged into this catalog, embed an official badge in your READM
 
 Available static SVG URLs:
 - `https://altair.gerstudio.com/badge.svg` (default `listed on | Altair`, sky blue, `102×20`)
-- `https://altair.gerstudio.com/badges/listed-<color>.svg` (`102×20`)
-- `https://altair.gerstudio.com/badges/install-<color>.svg` (`114×20`)
+- `https://altair.gerstudio.com/badges/listed-<color>.svg` (`102×20`) / `install-<color>.svg` (`114×20`)
+- `https://altair.gerstudio.com/badges/listed-<color>-md.svg` (`152×36`) / `install-<color>-md.svg` (`164×36`)
+- `https://altair.gerstudio.com/badges/listed-<color>-lg.svg` (`220×54`) / `install-<color>-lg.svg` (`236×54`)
 
 Colors: `sky` (`#0284c7`) · `indigo` (`#4f46e5`) · `emerald` (`#059669`) · `slate` (`#334155`) · `violet` (`#7c3aed`) · `amber` (`#b45309`) · `rose` (`#e11d48`).
 

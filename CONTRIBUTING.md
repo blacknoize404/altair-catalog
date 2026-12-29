@@ -61,11 +61,17 @@ python3 scripts/build_catalog.py --check
 
 ## Embed Your App Badge After Merging
 
-Once merged and published, grab your **Listed on Altair** or **Install with Altair** badge in any of 7 colors (`sky`, `indigo`, `emerald`, `slate`, `violet`, `amber`, `rose`) from **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)**:
+Once merged and published, grab your **Listed on Altair** or **Install with Altair** badge in any of 3 sizes (`compact` `20px`, `medium` `36px`, `large` `54px` buttons) and 7 colors (`sky`, `indigo`, `emerald`, `slate`, `violet`, `amber`, `rose`) from **[altair.gerstudio.com/docs#badges](https://altair.gerstudio.com/docs#badges)** (external app submission PRs also receive an optional copy-paste snippet automatically after merge):
 
 ```markdown
+<!-- Large button badge (54px) -->
+[![Install with Altair](https://altair.gerstudio.com/badges/install-indigo-lg.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+
+<!-- Medium button badge (36px) -->
+[![Listed on Altair](https://altair.gerstudio.com/badges/listed-sky-md.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
+
+<!-- Compact badge (20px) -->
 [![Listed on Altair](https://altair.gerstudio.com/badge.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
-[![Install with Altair](https://altair.gerstudio.com/badges/install-indigo.svg)](https://altair.gerstudio.com/apps/<slug>?launch=1)
 ```
 
 ## Review & Publish Policy
