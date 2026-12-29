@@ -2,8 +2,11 @@
 
 [![Validate Catalog PR](https://github.com/dcryptoniun/altair-catalog/actions/workflows/validate-pr.yml/badge.svg)](https://github.com/dcryptoniun/altair-catalog/actions/workflows/validate-pr.yml)
 [![Nightly Catalog Build & Publish](https://github.com/dcryptoniun/altair-catalog/actions/workflows/nightly-catalog.yml/badge.svg)](https://github.com/dcryptoniun/altair-catalog/actions/workflows/nightly-catalog.yml)
+[![Verified Apps](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fdcryptoniun%2Faltair-catalog%2Freleases%2Flatest%2Fdownload%2Fmanifest.json&query=%24.app_count&label=verified%20apps&color=0284c7)](https://altair.gerstudio.com/catalog)
+[![Categories](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fdcryptoniun%2Faltair-catalog%2Freleases%2Flatest%2Fdownload%2Fmanifest.json&query=%24.category_count&label=categories&color=4f46e5)](https://altair.gerstudio.com/catalog)
+[![Starter Packs](https://img.shields.io/badge/dynamic/json?url=https%3A%2F%2Fgithub.com%2Fdcryptoniun%2Faltair-catalog%2Freleases%2Flatest%2Fdownload%2Fmanifest.json&query=%24.pack_count&label=starter%20packs&color=059669)](https://altair.gerstudio.com/catalog)
 
-Community-curated application manifests (**2,048 verified Windows apps**), Starter Packs, and nightly SHA-256 verified SQLite FTS5 feeds (`catalog.sqlite.zst` + `manifest.json`) for [**Altair App Store**](https://github.com/dcryptoniun/AltairAppStore).
+Community-curated application manifests (verified Windows apps — live counts above), Starter Packs, and nightly SHA-256 verified SQLite FTS5 feeds (`catalog.sqlite.zst` + `manifest.json`) for [**Altair App Store**](https://github.com/dcryptoniun/AltairAppStore).
 
 ## How Altair Consumes This Catalog
 
