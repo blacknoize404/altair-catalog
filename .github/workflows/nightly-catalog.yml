@@ -6,10 +6,13 @@ on:
   push:
     branches: [main]
     paths:
-      - "catalog/**"
       - "scripts/**"
       - ".github/workflows/nightly-catalog.yml"
   workflow_dispatch:
+
+concurrency:
+  group: nightly-catalog
+  cancel-in-progress: false
 
 permissions:
   contents: read
